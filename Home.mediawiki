@@ -1,4 +1,4 @@
-==Welcome to the Wiki of the ''Protection Profile for Application Software''==
+==Welcome to a Brainstorming Area for the ''Protection Profile for Operating System Fundamentals''==
 
 ===Where's the Current Document?===
 A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
