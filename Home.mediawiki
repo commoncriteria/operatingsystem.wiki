@@ -10,7 +10,7 @@ Stuff that actually makes a security difference:
 * Trusted software updates
 
 ==Sort of care-abouts==
-Stuff that might sometimes have a security impact, but doesn't really address the most serious threats, and where a CC evaluation wouldn't provide much value:
+Stuff that might sometimes have a security impact, but doesn't really address the most serious threats, and where a CC evaluation would provide arguable value:
 * Auditing 
 * Management
 
