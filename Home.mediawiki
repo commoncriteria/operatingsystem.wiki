@@ -1,4 +1,3 @@
-Welcome to the operatingsystem wiki!
 ==Welcome to the Wiki of the ''Protection Profile for Application Software''==
 
 ===Where's the Current Document?===
