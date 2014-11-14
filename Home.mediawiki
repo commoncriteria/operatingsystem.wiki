@@ -2,13 +2,13 @@
 
 This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile.
 
-===Actual Care-abouts===
+===Actual care-abouts===
 Stuff that actually makes a security difference: 
 * Anti-exploitation features
 * Cryptographic services to applications
 * Trusted software updates
 
-==Sort-of Care-abouts==
+==Sort of care-abouts==
 Stuff that might sometimes have a security impact, but doesn't really address the most serious threats, and where a CC evaluation wouldn't provide much value:
 * Auditing 
 * Management
