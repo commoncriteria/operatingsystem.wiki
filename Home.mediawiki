@@ -1,3 +1,4 @@
+__NOTOC__
 ===Welcome to a Brainstorming Area for the ''Protection Profile for Operating System Fundamentals''===
 
 This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile.
