@@ -1,5 +1,23 @@
 ==Welcome to a Brainstorming Area for the ''Protection Profile for Operating System Fundamentals''==
 
+This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile.
+
+===Actual Care-abouts===
+Stuff that actually makes a security difference: 
+* Anti-exploitation features
+* Cryptographic services to applications
+* Trusted software updates
+
+==Sort-of Care-abouts==
+Stuff that might sometimes have a security impact, but doesn't really address the most serious threats, and where a CC evaluation wouldn't provide much value:
+* Auditing 
+* Management
+
+==Don't care==
+Stuff that has a negligible security impact, and where a CC evaluation wouldn't provide much value:
+* Host-based firewall functionality
+
+
 ===Where's the Current Document?===
 A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html Traditional Form] 
