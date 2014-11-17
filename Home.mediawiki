@@ -14,7 +14,7 @@ Security functionality that actually has an impact on a system's resistance to a
 *** Certificate Path Validation
 * Trusted software updates
 ** for the OS itself
-** for applications (whose update is under OS control, enabling inventory)
+** for applications (whose update is managed by the OS, which importantly enables software inventory)
 
 ==Sort of care-abouts==
 Security functionality that might sometimes have a security impact, but doesn't address the most serious threats:
