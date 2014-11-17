@@ -27,7 +27,6 @@ Security functionality that has a negligible security impact:
 * Host-based firewall functionality
 Common Criteria evaluation of these features would provide little value.
 
-
 ==Where's the Current Document?==
 A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html Traditional Form] 
@@ -37,4 +36,4 @@ A live rendering of the Protection Profile, hosted on OpenShift, is available in
 
 It is updated every minute based on the most recent push to GitHub.
 
-Here is [[HowToContribute|how to contribute]] to the projecct.
+Here is [[HowToContribute|how to contribute]] to the project.
