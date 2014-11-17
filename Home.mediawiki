@@ -35,5 +35,4 @@ A live rendering of the Protection Profile, hosted on OpenShift, is available in
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
 
 It is updated every minute based on the most recent push to GitHub.
-
-Here is [[HowToContribute|how to contribute]] to the project.
+__NOTOC__
