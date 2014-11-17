@@ -1,7 +1,7 @@
 __NOTOC__
 ===Welcome to a Brainstorming Area for the ''Protection Profile for Operating System Fundamentals''===
 
-This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems, which may represent a significant but necessary evolution of the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9 Protection Profile for Operating Systems v3.9]].
+This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems, which may represent a significant but necessary evolution of the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9/ Protection Profile for Operating Systems v3.9.
 
 ==Care-abouts==
 Security functionality that actually has an impact on a system's resistance to attack: 
