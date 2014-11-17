@@ -12,7 +12,7 @@ Security functionality that actually has an impact on a system's resistance to a
 ** Credential storage
 ** TLS Client Services
 *** Certificate Path Validation
-* Trusted software updates
+* Trusted software update
 ** for the OS itself
 ** for applications (whose update is managed by the OS, which importantly enables software inventory)
 
