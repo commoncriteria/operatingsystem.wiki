@@ -1,22 +1,31 @@
 __NOTOC__
 ===Welcome to a Brainstorming Area for the ''Protection Profile for Operating System Fundamentals''===
 
-This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile.
+This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems, which may represent a significant but necessary evolution of the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9 Protection Profile for Operating Systems v3.9]].
 
-==Actual care-abouts==
-Stuff that actually makes a security difference: 
+==Care-abouts==
+Security functionality that actually has an impact on a system's resistance to attack: 
 * Anti-exploitation features
+** ASLR
+** DEP (ideally, enforced W^X)
 * Cryptographic services to applications
+** Credential storage
+** TLS Client Services
+*** Certificate Path Validation
 * Trusted software updates
+** for the OS itself
+** for applications (whose update is under OS control, enabling inventory)
 
 ==Sort of care-abouts==
-Stuff that might sometimes have a security impact, but doesn't really address the most serious threats, and where a CC evaluation would provide arguable value:
+Security functionality that might sometimes have a security impact, but doesn't address the most serious threats:
 * Auditing 
 * Management
+Common Criteria evaluation of these features would provide arguable value.
 
 ==Don't care==
-Stuff that has a negligible security impact, and where a CC evaluation wouldn't provide much value:
+Security functionality that has a negligible security impact:
 * Host-based firewall functionality
+Common Criteria evaluation of these features would provide little value.
 
 
 ==Where's the Current Document?==
