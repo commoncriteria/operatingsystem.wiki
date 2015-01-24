@@ -17,7 +17,7 @@ Security functionality that actually has an impact on a system's resistance to a
 ** for applications (whose update is managed by the OS, which importantly enables software inventory)
 * Trusted/Secure Boot
 * Trusted/Secure Load or Run
-** Verification of code in kernel modules, userspace before execution
+** Verification of code in kernel modules, userspace before load/execution
 ==Sort of care-abouts==
 Security functionality that might sometimes have a security impact, but doesn't address the most serious threats:
 * Auditing
