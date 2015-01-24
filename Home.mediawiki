@@ -7,7 +7,7 @@ This wiki exists to facilitate discussion of technical care-abouts for a Protect
 Security functionality that actually has an impact on a system's resistance to attack: 
 * Anti-exploitation features
 ** ASLR
-** DEP (ideally, enforced W^X)
+** DEP [objective: enforced W^X]
 * Cryptographic services to applications
 ** Credential storage
 ** TLS Client Services
@@ -15,17 +15,23 @@ Security functionality that actually has an impact on a system's resistance to a
 * Trusted software update
 ** for the OS itself
 ** for applications (whose update is managed by the OS, which importantly enables software inventory)
-
+* Trusted/Secure Boot
+* Trusted/Secure Load or Run
+** Verification of code in Kernel, Userspace before execution
 ==Sort of care-abouts==
 Security functionality that might sometimes have a security impact, but doesn't address the most serious threats:
-* Auditing 
-* Management
-Common Criteria evaluation of these features would provide arguable value.
+* Auditing
+* Behavior with removable media
+* Management [optional]
+* Binding to Directory Services [optional]
+** For both management and binding to directory services, we are primarily seeking the ability of the system to connect [over a trusted channel] to a management server.  This is how we can satisfy the password and account management stuff that policy types believe is really important.  The policies themselves should not go in here -- we should seek only a requirement for such binding.
+Common Criteria evaluation of these features might provide some value, and it's worth discussing whether it's worth codifying.
 
 ==Don't care==
 Security functionality that has a negligible security impact:
 * Host-based firewall functionality
-* Extensive password requirements
+* Extensive password requirements enforced by local system
+** These should be provided if the system is bound to a directory server for authentication.  Only then does the threat exist which these requirements are designed to guard against.
 Common Criteria evaluation of these features would provide little value.  While some password features may make sense, much of this is out of scope for endpoints and is instead appropriate for directory servers.  This is where the threat of hash harvesting comes into play, which requirements are designed to address.
 
 ==Where's the Current Document?==
