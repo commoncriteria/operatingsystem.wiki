@@ -25,6 +25,8 @@ Security functionality that might sometimes have a security impact, but doesn't 
 * Management (''optional'')
 * Binding to Directory Services (''optional'')
 ** For both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not go in here -- we should specify an optional requirement to perform such binding over a trusted channel.
+* Access Control
+** We could probably say something about looking for world-writable files, or other obvious violations of the system's ability to protect itself.  But endless and awkward discussion of subjects/objects and access control policies isn't necessary.
 Common Criteria evaluation of these features might provide some value, and it's worth discussing whether it's worth codifying.
 
 ==Don't care==
