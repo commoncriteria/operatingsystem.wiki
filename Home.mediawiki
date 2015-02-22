@@ -26,11 +26,11 @@ Security functionality that might sometimes have a security impact, but doesn't 
 ** many of the auditing requirements likely make sense to fold into ''FMT_SMF''
 * Behavior with removable media
 * Management (''optional'')
-* Remote Management Capabilities (FMT_SMF_RMT.1)
-** ''FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a
+* Remote Management Capabilities
+** this relates to ''FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a
 remote IT entity using a trusted channel established in accordance with the requirements stated in FTP_ITC.1.''
-** This currently is not distinguished between binding to directory services (to enable multi-user login) and acceptance into configuration requirements (perhaps by the user, e.g. in the MDM model).
-** For both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not be specified in this PP -- we should largely specify an optional requirement to perform such binding to a server which can perform the enforcement.
+** this currently is not distinguished between binding to directory services (which enables multi-user login) and acceptance into configuration requirements (perhaps by the user, e.g. in the MDM model).
+** for both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not be specified in this PP -- we should largely specify an optional requirement to perform such binding to a server which can perform the enforcement.
 * Access Control
 ** say something about world-writable files, or other obvious violations of the system's ability to protect itself
 ** endless and awkward discussion of subjects/objects and access control policies provides little value
