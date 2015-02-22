@@ -5,10 +5,10 @@ This page is to allow discussion of which requirements from the [https://www.nia
 ==Analysis==
 
 {|
-!Requirement
+! style="text-align:left;"| Requirement
 !Recommendation
 !Rationale
-!-
+|-
 |FDP_RIP
 |Retire
 |Some reason
