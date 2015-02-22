@@ -20,9 +20,10 @@ Security functionality that actually has an impact on a system's resistance to a
 * Trusted/Secure Load or Run (''objective'')
 ** Verification of code in kernel modules, userspace before load/execution
 ==Sort of care-abouts==
-Security functionality that might sometimes have a security impact, but doesn't address the most serious threats:
+Security functionality that might sometimes have a security impact, but doesn't address the most serious threats.  Common Criteria evaluation of these features might provide some value, and it's worth discussing whether it's worth codifying.
 * Auditing
-** But ''FAU_GEN.1, FAU_GEN.2, FAU_SAR.1, FAU_SAR.2, FAU_STG.1, FAU_STG.3, FAU_STG.4'' will need to be rewritten in a far more compact form.
+** ''FAU_GEN.1, FAU_GEN.2, FAU_SAR.1, FAU_SAR.2, FAU_STG.1, FAU_STG.3, FAU_STG.4'' will need to be rewritten in a far more compact form
+** many of the auditing requirements likely make sense to fold into ''FMT_SMF''
 * Behavior with removable media
 * Management (''optional'')
 * Remote Management Capabilities (FMT_SMF_RMT.1)
@@ -31,8 +32,9 @@ remote IT entity using a trusted channel established in accordance with the requ
 ** This currently is not distinguished between binding to directory services (to enable multi-user login) and acceptance into configuration requirements (perhaps by the user, e.g. in the MDM model).
 ** For both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not be specified in this PP -- we should largely specify an optional requirement to perform such binding to a server which can perform the enforcement.
 * Access Control
-** We could probably say something about looking for world-writable files, or other obvious violations of the system's ability to protect itself.  But endless and awkward discussion of subjects/objects and access control policies isn't necessary.
-Common Criteria evaluation of these features might provide some value, and it's worth discussing whether it's worth codifying.
+** say something about world-writable files, or other obvious violations of the system's ability to protect itself
+** endless and awkward discussion of subjects/objects and access control policies provides little value
+
 
 ==Don't care==
 Security functionality that has a negligible security impact:
