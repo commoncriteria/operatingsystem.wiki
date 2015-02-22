@@ -1,0 +1,15 @@
+__NOTOC__
+===Analysis of Requirements from General Purpose Operating System Protection Profile 3.9===
+This page is to allow discussion of which requirements from the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9/ Protection Profile for Operating Systems v3.9] should be retained in a new OS PP, and which should be retired.
+
+==Analysis==
+
+{|
+!Requirement
+!Recommendation
+!Rationale
+!-
+|FDP_RIP
+|Retire
+|Some reason
+|}
