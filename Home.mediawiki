@@ -46,7 +46,7 @@ Security functionality that has a negligible security impact:
 * Residual Information Protection
 ** Real-world, non-CC security testing will take care of this concern.
 * Obscured feedback during authentication
-** I mean, seriously.
+** This is not worth expressing, since every vendor does it.
 Common Criteria evaluation of these features would provide little value.  
 
 
