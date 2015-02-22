@@ -1,6 +1,6 @@
 __NOTOC__
 ===Analysis of Requirements from General Purpose Operating System Protection Profile 3.9===
-This page is to allow discussion of which requirements from the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9/ Protection Profile for Operating Systems v3.9] should be retained in a new OS PP, and which should be retired.
+This page presents discussion of which requirements from the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9/ Protection Profile for Operating Systems v3.9] should be retained in a new OS PP, and which should be retired.
 
 ==Analysis==
 
@@ -9,7 +9,13 @@ This page is to allow discussion of which requirements from the [https://www.nia
 !Recommendation
 !Rationale
 |-
-|FDP_RIP
-|Retire
+|FIA_PK_EXT.1.1 The TSF shall use <nowiki>[selection: [assignment: certificate format standard], public
+key cryptography] as defined by [assignment: certificate management and certificate validation standards or other method for key management/key validation] to support authentication for [assignment: cryptographic protocol] connections.</nowiki>
+|Rework
 |Some reason
+|-
+|FIA_PK_EXT.1.2 The TSF shall store and protect certificates and/or public keys from unauthorized deletion and modification.
+|Rework
+|Some reason
+|-
 |}
