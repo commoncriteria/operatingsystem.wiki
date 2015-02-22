@@ -39,6 +39,8 @@ remote IT entity using a trusted channel established in accordance with the requ
 ==Don't care==
 Security functionality that has a negligible security impact:
 * Host-based firewall functionality
+** relates to ''FDP_IFC.1 Subset information flow control'' and ''FDP_IFF.1 Simple security attributes''
+** testing may be called for, as part of ''FMT_SMF''
 * Extensive password requirements enforced by local system
 ** Password requirements are a responsibility for the directory server, if the system is bound to one for authentication.  While some very basic password requirements may make sense, much of this is out of scope for endpoints and is instead appropriate for directory servers.  This is where the threat of hash harvesting comes into play, and where such requirements are designed to address.
 * Reliable time stamps (FPT_STM.1)
