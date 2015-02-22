@@ -9,10 +9,10 @@ Security functionality that actually has an impact on a system's resistance to a
 ** ASLR
 ** DEP (''objective: enforced W^X'')
 * Cryptographic services to applications
-** Credential storage services
+** credential storage
 *** this relates to ''FIA_PK_EXT.1 Public key based authentication in GP OS 3.9''.
-** TLS Client Services
-*** Certificate Path Validation
+** TLS client services
+*** certificate path validation
 * Trusted software update
 ** for the OS itself
 ** for applications (whose update is managed by the OS, which importantly enables software inventory)
@@ -25,8 +25,7 @@ Security functionality that might sometimes have a security impact, but doesn't 
 ** ''FAU_GEN.1, FAU_GEN.2, FAU_SAR.1, FAU_SAR.2, FAU_STG.1, FAU_STG.3, FAU_STG.4'' will need to be rewritten in a far more compact form
 ** many of the auditing requirements likely make sense to fold into ''FMT_SMF''
 * Behavior with removable media
-* Management (''optional'')
-* Remote Management Capabilities
+* Remote Management Capabilities (''optional'')
 ** this relates to ''FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a
 remote IT entity using a trusted channel established in accordance with the requirements stated in FTP_ITC.1.''
 ** this currently is not distinguished between binding to directory services (which enables multi-user login) and acceptance into configuration requirements (perhaps by the user, e.g. in the MDM model).
