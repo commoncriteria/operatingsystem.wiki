@@ -9,7 +9,8 @@ Security functionality that actually has an impact on a system's resistance to a
 ** ASLR
 ** DEP (''objective: enforced W^X'')
 * Cryptographic services to applications
-** Credential storage
+** Credential storage services
+*** This will be highly-related to ''FIA_PK_EXT.1 Public key based authentication in GP OS 3.9''.
 ** TLS Client Services
 *** Certificate Path Validation
 * Trusted software update
@@ -21,10 +22,14 @@ Security functionality that actually has an impact on a system's resistance to a
 ==Sort of care-abouts==
 Security functionality that might sometimes have a security impact, but doesn't address the most serious threats:
 * Auditing
+** But ''FAU_GEN.1, FAU_GEN.2, FAU_SAR.1, FAU_SAR.2, FAU_STG.1, FAU_STG.3, FAU_STG.4'' will need to be rewritten in a far more compact form.
 * Behavior with removable media
 * Management (''optional'')
-* Binding to Directory Services (''optional'')
-** For both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not go in here -- we should simply specify an optional requirement to perform such binding to a server which can perform the enforcement.
+* Remote Management Capabilities (FMT_SMF_RMT.1)
+** ''FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a
+remote IT entity using a trusted channel established in accordance with the requirements stated in FTP_ITC.1.''
+** This currently is not distinguished between binding to directory services (to enable multi-user login) and acceptance into configuration requirements (perhaps by the user, e.g. in the MDM model).
+** For both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not be specified in this PP -- we should largely specify an optional requirement to perform such binding to a server which can perform the enforcement.
 * Access Control
 ** We could probably say something about looking for world-writable files, or other obvious violations of the system's ability to protect itself.  But endless and awkward discussion of subjects/objects and access control policies isn't necessary.
 Common Criteria evaluation of these features might provide some value, and it's worth discussing whether it's worth codifying.
@@ -34,8 +39,8 @@ Security functionality that has a negligible security impact:
 * Host-based firewall functionality
 * Extensive password requirements enforced by local system
 ** Password requirements are a responsibility for the directory server, if the system is bound to one for authentication.  While some very basic password requirements may make sense, much of this is out of scope for endpoints and is instead appropriate for directory servers.  This is where the threat of hash harvesting comes into play, and where such requirements are designed to address.
-* Network time services
-** I mean, seriously.
+* Reliable time stamps (FPT_STM.1)
+** This is not of any concern.  It can be an assumption at this point.
 * Residual Information Protection
 ** Real-world, non-CC security testing will take care of this concern.
 * Obscured feedback during authentication
