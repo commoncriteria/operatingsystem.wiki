@@ -25,8 +25,7 @@ Security functionality that might sometimes have a security impact, but doesn't 
 ** ''FAU_GEN.1, FAU_GEN.2, FAU_SAR.1, FAU_SAR.2, FAU_STG.1, FAU_STG.3, FAU_STG.4'' will need to be rewritten in a far more compact form
 ** many of the auditing requirements likely make sense to fold into ''FMT_SMF''
 * Behavior with removable media
-* Remote Management Capabilities (''optional'')
-** this relates to ''FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a remote IT entity using a trusted channel established in accordance with the requirements stated in FTP_ITC.1.''
+* Remote Management Capabilities (''optional'') see ''FMT_SMF_RMT.1.1''
 ** this currently is not distinguished between binding to directory services (which enables multi-user login) and acceptance into configuration requirements (perhaps by the user, e.g. in the MDM model).
 ** for both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not be specified in this PP -- we should largely specify an optional requirement to perform such binding to a server which can perform the enforcement.
 * Access Control
@@ -37,12 +36,12 @@ Security functionality that might sometimes have a security impact, but doesn't 
 ==Don't care==
 Security functionality that has a negligible security impact:
 * Host-based firewall functionality
-** relates to ''FDP_IFC.1 Subset information flow control'' and ''FDP_IFF.1 Simple security attributes''
-** testing may be called for, as part of ''FMT_SMF''
+** see ''FDP_IFC.1 Subset information flow control'' and ''FDP_IFF.1 Simple security attributes''
+** testing may be called for, but only as part of ''FMT_SMF''
 * Extensive password requirements enforced by local system
-** Password requirements are a responsibility for the directory server, if the system is bound to one for authentication.  While some very basic password requirements may make sense, much of this is out of scope for endpoints and is instead appropriate for directory servers.  This is where the threat of hash harvesting comes into play, and where such requirements are designed to address.
+** password requirements are a responsibility for the directory server, if the system is bound to one for authentication.  While some very basic password requirements may make sense, much of this is out of scope for endpoints and is instead appropriate for directory servers.  This is where the threat of hash harvesting comes into play, and where such requirements are designed to address.
 * Reliable time stamps (FPT_STM.1)
-** This is not of any concern.  It can be an assumption at this point.
+** This is not of any concern.  Provision of time services can be an assumption.
 * Residual Information Protection
 ** Real-world, non-CC security testing will take care of this concern.
 * Obscured feedback during authentication
