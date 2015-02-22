@@ -10,7 +10,7 @@ Security functionality that actually has an impact on a system's resistance to a
 ** DEP (''objective: enforced W^X'')
 * Cryptographic services to applications
 ** credential storage
-*** this relates to ''FIA_PK_EXT.1 Public key based authentication in GP OS 3.9''.
+*** this relates to ''FIA_PK_EXT.1 Public key based authentication'' in GP OS 3.9
 ** TLS client services
 *** certificate path validation
 * Trusted software update
@@ -25,7 +25,8 @@ Security functionality that might sometimes have a security impact, but doesn't 
 ** ''FAU_GEN.1, FAU_GEN.2, FAU_SAR.1, FAU_SAR.2, FAU_STG.1, FAU_STG.3, FAU_STG.4'' will need to be rewritten in a far more compact form
 ** many of the auditing requirements likely make sense to fold into ''FMT_SMF''
 * Behavior with removable media
-* Remote Management Capabilities (''optional'') see ''FMT_SMF_RMT.1.1''
+* Remote Management Capabilities (''optional'') 
+** this relates to ''FMT_SMF_RMT.1.1 Remote Management'' in GP OS 3.9
 ** this currently is not distinguished between binding to directory services (which enables multi-user login) and acceptance into configuration requirements (perhaps by the user, e.g. in the MDM model).
 ** for both management and binding to directory services, we are primarily seeking the ability of the system to connect (over a trusted channel) to a server which provides such services.  This is how we can satisfy the password/account and settings management stuff that policy types believe is really important.  The policies themselves should not be specified in this PP -- we should largely specify an optional requirement to perform such binding to a server which can perform the enforcement.
 * Access Control
