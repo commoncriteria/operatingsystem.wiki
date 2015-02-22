@@ -10,7 +10,7 @@ Security functionality that actually has an impact on a system's resistance to a
 ** DEP (''objective: enforced W^X'')
 * Cryptographic services to applications
 ** Credential storage services
-*** This will be highly-related to ''FIA_PK_EXT.1 Public key based authentication in GP OS 3.9''.
+*** this relates to ''FIA_PK_EXT.1 Public key based authentication in GP OS 3.9''.
 ** TLS Client Services
 *** Certificate Path Validation
 * Trusted software update
