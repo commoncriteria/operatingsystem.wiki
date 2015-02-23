@@ -281,10 +281,10 @@ a) threshold of the audit trail when an action is performed;
 b) action when the threshold is reached
 to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].
 </nowiki>
-|
+|'''Retire.'''
 |-
 |FMT_MTD.1.1(AF) <nowiki>The TSF shall restrict the ability to modify, [selection: add, delete] the actions to be taken in case of audit storage failure to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
-|
+|'''Rework.''' This can be expressed as a management function. 
 |-
 |FMT_MTD.1.1(CM) <nowiki>The TSF shall restrict the ability to import, enable, disable the digital certificates or public keys used for remote entity authentication [selection: [assignment: other security functions], no other security function] to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 | '''Rework.'''  Borrow text from MDF PP.
@@ -293,12 +293,12 @@ to [assignment: the authorised identified roles, or users that satisfy the follo
 a) identification and matching of network data;
 b) actions performed on the identified network data
 to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
-|
+|'''Retire.'''
 |-
 |FMT_MTD.1.1(IAT) <nowiki>The TSF shall restrict the ability to modify the threshold for unsuccessful authentication attempts to [assignment: the authorised identified roles, or
 users that satisfy the following rules: [assignment: rules that define when a
 user is allowed to perform the activity]].</nowiki>
-|
+|'''Retire.'''
 |-
 |FMT_MTD.1.1(IAF) <nowiki>The TSF shall restrict the ability to re-enable the authentication to the account subject to authentication failure to [assignment: the authorised
 identified roles, or users that satisfy the following rules: [assignment: rules
