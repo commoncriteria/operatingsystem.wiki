@@ -308,17 +308,17 @@ b) [assignment: specification of other revocation rules].</nowiki>
 |-
 |FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a remote IT entity using a trusted channel established in accordance with the
 requirements stated in FTP_ITC.1.
-| Retain
+| '''Retain.'''
 |-
 |FMT_SMR.1.1 The TSF shall maintain the roles:
 a) authorized administrator;
 b) regular user;
 c) assignment: other management roles
-|Rework
-This may already be required through implication in FMT_MOF.
+|'''Rework.'''
+This is already be required through implication in FMT_MOF.
 |-
 |FPT_STM.1.1 The TSF shall be able to provide reliable time stamps.
-|Retire
+|'''Retire.'''
 This no longer presents any implementation concern.
 |-
 |FTA_SSL.1.1 <nowiki>The TSF shall lock an interactive session to a human user maintained by the TSF after [assignment: time interval of user inactivity] by:
@@ -326,7 +326,7 @@ a) clearing or overwriting TSF controlled display devices, making the
 current contents unreadable;
 b) disabling any activity of the user's data access/TSF controlled display
 devices other than unlocking the session.</nowiki>
-|Rework
+|'''Rework.'''
 This can be moved to FMT to facilitate expression of required configuration.
 |-
 |FTA_SSL.1.2 <nowiki>The TSF shall require the following events to occur prior to unlocking the session:
@@ -350,7 +350,7 @@ a) Successful re-authentication with the credentials of the user owning
 the session using [assignment: list of authentication methods out of
 the list of allowed methods specified in FIA_UAU.5];
 b) [assignment: other events to occur].</nowiki>
-| Retire
+| '''Retire.'''
 There is no need to tell OS vendors how to authenticate users.
 |-
 |FTP_ITC.1.1 The TSF shall provide a communication channel between itself and another trusted IT product that is logically distinct from other communication channels and provides assured identification of its end points and protection of the channel data from modification or and disclosure using the following mechanisms:
