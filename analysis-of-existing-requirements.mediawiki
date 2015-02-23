@@ -334,7 +334,7 @@ a) Successful re-authentication with the credentials of the user owning
 the session using [assignment: list of authentication methods out of
 the list of allowed methods specified in FIA_UAU.5];
 b) [assignment: other events to occur].</nowiki>
-|Retire
+|'''Retire.'''
 There is no need to tell OS vendors what is necessary for user authentication.
 |-
 |FTA_SSL.2.1 The TSF shall allow user-initiated locking of the user's own interactive session maintained by the TSF, by:
@@ -342,7 +342,7 @@ a) clearing or overwriting TSF controlled display devices, making the
 current contents unreadable;
 b) disabling any activity of the user's data access/TSF controlled display
 devices other than unlocking the session.
-| Retire
+| '''Retire.'''
 There is no need to tell OS vendors to create a lockscreen button for users.
 |-
 |FTA_SSL.2.2 <nowiki>The TSF shall require the following events to occur prior to unlocking the session:
@@ -394,13 +394,12 @@ IPSEC protocol ESP as defined in RFC 4303 using the cryptographic algorithms:
 • [selection, choose at least one of: IKEv1 as defined in RFCs 2407, 2408, 2409, RFC 4109, and [selection: no other RFCs for hash functions, RFC 4868 for hash functions]; IKEv2 as defined in RFCs 5996, 4307, and [selection: no other RFCs for hash functions, RFC 4868 for hash functions]] for key negotiation and SA establishment;
 • DH Groups 14 (2048-bit MODP), and [selection: 24 (2048-bit MODP with 256-bit POS), 19 (256-bit Random ECP), 20 (384-bit Random ECP), [assignment: other DH groups that are implemented by the TOE], no other DH groups] for use in IKE key establishment;
 • [selection: DSA, rDSA, ECDSA] algorithm for Peer Authentication;
-| Retain
+| '''Retain.'''
 |-
 |FTP_ITC.1.2 <nowiki>The TSF shall permit [selection: the TSF, another trusted IT product] to initiate communication via the trusted channel.</nowiki>
-| Retire
+| '''Retire.''' This is either not security functionality, or it is attempting to dictate a "push" model for systems management.
 |-
 |FTP_ITC.1.3 <nowiki>The TSF shall initiate communication via the trusted channel for all security functions specified in the ST that interact with remote trusted IT systems and [assignment: list of functions or other conditions which require a trusted channel].</nowiki>
-| Rework
+| '''Rework.'''
 This needs to specify the list of things for which we expect the OS to initiate the trusted channel, e.g. remote management.
-
 |}
