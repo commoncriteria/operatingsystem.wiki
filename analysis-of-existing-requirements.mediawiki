@@ -269,12 +269,10 @@ users that satisfy the following rules: [assignment: rules that define when a us
 |'''Retire.'''
 |-
 |FMT_MTD.1.1(AE) <nowiki>The TSF shall restrict the ability to query, modify the set of audited events to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
-|'''Retire.'''
+|'''Rework.''' This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
 |-
-|FMT_MTD.1.1(AS) <nowiki>The TSF shall restrict the ability to query, modify the set of audited events to [assignment: the authorised identified roles, or users that satisfy the
-following rules: [assignment: rules that define when a user is allowed to
-perform the activity]].</nowiki>
-|
+|FMT_MTD.1.1(AS) <nowiki>The TSF shall restrict the ability to clear, [selection: configure the storage location, create, delete, [assignment: other operations]] the audit storage to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
+|'''Rework.''' This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
 |-
 |FMT_MTD.1.1(AT) <nowiki>The TSF shall restrict the ability to modify, [selection: add, delete] the
 a) threshold of the audit trail when an action is performed;
