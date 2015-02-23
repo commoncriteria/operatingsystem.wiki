@@ -4,7 +4,7 @@ This page presents discussion of which requirements from the [https://www.niap-c
 
 ==Analysis==
 
-{|
+{| class="wikitable"
 ! style="text-align:left;"| Requirement
 !Recommendation
 !Rationale
@@ -235,7 +235,7 @@ c) [assignment: other rules describing how the multiple authentication mechanism
 |
 |-
 | FIA_UAU.7.1 The TSF shall provide only obscured feedback to the user while the authentication is in progress.
-| style="color: red; font-weight:bold;" | Die in a fire
+| style="color: red; font-weight:bold;" | Retire
 | We don't need to dictate common sense
 |-
 | 
