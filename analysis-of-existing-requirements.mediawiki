@@ -252,7 +252,7 @@ d) reject passwords used by the same user before up to a history of at least 6 p
 |-
 | FMT_MSA.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] to restrict the ability to modify and [selection: change_default, query, delete, [assignment:
 other operations]] the security attributes of the objects covered by the SFP to the owner of the object and [assignment: rules that need to be satisfied for other users to perform the operations].</nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FMT_MSA.3.1(DAC) <nowiki>The TSF shall enforce the [assignment: access control SFP] to provide restrictive default values for security attributes that are used to enforce the
 SFP.</nowiki>
@@ -394,7 +394,7 @@ IPSEC protocol ESP as defined in RFC 4303 using the cryptographic algorithms:
 • [selection, choose at least one of: IKEv1 as defined in RFCs 2407, 2408, 2409, RFC 4109, and [selection: no other RFCs for hash functions, RFC 4868 for hash functions]; IKEv2 as defined in RFCs 5996, 4307, and [selection: no other RFCs for hash functions, RFC 4868 for hash functions]] for key negotiation and SA establishment;
 • DH Groups 14 (2048-bit MODP), and [selection: 24 (2048-bit MODP with 256-bit POS), 19 (256-bit Random ECP), 20 (384-bit Random ECP), [assignment: other DH groups that are implemented by the TOE], no other DH groups] for use in IKE key establishment;
 • [selection: DSA, rDSA, ECDSA] algorithm for Peer Authentication;
-| '''Retain.'''
+| '''Retain.'''  This is necessary in order to test TLS connection setup.  The IPsec items, however, may be more-appropriately handled by the IPsec VPN Client PP.
 |-
 |FTP_ITC.1.2 <nowiki>The TSF shall permit [selection: the TSF, another trusted IT product] to initiate communication via the trusted channel.</nowiki>
 | '''Retire.''' This is either not security functionality, or it is attempting to dictate a "push" model for systems management.
