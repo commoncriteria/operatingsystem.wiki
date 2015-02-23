@@ -271,32 +271,47 @@ users that satisfy the following rules: [assignment: rules that define when a us
 |FMT_MTD.1.1(AE) <nowiki>The TSF shall restrict the ability to query, modify the set of audited events to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 |'''Retire.'''
 |-
-|FMT_MTD.1.1(AS)
+|FMT_MTD.1.1(AS) <nowiki>The TSF shall restrict the ability to query, modify the set of audited events to [assignment: the authorised identified roles, or users that satisfy the
+following rules: [assignment: rules that define when a user is allowed to
+perform the activity]].</nowiki>
 |
 |-
-|FMT_MTD.1.1(AT)
+|FMT_MTD.1.1(AT) <nowiki>The TSF shall restrict the ability to modify, [selection: add, delete] the
+a) threshold of the audit trail when an action is performed;
+b) action when the threshold is reached
+to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].
+</nowiki>
 |
 |-
-|FMT_MTD.1.1(AF)
+|FMT_MTD.1.1(AF) <nowiki>The TSF shall restrict the ability to modify, [selection: add, delete] the actions to be taken in case of audit storage failure to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 |
 |-
-|FMT_MTD.1.1(CM)
+|FMT_MTD.1.1(CM) <nowiki>The TSF shall restrict the ability to import, enable, disable the digital certificates or public keys used for remote entity authentication [selection: [assignment: other security functions], no other security function] to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
+| '''Rework.'''  Borrow text from MDF PP.
+|-
+|FMT_MTD.1.1(NI) <nowiki>The TSF shall restrict the ability to define, query, modify, delete, [selection: change_default, [assignment: other operations]] the security attributes for the rules governing the
+a) identification and matching of network data;
+b) actions performed on the identified network data
+to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 |
 |-
-|FMT_MTD.1.1(NI)
+|FMT_MTD.1.1(IAT) <nowiki>The TSF shall restrict the ability to modify the threshold for unsuccessful authentication attempts to [assignment: the authorised identified roles, or
+users that satisfy the following rules: [assignment: rules that define when a
+user is allowed to perform the activity]].</nowiki>
 |
 |-
-|FMT_MTD.1.1(IAT)
-|
+|FMT_MTD.1.1(IAF) <nowiki>The TSF shall restrict the ability to re-enable the authentication to the account subject to authentication failure to [assignment: the authorised
+identified roles, or users that satisfy the following rules: [assignment: rules
+that define when a user is allowed to perform the activity]].</nowiki>
+| '''Rework.'''
 |-
-|FMT_MTD.1.1(IAF)
-|
+|FMT_MTD.1.1(IAU) <nowiki>The TSF shall restrict the ability to initialize, modify, delete the user security attributes to [assignment: the authorised identified roles, or users that
+satisfy the following rules: [assignment: rules that define when a user is
+allowed to perform the activity]].</nowiki>
+| '''Rework.'''
 |-
-|FMT_MTD.1.1(IAU)
-|
-|-
-|FMT_MTD.1.1(OBJ)
-|
+|FMT_MTD.1.1(OBJ) <nowiki>The TSF shall restrict the ability to revoke object security attributes defined by SFPs associated with the corresponding object under the control of the TSF to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
+| '''Retire.'''
 |-
 |FMT_REV.1.1(USR) <nowiki>The TSF shall restrict the ability to revoke user security attributes defined by the SFP associated with the corresponding user under the control of the TSF to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 |'''Retire.'''
