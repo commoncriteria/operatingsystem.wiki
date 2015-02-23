@@ -1,9 +1,11 @@
 __NOTOC__
 ===Welcome to a Brainstorming Area for the ''Protection Profile for Operating System Fundamentals''===
 
-This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems, as the basis for an Essential Security Requirements document.
+This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems.  It will serve as the basis for an Essential Security Requirements document and a new Protection Profile.
 
-See this [[analysis of existing requirements]] for an overview of how this represents a significant but necessary evolution of the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9/ Protection Profile for Operating Systems v3.9].  
+Previous documents are major inputs to this effort, and their content will be handled as outlined in the NIAP '''Way Ahead Statement on General-Purpose Operating Systems''':
+* [[analysis of existing requirements]] from  [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9/ Protection Profile for Operating Systems v3.9].  
+* [[analysis of existing requirements]] from  [https://iase.disa.mil DISA's OS Security Requirements Guide].  
 
 ==Care-abouts==
 Security functionality that actually has an impact on a system's resistance to attack, or resistance to malware persistence after an attack: 
