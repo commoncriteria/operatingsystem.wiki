@@ -1,6 +1,4 @@
 __NOTOC__
-__NOSIDEBAR__
-===Analysis of Requirements from General Purpose Operating System Protection Profile 3.9===
 This page presents discussion of how to evolve requirements from the [https://www.niap-ccevs.org/pp/PP_GPOS_v3.9/ Protection Profile for Operating Systems v3.9] in a new Protection Profile for Operating Systems.
 
 {| 
