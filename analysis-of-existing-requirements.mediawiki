@@ -47,8 +47,7 @@ It seems rather obvious that the system would permit authorized users to read au
 It seems rather obvious that the system would include tools that permit reading the audit logs.
 |-
 | FAU_SAR.2.1 The TSF shall prohibit all users read access to the audit records, except those users that have been granted explicit read-access.
-Retire
-| This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
+| '''Retire.''' This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
 |-
 | FAU_SEL.1.1 The TSF shall be able to select the set of events to be audited from the set of all auditable events based on the following attributes:
 a) Type of audit event;
@@ -64,7 +63,7 @@ There seems to be little value in specifying this.
 This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
 |-
 |FAU_STG.1.2 The TSF shall be able to <nowiki>[selection, choose one of: prevent, detect]</nowiki> unauthorised modifications to the audit records in the audit trail.
-| Retire
+| '''Retire.'''
 This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
 |-
 |FAU_STG.3.1 The TSF shall [assignment: actions to be taken in case of possible audit storage failure] if the audit trail exceeds [assignment: pre-defined limit] or if any of the following [assignment: list of conditions] is detected that may result in a loss
@@ -79,7 +78,7 @@ c) [assignment: list of operations covered by the SFP].</nowiki>
 |'''Rework.''' This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 |FDP_ACF.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] to objects based on the following: [assignment: list of subjects or users and objects controlled under the indicated SFP, and for each, the SFP-relevant security attributes, or named groups of SFP-relevant security attributes].</nowiki>
-| Retire
+| '''Retire.'''
 This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 | FDP_ACF.1.2 <nowiki>The TSF shall enforce the following rules to determine if an operation among controlled subjects and controlled objects is allowed:[assignment: rules governing access among controlled subjects and/or users and controlled objects using controlled operations on controlled objects that allow to grant access down to the granularity of single subjects or users].</nowiki>
@@ -91,7 +90,7 @@ This should be superceded by a general requirement about protection of all TSF d
 This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 | FDP_ACF.1.4 <nowiki>The TSF shall explicitly deny access of subjects to objects based on the following additional rules: [assignment: rules, based on security attributes or other TSF data, that explicitly deny access of subjects to objects].</nowiki>
-|Retire
+|'''Retire.'''
 This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 | FDP_IFC.1.1 <nowiki>The TSF shall enforce the Network Information Flow Control Policy on
