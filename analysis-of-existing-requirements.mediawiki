@@ -23,39 +23,223 @@ remote IT entity using a trusted channel established in accordance with the requ
 | Rework
 | Some reason
 |-
+|FAU_GEN.1.1
+|The TSF shall be able to generate an audit record of the following auditable events:
+a) Start-up and shutdown of the audit functions;
+b) All auditable events for the not specified level of audit; and
+c) all modifications to the set of events being audited;
+d) all user authentication attempts;
+e) all denied accesses to objects for which the access control policy
+defined in the OSPP base applies;
+f) explicit modifications of access rights to objects covered by the access
+control policies; and
+g) other specifically defined auditable events as defined in the table in
+FAU_GEN.1.2.
+| Retain
+|-
+|FAU_GEN.1.2 The TSF shall record within each audit record at least the following information:
+a) Date and time of the event, type of event, subject identity (if applicable),
+and outcome (success or failure) of the event; and
+b) for all management SFRs included in the Security Target: the
+identity of the user that performed/attempted to perform the management operation, an identification of what was managed and the indication what the administrative user has changed as part of the management operation, and
+c) For each audit event type, based on the auditable event definitions of the functional components included in the following table:
+| Retain (but rework some language)
 |
+|-
+|FAU_GEN.2.1 For audit events resulting from actions of identified users, the TSF shall be able to associate each auditable event with the identity of the user that caused the
+event.
+| Retire
+| This is redundant to FAU_GEN.1.2, which records user identity.
+|-
+| FAU_SAR.1.1 The TSF shall provide [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]] with the capability to read [assignment: list of audit information] from the audit records.
+| Retire
+| It seems rather obvious that the system would permit authorized users to read audit logs.
+|-
+| FAU_SAR.1.2 The TSF shall provide the audit records in a manner suitable for the user to interpret the information.
+| Retire
+| It seems rather obvious that the system would include tools that permit reading the audit logs.
+|-
+| FAU_SAR.2.1 The TSF shall prohibit all users read access to the audit records, except those users that have been granted explicit read-access.
+| Retire
+| This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
+|-
+| FAU_SEL.1.1 The TSF shall be able to select the set of events to be audited from the set of all auditable events based on the following attributes:
+a) Type of audit event;
+b) Subject or user identity;
+c) Outcome (success or failure) of the audit event;
+d) Named object identity;
+e) [assignment: list of additional attributes that audit selectivity is based upon].
+| Retire
+| There seems to be little value in specifying this.  
+|-
+|FAU_STG.1.1 The TSF shall protect the stored audit records in the audit trail from unauthorised deletion.
+|Retire
+|This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
+|-
+|FAU_STG.1.2 The TSF shall be able to <nowiki>[selection, choose one of: prevent, detect]</nowiki> unauthorised modifications to the audit records in the audit trail.
+|Retire
+|This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
+|-
+|FAU_STG.3.1 The TSF shall [assignment: actions to be taken in case of possible audit storage failure] if the audit trail exceeds [assignment: pre-defined limit] or if any of the following [assignment: list of conditions] is detected that may result in a loss
+of audit records.
+|Rework
+|This needs to be captured as a management function, so that required configuration can be captured.
+|-
+|FDP_ACC.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] on
+a) [assignment: list types of users and/or types of subjects covered by
+the SFP];
+b) [assignment: list of types of named Objects covered by the SFP:
+c) [assignment: list of operations covered by the SFP].</nowiki>
+|Rework
+|This should be superceded by a general requirement about protection of all TSF data or sensitive data.
+|-
+|FDP_ACF.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] to objects based on the following: [assignment: list of subjects or users and objects controlled under the indicated SFP, and for each, the SFP-relevant security attributes, or named groups of SFP-relevant security attributes].</nowiki>
+| Retire
+|This should be superceded by a general requirement about protection of all TSF data or sensitive data.
+|-
+| FDP_ACF.1.2 <nowiki>The TSF shall enforce the following rules to determine if an operation among controlled subjects and controlled objects is allowed:[assignment: rules governing access among controlled subjects and/or users and controlled objects using controlled operations on controlled objects that allow to grant access down to the granularity of single subjects or users].</nowiki>
+| Retire
+|This should be superceded by a general requirement about protection of all TSF data or sensitive data.
+|-
+| FDP_ACF.1.3 <nowiki>The TSF shall explicitly authorise access of subjects to objects based on the following additional rules: [assignment: rules, based on security attributes or other TSF data, that explicitly authorise access of subjects to objects].</nowiki>
+| Retire
+| This should be superceded by a general requirement about protection of all TSF data or sensitive data.
+|-
+| FDP_ACF.1.4 <nowiki>The TSF shall explicitly deny access of subjects to objects based on the following additional rules: [assignment: rules, based on security attributes or other TSF data, that explicitly deny access of subjects to objects].</nowiki>
+|Retire
+|This should be superceded by a general requirement about protection of all TSF data or sensitive data.
+|-
+| FDP_IFC.1.1 <nowiki>The TSF shall enforce the Network Information Flow Control Policy on
+a) Originating entities:
+i. unauthenticated external IT entities that send network data to a network interface of the TOE;
+ii. subjects within the TOE that send network data to unauthenticated external IT entities via a network interface of the TOE;
+b) Information:
+i. Network data received by the TOE from an external IT entity;
+ii. Network data provided to the TOE by a subject executing on
+the TOE intended to be sent to an external IT entity via a
+network interface controlled by the TOE;
+iii. [selection: [assignment: other information covered by the SFP],
+none];
+c) Operations:
+i. Receiving network data from an unauthenticated external IT entity;
+ii. Sending network data to an unauthenticated IT entity by a subject within the TOE;</nowiki>
+|Rework
+|This can be captured as a management function as it relates to firewall configuration, so that required configuration can be captured.
+|-
+|FDP_IFF.1.1 <nowiki>The TSF shall enforce the Network Information Flow Control Policy based on the following types of subject and information security attributes:
+Object security attribute: the logical or physical network interface through which the network data from an external IT entity entered the TOE or is intended to be sent out;
+[selection (of either a or b or both):
+a) TCP/IP information security attributes:
+i. Source and destination IP address,
+ii. Source and destination TCP port number,
+iii. Source and destination UDP port number,
+iv. Network protocol of IP, TCP, UDP, [selection: ICMP,
+[assignment: other protocols]],
+v. [selection: TCP header flags of [selection: SYN, ACk,
+[assignment: other TCP header flags]], [assignment: other network data information security attributes], no other security attributes];
+b) Layer 2 security attributes
+i. MAC address;
+ii. VLAN identifier,
+iii. [selection: [assignment: other network data information
+security attributes], no other security attributes]</nowiki>
+].
+|Rework
+|This can be captured as a management function as it relates to firewall configuration, so that required configuration can be captured.
+|-
+|FDP_IFF.1.2 The TSF shall permit an information flow between a controlled subject and controlled information via a controlled operation if the following rules hold:
+for both receiving network data from an external IT entity and sending network data by a subject within the TOE to an external IT entity:
+a) if the set of rules defined in accordance with the security attributes
+defined in FDP_IFF.1.3 define that the network data is discarded the network data shall not be delivered by the TOE to the intended recipient;
+b) if the set of rules defined in accordance with the security attributes defined in FDP_IFF.1.3 define that the network data is to be delivered unaltered the network data shall be delivered unaltered by the TOE to the intended recipient;
+c) if the set of rules defined in accordance with the security attributes defined in FDP_IFF.1.3 define another action to be taken than discarding the network data or delivering the data unaltered to the intended recipient, the TOE shall perform this action.
+| Retire
+|
+|-
+|FDP_IFF.1.3 <nowiki>
+The TSF shall enforce the following rules consisting of an identification when the rule fires and an action to be taken when the rule fires: Identification of network data using one or more of the following concepts: a)
+Information security attribute matching based on the following security attributes [assignment: list of security attributes used in the matching rules];
+b) [selection: [assignment: matching rules based on the state of a TCP connection], [assignment: time-based matching rules], [assignment: statistical analysis matching rules]], [selection: no other matching concepts, [assignment: other matching concepts]];
+Performing one or more of the following actions:
+a) Discard the network data [selection: without any further processing,
+with sending a notification to the sender];
+b) Allow the network data to be delivered unaltered by the TOE to the
+intended recipient;
+c) [selection: and perform no other action, [assignment: other actions
+that are performed when the rule fires]].
+</nowiki>
+| Retire
+|
+|-
+|FDP_IFF.1.4 <nowiki>The TSF shall explicitly authorise an information flow based on the following rules: [assignment: rules, based on security attributes, that explicitly authorise information flows].</nowiki>
+| Retire
+|
+|-
+|FDP_IFF.1.5 <nowiki>The TSF shall explicitly deny an information flow based on the following rules: [assignment: rules, based on security attributes, that explicitly deny information flows].</nowiki>
+| Retire
+|
+|-
+|FDP_RIP.2.1 <nowiki>The TSF shall ensure that any previous information content of a resource is made unavailable upon the [selection: allocation of the resource to, de-allocation of the resource from] all objects, subjects or subject/object related TSF data before the resource is assigned or made available to another subject or user.
+</nowiki>
+|Retire
+|
+|-
+|FIA_AFL.1.1 <nowiki>The TSF shall detect when an administrator-configurable positive integer within a range of acceptable values of unsuccessful authentication attempts for the authentication method password based authentication [assignment: other authentication method or none] occur related to [assignment: list of authentication events].</nowiki>
+|Retain
+|
+|-
+|FIA_AFL.1.2 <nowiki>When the defined number of unsuccessful authentication attempts has been met, the TSF shall: [assignment: list of actions].</nowiki>
+|Retain
+|
+|-
+|FIA_ATD.1.1 The TSF shall maintain the following list of security attributes belonging to individual human users:
+a) User identifier;
+b) Group memberships;
+c) User password;
+d) Security roles;
+e) [assignment: other user security attributes].
+|Retire
+| We no longer need to state what sorts of elements in a local directory entry must be maintained by the OS.
+|-
+|FIA_UAU.1.1 The TSF shall allow
+a) the information flow covered by the Network Information Flow
+Control Policy (for remote IT entities);
+b) [assignment: list of TSF other mediated actions]
+on behalf of the remote IT entity to be performed before the remote IT entity is authenticated.
+|Retire
+|
+|-
+|FIA_UAU.1.1 The TSF shall allow [assignment: list of TSF mediated actions] on behalf of the user to be performed before the user is authenticated.
+|Retire
+|
+|-
+|FIA_UAU.1.2 The TSF shall require each user to be successfully authenticated before allowing any other TSF-mediated actions on behalf of that user.
+|Rework
+|
+|-
+|FIA_UAU.5.1 <nowiki>The TSF shall provide the following authentication mechanisms:
+a) Authentication based on username and password (for human users);
+b) [selection: [assignment: list of other authentication mechanisms],
+none]
+to support user authentication.
+</nowiki>
+|Rework
+|This likely makes sense to capture as an optional requirement.
+|-
+|FIA_UAU.5.2 <nowiki>The TSF shall authenticate any user's claimed identity according to the following rules:
+a) Authentication based on username and password is performed for
+TOE-originated requests and with credentials stored by the TSF by default unless another authentication method defined for human users in FIA_UAU.5.1 b is selected;
+b) Users with expired passwords are [selection: required to create a new password after correctly entering the expired password, locked out until their password is reset by an administrator];
+c) [assignment: other rules describing how the multiple authentication mechanisms provide authentication and to which authentication policy it applies].
+</nowiki>
 |
 |
 |-
-|
-|
-|
+| FIA_UAU.7.1 The TSF shall provide only obscured feedback to the user while the authentication is in progress.
+style="color: red; font-weight:bold;" | Die in a fire
+| We don't need to dictate common sense
 |-
+| 
 |
 |
-|
-|-
-|
-|
-|
-|-
-|
-|
-|
-|-
-|
-|
-|
-|-
-|
-|
-|
-|-
-|
-|
-|
-|-
-|
-|
-|
+
 |}
