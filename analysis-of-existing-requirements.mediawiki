@@ -10,7 +10,7 @@ This page presents discussion of which requirements from the [https://www.niap-c
 |-
 | FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a
 remote IT entity using a trusted channel established in accordance with the requirements stated in FTP_ITC.1.
-| Rework
+| '''Rework.'''
 Some reason
 |-
 |FAU_GEN.1.1 The TSF shall be able to generate an audit record of the following auditable events:
@@ -24,7 +24,7 @@ f) explicit modifications of access rights to objects covered by the access
 control policies; and
 g) other specifically defined auditable events as defined in the table in
 FAU_GEN.1.2.
-| Retain
+| '''Retain.'''
 |-
 |FAU_GEN.1.2 The TSF shall record within each audit record at least the following information:
 a) Date and time of the event, type of event, subject identity (if applicable),
@@ -32,20 +32,20 @@ and outcome (success or failure) of the event; and
 b) for all management SFRs included in the Security Target: the
 identity of the user that performed/attempted to perform the management operation, an identification of what was managed and the indication what the administrative user has changed as part of the management operation, and
 c) For each audit event type, based on the auditable event definitions of the functional components included in the following table:
-| Retain (but rework some language)
-|
+| '''Retain.'''
+Rework some language
 |-
 |FAU_GEN.2.1 For audit events resulting from actions of identified users, the TSF shall be able to associate each auditable event with the identity of the user that caused the
 event.
-| Retire
+| '''Retire.'''
 This is redundant to FAU_GEN.1.2, which records user identity.
 |-
 | FAU_SAR.1.1 The TSF shall provide [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]] with the capability to read [assignment: list of audit information] from the audit records.
-| Retire
+| '''Retire.'''
 It seems rather obvious that the system would permit authorized users to read audit logs.
 |-
 | FAU_SAR.1.2 The TSF shall provide the audit records in a manner suitable for the user to interpret the information.
-| Retire
+| '''Retire.'''
 It seems rather obvious that the system would include tools that permit reading the audit logs.
 |-
 | FAU_SAR.2.1 The TSF shall prohibit all users read access to the audit records, except those users that have been granted explicit read-access.
@@ -58,11 +58,11 @@ b) Subject or user identity;
 c) Outcome (success or failure) of the audit event;
 d) Named object identity;
 e) [assignment: list of additional attributes that audit selectivity is based upon].
-| Retire
-| There seems to be little value in specifying this.  
+| '''Retire.''' 
+There seems to be little value in specifying this.  
 |-
 |FAU_STG.1.1 The TSF shall protect the stored audit records in the audit trail from unauthorised deletion.
-|Retire
+|'''Retire.'''
 This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
 |-
 |FAU_STG.1.2 The TSF shall be able to <nowiki>[selection, choose one of: prevent, detect]</nowiki> unauthorised modifications to the audit records in the audit trail.
@@ -71,27 +71,25 @@ This should be superceded by a more general requirement about protection of all 
 |-
 |FAU_STG.3.1 The TSF shall [assignment: actions to be taken in case of possible audit storage failure] if the audit trail exceeds [assignment: pre-defined limit] or if any of the following [assignment: list of conditions] is detected that may result in a loss
 of audit records.
-|Rework
-|This needs to be captured as a management function, so that required configuration can be captured.
+|'''Rework.''' This needs to be captured as a management function, so that required configuration can be captured.
 |-
 |FDP_ACC.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] on
 a) [assignment: list types of users and/or types of subjects covered by
 the SFP];
 b) [assignment: list of types of named Objects covered by the SFP:
 c) [assignment: list of operations covered by the SFP].</nowiki>
-|Rework
-|This should be superceded by a general requirement about protection of all TSF data or sensitive data.
+|'''Rework.''' This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 |FDP_ACF.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] to objects based on the following: [assignment: list of subjects or users and objects controlled under the indicated SFP, and for each, the SFP-relevant security attributes, or named groups of SFP-relevant security attributes].</nowiki>
 | Retire
 This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 | FDP_ACF.1.2 <nowiki>The TSF shall enforce the following rules to determine if an operation among controlled subjects and controlled objects is allowed:[assignment: rules governing access among controlled subjects and/or users and controlled objects using controlled operations on controlled objects that allow to grant access down to the granularity of single subjects or users].</nowiki>
-| Retire
+| '''Retire.'''
 This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 | FDP_ACF.1.3 <nowiki>The TSF shall explicitly authorise access of subjects to objects based on the following additional rules: [assignment: rules, based on security attributes or other TSF data, that explicitly authorise access of subjects to objects].</nowiki>
-| Retire
+| '''Retire.'''
 This should be superceded by a general requirement about protection of all TSF data or sensitive data.
 |-
 | FDP_ACF.1.4 <nowiki>The TSF shall explicitly deny access of subjects to objects based on the following additional rules: [assignment: rules, based on security attributes or other TSF data, that explicitly deny access of subjects to objects].</nowiki>
@@ -112,7 +110,7 @@ none];
 c) Operations:
 i. Receiving network data from an unauthenticated external IT entity;
 ii. Sending network data to an unauthenticated IT entity by a subject within the TOE;</nowiki>
-|Rework
+|'''Rework.'''
 This can be captured as a management function as it relates to firewall configuration, so that required configuration can be captured.
 |-
 |FDP_IFF.1.1 <nowiki>The TSF shall enforce the Network Information Flow Control Policy based on the following types of subject and information security attributes:
@@ -132,7 +130,7 @@ ii. VLAN identifier,
 iii. [selection: [assignment: other network data information
 security attributes], no other security attributes]</nowiki>
 ].
-|Rework
+|'''Rework.'''
 This can be captured as a management function as it relates to firewall configuration, so that required configuration can be captured.
 |-
 |FDP_IFF.1.2 The TSF shall permit an information flow between a controlled subject and controlled information via a controlled operation if the following rules hold:
@@ -141,7 +139,7 @@ a) if the set of rules defined in accordance with the security attributes
 defined in FDP_IFF.1.3 define that the network data is discarded the network data shall not be delivered by the TOE to the intended recipient;
 b) if the set of rules defined in accordance with the security attributes defined in FDP_IFF.1.3 define that the network data is to be delivered unaltered the network data shall be delivered unaltered by the TOE to the intended recipient;
 c) if the set of rules defined in accordance with the security attributes defined in FDP_IFF.1.3 define another action to be taken than discarding the network data or delivering the data unaltered to the intended recipient, the TOE shall perform this action.
-| Retire
+| '''Retire.'''
 |-
 |FDP_IFF.1.3 <nowiki>
 The TSF shall enforce the following rules consisting of an identification when the rule fires and an action to be taken when the rule fires: Identification of network data using one or more of the following concepts: a)
@@ -155,23 +153,23 @@ intended recipient;
 c) [selection: and perform no other action, [assignment: other actions
 that are performed when the rule fires]].
 </nowiki>
-| Retire
+| '''Retire.'''
 |-
 |FDP_IFF.1.4 <nowiki>The TSF shall explicitly authorise an information flow based on the following rules: [assignment: rules, based on security attributes, that explicitly authorise information flows].</nowiki>
-| Retire
+| '''Retire.'''
 |-
 |FDP_IFF.1.5 <nowiki>The TSF shall explicitly deny an information flow based on the following rules: [assignment: rules, based on security attributes, that explicitly deny information flows].</nowiki>
-| Retire
+| '''Retire.'''
 |-
 |FDP_RIP.2.1 <nowiki>The TSF shall ensure that any previous information content of a resource is made unavailable upon the [selection: allocation of the resource to, de-allocation of the resource from] all objects, subjects or subject/object related TSF data before the resource is assigned or made available to another subject or user.
 </nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FIA_AFL.1.1 <nowiki>The TSF shall detect when an administrator-configurable positive integer within a range of acceptable values of unsuccessful authentication attempts for the authentication method password based authentication [assignment: other authentication method or none] occur related to [assignment: list of authentication events].</nowiki>
-|Retain
+|'''Retain.'''
 |-
 |FIA_AFL.1.2 <nowiki>When the defined number of unsuccessful authentication attempts has been met, the TSF shall: [assignment: list of actions].</nowiki>
-|Retain
+|'''Retain.'''
 |-
 |FIA_ATD.1.1 The TSF shall maintain the following list of security attributes belonging to individual human users:
 a) User identifier;
@@ -179,7 +177,7 @@ b) Group memberships;
 c) User password;
 d) Security roles;
 e) [assignment: other user security attributes].
-|Retire
+|'''Retire.'''
 We no longer need to state what sorts of elements in a local directory entry must be maintained by the OS.
 |-
 |FIA_UAU.1.1 The TSF shall allow
@@ -187,14 +185,14 @@ a) the information flow covered by the Network Information Flow
 Control Policy (for remote IT entities);
 b) [assignment: list of TSF other mediated actions]
 on behalf of the remote IT entity to be performed before the remote IT entity is authenticated.
-|Retire
+|'''Retire.'''
 |-
 |FIA_UAU.1.1 The TSF shall allow [assignment: list of TSF mediated actions] on behalf of the user to be performed before the user is authenticated.
-|Retire
+|'''Retire.'''
 |
 |-
 |FIA_UAU.1.2 The TSF shall require each user to be successfully authenticated before allowing any other TSF-mediated actions on behalf of that user.
-|Rework
+|'''Rework.'''
 |-
 |FIA_UAU.5.1 <nowiki>The TSF shall provide the following authentication mechanisms:
 a) Authentication based on username and password (for human users);
@@ -202,7 +200,7 @@ b) [selection: [assignment: list of other authentication mechanisms],
 none]
 to support user authentication.
 </nowiki>
-|Rework
+|'''Rework.'''
 This likely makes sense to capture as an optional requirement.
 |-
 |FIA_UAU.5.2 <nowiki>The TSF shall authenticate any user's claimed identity according to the following rules:
@@ -211,18 +209,18 @@ TOE-originated requests and with credentials stored by the TSF by default unless
 b) Users with expired passwords are [selection: required to create a new password after correctly entering the expired password, locked out until their password is reset by an administrator];
 c) [assignment: other rules describing how the multiple authentication mechanisms provide authentication and to which authentication policy it applies].
 </nowiki>
-|
+| '''Rework.'''
 |-
 | FIA_UAU.7.1 The TSF shall provide only obscured feedback to the user while the authentication is in progress.
-| Retire
+| '''Retire.'''
 This is not an implementation concern.
 |-
 | FIA_UID.1.1 The TSF shall allow [assignment: list of TSF mediated actions] on behalf of the user to be performed before the user is identified.
-| Retire
+| '''Retire.'''
 This is not an implementation concern.
 |-
 | FIA_UID.1.2 The TSF shall require each user to be successfully identified before allowing any other TSF-mediated actions on behalf of that user.
-| Retire
+| '''Retire.'''
 This is not an implementation concern.
 |-
 | FIA_USB.1.1 The TSF shall associate the following security attributes with subjects acting on the behalf of that human user:
@@ -230,22 +228,22 @@ a) The user identity;
 b) [assignment: list of security attributes used to enforce the access
 control policies, enforce the management policies, or used to satisfy
 auditing requirements];
-| Retire
+| '''Retire.'''
 This is not an implementation concern.
 |-
 | FIA_USB.1.2 The TSF shall enforce the following rules on the initial association of security attributes with subjects acting on the behalf of users: [assignment: rules for the initial association of attributes].
-| Retire
+| '''Retire.'''
 This is not an implementation concern.
 |-
 | FIA_USB.1.3 The TSF shall enforce the following rules governing changes to the security attributes associated with subjects acting on the behalf of users: [assignment: rules for the changing of attributes].
-| Retire
+| '''Retire.'''
 This is not an implementation concern.
 |-
 | FIA_PK_EXT.1.1 The TSF shall use [selection: X.509v3 certificates, public key cryptography] as defined by [assignment: RFC5280 or other method for key management/key validation if no X.509v3 certificates are used] to support authentication for [selection: IPSec, TLS, SSH] connections.
-| Retain
+| '''Retain.'''
 |-
 | FIA_PK_EXT.1.2 The TSF shall store and protect certificates and/or public keys from unauthorized deletion and modification.
-| Rework
+| '''Rework.'''
 |-
 | FMT_MOF.1.1 <nowiki>The TSF shall restrict the ability to modify the behaviour of the functions password based user authentication to [assignment: rules that need to be satisfied for other users to perform the operations] by allowing those users to specify rules for acceptable passwords that:
 a) allow for uppercase characters, lowercase characters, digits, and special characters to be used in passwords
@@ -253,7 +251,7 @@ b) define a minimum password length of 8 characters or more (at least up to 15 c
 c) define that passwords must have at least one digit and one special character
 d) reject passwords used by the same user before up to a history of at least 6 passwords
 </nowiki>
-| Retain]
+| '''Retain.'''
 |-
 | FMT_MSA.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] to restrict the ability to modify and [selection: change_default, query, delete, [assignment:
 other operations]] the security attributes of the objects covered by the SFP to the owner of the object and [assignment: rules that need to be satisfied for other users to perform the operations].</nowiki>
@@ -261,20 +259,20 @@ other operations]] the security attributes of the objects covered by the SFP to 
 |-
 |FMT_MSA.3.1(DAC) <nowiki>The TSF shall enforce the [assignment: access control SFP] to provide restrictive default values for security attributes that are used to enforce the
 SFP.</nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FMT_MSA.3.2(DAC) <nowiki>The TSF shall allow the [assignment: the authorised identified roles, or
 users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]] to specify alternative initial values to override the default values when an object or information is created.</nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FMT_MSA.3.1(NI) The TSF shall enforce the Network Information Flow Control Policy to provide [selection, choose one of: restrictive, permissive, [assignment: other property]] default values for security attributes that are used to enforce the SFP.
-|Retire
+|'''Retire.'''
 |-
 |FMT_MSA.4.1 <nowiki>The TSF shall use the following rules to set the value of security attributes for objects covered by an access control policy: [assignment: rules for setting the values of security attributes].</nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FMT_MTD.1.1(AE) <nowiki>The TSF shall restrict the ability to query, modify the set of audited events to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FMT_MTD.1.1(AS)
 |
@@ -304,12 +302,12 @@ users that satisfy the following rules: [assignment: rules that define when a us
 |
 |-
 |FMT_REV.1.1(USR) <nowiki>The TSF shall restrict the ability to revoke user security attributes defined by the SFP associated with the corresponding user under the control of the TSF to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FMT_REV.1.2(USR) <nowiki>The TSF shall enforce the following rules:
 a) The enforcement of the revocation of security-relevant authorizations with the next user-subject binding process during the next authentication of the user;
 b) [assignment: specification of other revocation rules].</nowiki>
-|Retire
+|'''Retire.'''
 |-
 |FMT_SMF_RMT.1.1 The TSF shall allow management functions also to be performed from a remote IT entity using a trusted channel established in accordance with the
 requirements stated in FTP_ITC.1.
