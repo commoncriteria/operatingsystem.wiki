@@ -4,7 +4,7 @@ This page presents discussion of which requirements from the [https://www.niap-c
 
 ==Analysis==
 
-{| class="wikitable"
+{| 
 ! style="text-align:left;"| Requirement
 !Recommendation
 !Rationale
