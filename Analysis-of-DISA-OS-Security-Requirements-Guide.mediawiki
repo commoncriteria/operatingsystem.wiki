@@ -94,27 +94,27 @@ To establish acceptance of the application usage policy, a click-through banner 
 |-
 | ''The operating system must enforce a delay of at least 4 seconds between logon prompts following a failed logon attempt.''
 <br/>Limiting the number of logon attempts over a certain time interval reduces the chances that an unauthorized user may gain access to an account.
-|
+| '''Rework.'' Some kind of guessing limit should be implemented, but the overall mechanism (or mechanisms) needs to be run through the TC.
 |-
 | ''The operating system must prevent the use of dictionary words for passwords.''
 <br/>If the operating system allows the user to select passwords based on dictionary words, then this increases the chances of password compromise by increasing the opportunity for successful guesses and brute-force attacks.
-|
+| '''Migrate.'' This is appropriate for a directory server.  Password-guessing is only a relevant threat against hashes stored on directory servers.
 |-
 | ''The operating system must, at a minimum, off-load interconnected systems in real time and off-load standalone systems weekly.''
 <br/>Information stored in one location is vulnerable to accidental or incidental deletion or alteration.
 
 Off-loading is a common process in information systems with limited audit storage capacity.
-|
+| ''Rework.'' This can be expressed as a requirement for configuring log transmission.
 |-
 | ''The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.''
 <br/>Use of weak or untested encryption algorithms undermines the purposes of utilizing encryption to protect data. The operating system must implement cryptographic modules adhering to the higher standards approved by the federal government since this provides assurance they have been tested and validated.
-|
+| ''Retire.'' This is redundant as it is already captured in law (''Federal Information Security Management Act of 2002'').
 |-
 | ''The operating system must generate audit records for all kernel module load, unload, and restart actions, and also for all program initiations.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retain.''' This is an action that should be audited.  Final expression to be in FAU_GEN.
 |-
 | ''The operating system must generate audit records for all account creations, modifications, disabling, and termination events.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
