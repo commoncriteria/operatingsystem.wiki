@@ -1,4 +1,4 @@
-A table with the DISA Requirements here.  Most of these should go into FMT_SMF or FMT_MOF.
+The following table is designed to facilitate migration of requirements from the DISA OS SRG to a Protection Profile for Operating Systems, and a DoD Annex which specifies configuration requirements.
 
 {| 
 ! style="text-align:left;"| Requirement
