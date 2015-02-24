@@ -4,7 +4,7 @@ __NOTOC__
 This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems.  It will serve as the basis for an Essential Security Requirements document.
 
 Previous documents are major inputs to this effort, and their content will be handled as outlined in the NIAP '''Way Ahead Statement on General-Purpose Operating Systems'':
-* [[Analysis of requirements from the General Purpose Operating System Protection Profile 3.9]]  
+* [[Analysis of Requirements from the General Purpose Operating System Protection Profile 3.9]]  
 * [[Analysis of requirements from DISA's OS Security Requirements Guide]].  
 
 ==Care-abouts==
