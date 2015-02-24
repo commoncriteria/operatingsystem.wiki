@@ -120,25 +120,25 @@ Audit records can be generated from various components within the information sy
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retain.''' This is an action that should be audited.  Final expression to be in FAU_GEN.
 |-
 | ''The operating system must generate audit records for all direct access to the information system.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retire.''' This is meaninglessly imprecise.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful accesses to objects occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retire.''' This is meaninglessly imprecise.
 |-
 | ''The operating system must generate audit records when concurrent logons to the same account occur from different sources.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Migrate.''' This is a reasonable expectation for a directory server (which is the only system capable of making such a determination).
 |-
 | ''The operating system must generate audit records showing starting and ending time for user access to the system.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
@@ -168,25 +168,25 @@ Audit records can be generated from various components within the information sy
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Rework.''' This is imprecise, but something meaningful could be expressed as an auditing requirement.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to delete security levels occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Rework.''' This is imprecise, but something meaningful could be expressed as an auditing requirement.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to delete privileges occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retire.''' It's not clear what this means.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to modify categories of information (e.g., classification levels) occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Rework.''' This is imprecise, but something along these lines could be expressed as an auditing requirement.
 |-
 | ''The operating system must limit the number of concurrent sessions to ten for all accounts and/or account types.''
 <br/>Operating system management includes the ability to control the number of users and user sessions that utilize an operating system. Limiting the number of allowed users and sessions per user is helpful in reducing the risks related to DoS attacks.
