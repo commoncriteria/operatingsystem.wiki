@@ -1,0 +1,1 @@
+A table with the DISA Requirements here.  Most of these should go into FMT_SMF or FMT_MOF.
