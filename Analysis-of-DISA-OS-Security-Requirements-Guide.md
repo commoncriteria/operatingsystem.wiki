@@ -1,6 +1,8 @@
 A table with the DISA Requirements here.  Most of these should go into FMT_SMF or FMT_MOF.
 
-{|
+{| 
+! style="text-align:left;"| Requirement
+!Recommendation and Rationale
 |-
 |The operating system must provide automated mechanisms for supporting account management functions.
 <br/>Enterprise environments make account management challenging and complex. A manual process for account management functions adds the risk of a potential oversight or other errors.
