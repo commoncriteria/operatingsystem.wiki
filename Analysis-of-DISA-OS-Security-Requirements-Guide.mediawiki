@@ -6,8 +6,6 @@ A table with the DISA Requirements here.  Most of these should go into FMT_SMF o
 |-
 |The operating system must provide automated mechanisms for supporting account management functions.
 <br/>Enterprise environments make account management challenging and complex. A manual process for account management functions adds the risk of a potential oversight or other errors.
-|
-|}
 
 A comprehensive account management process that includes automation helps to ensure accounts designated as requiring attention are consistently and promptly addressed. Examples include, but are not limited to, using automation to take action on multiple accounts designated as inactive, suspended or terminated, or by disabling accounts located in non-centralized account stores such as multiple servers. This requirement applies to all account types, including individual/user, shared, group, system, guest/anonymous, emergency, developer/manufacturer/vendor, temporary, and service.
 
