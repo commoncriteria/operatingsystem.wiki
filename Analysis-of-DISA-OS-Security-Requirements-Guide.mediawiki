@@ -12,11 +12,11 @@ A comprehensive account management process that includes automation helps to ens
 The automated mechanisms may reside within the operating system itself or may be offered by other infrastructure providing automated account management capabilities. Automated mechanisms may be composed of differing technologies that, when placed together, contain an overall automated mechanism supporting an organization's automated account management requirements.
 
 Account management functions include: assigning group or role membership; identifying account type; specifying user access authorizations (i.e., privileges); account removal, update, or termination; and administrative alerts. The use of automated mechanisms can include, for example: using email or text messaging to automatically notify account managers when users are terminated or transferred; using the information system to monitor account usage; and using automated telephonic notification to report atypical system account usage.
-| ''Retire.'' The expectation is meaninglessly imprecise.
+| '''Retire.''' The expectation is meaninglessly imprecise.
 |-
 | ''The operating system must enable an application firewall, if available.''
 <br/>Firewalls protect computers from network attacks by blocking or limiting access to open network ports. Application firewalls limit which applications are allowed to communicate over the network.
-| ''Retain.'' Include in DoD Annex as a DoD-required setting, corresponding to FMT_SMF requirement in PP.
+| '''Retain.''' Include in DoD Annex as a DoD-required setting, corresponding to FMT_SMF requirement in PP.
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
 <br/>If temporary user accounts remain active when no longer needed or for an excessive period, these accounts may be used to gain unauthorized access. To mitigate this risk, automated termination of all temporary accounts must be set upon account creation.
@@ -26,25 +26,25 @@ Temporary accounts are established as part of normal account activation procedur
 If temporary accounts are used, the operating system must be configured to automatically terminate these types of accounts after a DoD-defined time period of 72 hours.
 
 To address access requirements, many operating systems may be integrated with enterprise-level authentication/access mechanisms that meet or exceed access control policy requirements.
-| ''Migrate.'' This is appropriate for a directory server, which may be expected to identify accounts as temporary.
+| '''Migrate.''' This is appropriate for a directory server, which may be expected to identify accounts as temporary.
 |-
 | ''The operating system must audit all account creations.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply create a new account. Auditing of account creation mitigates this risk.
 
 To address access requirements, many operating systems may be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-| ''Retain.'' This is an action that should be audited.  Final expression to be in FAU_GEN.
+| '''Retain.''' This is an action that should be audited.  Final expression to be in FAU_GEN.
 |-
 | ''The operating system must enforce the limit of three consecutive invalid logon attempts by a user during a 15-minute time period.''
 <br/>By limiting the number of failed logon attempts, the risk of unauthorized system access via user password guessing, otherwise known as brute-force attacks, is reduced. Limits are imposed by locking the account.
-| ''Retain.'' The spirit of the requirement is reasonable and should be vetted through the NIAP TC.
+| '''Retain.''' The spirit of the requirement is reasonable and should be vetted through the NIAP TC.
 |-
 | ''The operating system must employ a deny-all, allow-by-exception firewall policy for allowing connections to other systems.''
 <br/>Failure to restrict network connectivity only to authorized systems permits inbound connections from malicious systems. It also permits outbound connections that may facilitate exfiltration of DoD data.
-| ''Rework.'' This is a reasonable expectation for configuration guidance in the DoD Annex. 
+| '''Rework.''' This is a reasonable expectation for configuration guidance in the DoD Annex. 
 |-
 | ''The operating system must limit the ability of non-privileged users to grant other users direct access to the contents of their home directories/folders.''
 <br/>Users' home directories/folders may contain information of a sensitive nature. Non-privileged users should coordinate any sharing of information with an SA through shared resources.
-| ''Retire.'' This is a ridiculous expectation when any user can easily email files to any other user.  The expectation that the OS should, by default, protect users' files from other users is fair game however.
+| '''Retire.''' This is a ridiculous expectation when any user can easily email files to any other user.  The expectation that the OS should, by default, protect users' files from other users is fair game however.
 |-
 | ''The operating system must display the Standard Mandatory DoD Notice and Consent Banner before granting local or remote access to the system.''
 <br/>Display of a standardized and approved use notification before granting access to the operating system ensures privacy and security notification verbiage used is consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance.
@@ -70,27 +70,27 @@ By using this IS (which includes any device attached to this IS), you consent to
 Use the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:
 
 "I've read & consent to terms in IS user agreem't."
-| ''Retain.'' This can be retained in some form as FTA_TAB.
+| '''Retain.''' This can be retained in some form as FTA_TAB.
 |-
 | ''The operating system must not allow an unattended or automatic logon to the system.''
 <br/>Failure to restrict system access to authenticated users negatively impacts operating system security.
-| ''Rework.'' This represents best practice for configuration, and should be included in at least a DoD Annex.
+| '''Rework.''' This represents best practice for configuration, and should be included in at least a DoD Annex.
 |-
 | ''The operating system must define default permissions for all authenticated users in such a way that the user can only read and modify their own files.''
 <br/>Setting the most restrictive default permissions ensures that when new accounts are created they do not have unnecessary access.
-| ''Rework.'' This will be handled by a general requirement in FDP.
+| '''Rework.''' This will be handled by a general requirement in FDP.
 |-
 | ''The operating system must be configured in accordance with the security configuration settings based on DoD security configuration or implementation guidance, including STIGs, NSA configuration guides, CTOs, and DTMs.''
 <br/>Configuring the operating system to implement organization-wide security implementation guides and security checklists ensures compliance with federal standards and establishes a common security baseline across DoD that reflects the most restrictive security posture consistent with operational requirements.
 
 Configuration settings are the set of parameters that can be changed in hardware, software, or firmware components of the system that affect the security posture and/or functionality of the system. Security-related parameters are those parameters impacting the security state of the system, including the parameters required to satisfy other security control requirements. Security-related parameters include, for example: registry settings; account, file, directory permission settings; and settings for functions, ports, protocols, services, and remote connections.
-| ''Retire.'' This is tautological.
+| '''Retire.''' This is tautological.
 |-
 | ''The operating system must display the Standard Mandatory DoD Notice and Consent Banner until users acknowledge the usage conditions and take explicit actions to log on for further access.''
 <br/>The banner must be acknowledged by the user prior to allowing the user access to the operating system. This provides assurance that the user has seen the message and accepted the conditions for access. If the consent banner is not acknowledged by the user, DoD will not be in compliance with system use notifications required by law.
 
 To establish acceptance of the application usage policy, a click-through banner at system logon is required. The system must prevent further activity until the user executes a positive action to manifest agreement by clicking on a box indicating "OK".
-| ''Rework.'' This is a configuration requirement that can be handled with annotation in the DoD Annex.
+| '''Rework.''' This is a configuration requirement that can be handled with annotation in the DoD Annex.
 |-
 | ''The operating system must enforce a delay of at least 4 seconds between logon prompts following a failed logon attempt.''
 <br/>Limiting the number of logon attempts over a certain time interval reduces the chances that an unauthorized user may gain access to an account.
