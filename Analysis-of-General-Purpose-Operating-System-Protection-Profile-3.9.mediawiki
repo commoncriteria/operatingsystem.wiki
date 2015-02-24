@@ -21,7 +21,7 @@ f) explicit modifications of access rights to objects covered by the access
 control policies; and
 g) other specifically defined auditable events as defined in the table in
 FAU_GEN.1.2.
-| '''Retain.'''
+| '''Retain.'''  The required/desired audit events will be captured in a compact form.
 |-
 |FAU_GEN.1.2 The TSF shall record within each audit record at least the following information:
 a) Date and time of the event, type of event, subject identity (if applicable),
@@ -29,12 +29,12 @@ and outcome (success or failure) of the event; and
 b) for all management SFRs included in the Security Target: the
 identity of the user that performed/attempted to perform the management operation, an identification of what was managed and the indication what the administrative user has changed as part of the management operation, and
 c) For each audit event type, based on the auditable event definitions of the functional components included in the following table:
-| '''Retain.'''
-Rework some language
+| '''Retain.'''  
+Rework language to be more compact/concise.
 |-
 |FAU_GEN.2.1 For audit events resulting from actions of identified users, the TSF shall be able to associate each auditable event with the identity of the user that caused the
 event.
-| '''Retire.'''
+| '''Retire.'''  
 This is redundant to FAU_GEN.1.2, which records user identity.
 |-
 | FAU_SAR.1.1 The TSF shall provide [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]] with the capability to read [assignment: list of audit information] from the audit records.
