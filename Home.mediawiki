@@ -7,6 +7,8 @@ Previous documents are major inputs to this effort, and their content will be ha
 * [[Analysis of General Purpose Operating System Protection Profile 3.9]]  
 * [[Analysis of DISA OS Security Requirements Guide]]
 
+The intent of this PP effort is to succeed these documents.
+
 ==Care-abouts==
 Security functionality that actually has an impact on a system's resistance to attack, or resistance to malware persistence after an attack: 
 * Anti-exploitation features
