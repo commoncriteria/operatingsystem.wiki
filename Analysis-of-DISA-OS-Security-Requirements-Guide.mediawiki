@@ -236,7 +236,7 @@ Automated monitoring of remote access sessions allows organizations to detect cy
 Remote access is access to DoD nonpublic information systems by an authorized user (or an information system) communicating through an external, non-organization-controlled network. Remote access methods include, for example, dial-up, broadband, and wireless.
 
 Encryption provides a means to secure the remote connection to prevent unauthorized access to the data traversing the remote access connection (e.g., RDP), thereby providing a degree of confidentiality. The encryption strength of a mechanism is selected based on the security categorization of the information.
-| '''Retire.''' "DoD" does not approve encryption.  This is exclusively the domain of NIST and NSA.  WTF is going on here?
+| '''Rework.''' The PP will contain requirements for establishing a trusted channel.  Also, approval of encryption is the domain of NIST and NSA.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to modify security objects occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
