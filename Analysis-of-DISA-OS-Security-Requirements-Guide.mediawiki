@@ -144,25 +144,25 @@ Audit records can be generated from various components within the information sy
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retain.''' This is exactly what FAU_GEN.1.2 is for.
 |-
 | ''The audit system must be configured to audit the loading and unloading of dynamic kernel modules.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one. 
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retain.''' This is exactly what FAU_GEN.1.2 is for.
 |-
 | ''The operating system must generate audit records for privileged activities or other system-level access.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retain.''' This is exactly what FAU_GEN.1.1 is for, although this needs to get a lot more precise.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful logon attempts occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retain.''' This is exactly what FAU_GEN.1.1 is for.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to delete security objects occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
@@ -192,7 +192,7 @@ Audit records can be generated from various components within the information sy
 <br/>Operating system management includes the ability to control the number of users and user sessions that utilize an operating system. Limiting the number of allowed users and sessions per user is helpful in reducing the risks related to DoS attacks.
 
 This requirement addresses concurrent sessions for information system accounts and does not address concurrent sessions by single users via multiple system accounts. The maximum number of concurrent sessions should be defined based upon mission needs and the operational environment for each system.
-|
+| '''Retire.''' It's not clear what this means.  
 |-
 | ''The operating system must retain a users session lock until that user reestablishes access using established identification and authentication procedures.''
 <br/>A session lock is a temporary action taken when a user stops work and moves away from the immediate physical vicinity of the information system but does not want to log out because of the temporary nature of the absence.
