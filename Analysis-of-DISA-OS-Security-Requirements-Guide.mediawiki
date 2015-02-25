@@ -440,29 +440,29 @@ The number of changed characters refers to the number of changes required with r
 |-
 | ''The operating system must store only encrypted representations of passwords.''
 <br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
-|
+| '''Migrate.''' This is important for a directory server, but not for a client system whose compromise automatically implies the loss of all local account information and credentials.
 |-
 | ''The operating system must transmit only encrypted representations of passwords.''
 <br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
-|
+| '''Retire.''' This is good general guidance, but doesn't say anything precise/actionable.
 |-
 | ''Operating systems must enforce 24 hours/1 day as the minimum password lifetime.''
 <br/>Enforcing a minimum password lifetime helps to prevent repeated password changes to defeat the password reuse or history enforcement requirement. If users are allowed to immediately and continually change their password, then the password could be repeatedly changed in a short period of time to defeat the organization's policy regarding password reuse.
-|
+|'''Retire.''' Is this a real problem, or just more password fetishism?
 |-
 | ''Operating systems must enforce a 60-day maximum password lifetime restriction.''
 <br/>Any password, no matter how complex, can eventually be cracked. Therefore, passwords need to be changed periodically. If the operating system does not limit the lifetime of passwords and force users to change their passwords, there is the risk that the operating system passwords could be compromised.
-|
+|'''Migrate.''' This is reasonable for a directory server, where the threat of password hash harvesting exists.
 |-
 | ''The operating system must prohibit password reuse for a minimum of five generations.''
 <br/>Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks. If the information system or application allows the user to consecutively reuse their password when that password has exceeded its defined lifetime, the end result is a password that is not changed as per policy requirements.
-|
+|'''Migrate.''' This is reasonable for a directory server, where the threat of password hash harvesting exists.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to access categories of information (e.g., classification levels) occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+|'''Rework.''' This is an action that should be audited, but the expression here is not clear.  Final expression to be in FAU_GEN.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to access security objects occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
