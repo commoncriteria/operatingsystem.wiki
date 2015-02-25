@@ -1093,7 +1093,7 @@ Logical access restrictions include, for example, controls that restrict access 
 |-
 | ''The operating system must produce audit records containing information to establish the identity of any individual or process associated with the event.''
 <br/>Without information that establishes the identity of the subjects (i.e., users or processes acting on behalf of users) associated with the events, security personnel cannot determine responsibility for the potentially harmful event.
-|
+| '''Rework.''' This is hilariously vague as-is, but likely provides inspiration for requirements in FAU_GEN.1.2.
 |-
 | ''The operating system must protect audit tools from unauthorized access.''
 <br/>Protecting audit information also includes identifying and protecting the tools used to view and manipulate log data. Therefore, protecting audit tools is necessary to prevent unauthorized operation on audit information.
@@ -1101,7 +1101,7 @@ Logical access restrictions include, for example, controls that restrict access 
 Operating systems providing tools to interface with audit information will leverage user permissions and roles identifying the user accessing the tools and the corresponding rights the user enjoys in order to make access decisions regarding the access to audit tools.
 
 Audit tools include, but are not limited to, vendor-provided and open source audit tools needed to successfully view and manipulate audit information system activity and records. Audit tools include custom queries and report generators.
-|
+|'''Rework.''' This should be reworked into a general requirement about the TSF protecting itself.
 |-
 | ''The operating system must protect audit tools from unauthorized modification.''
 <br/>Protecting audit information also includes identifying and protecting the tools used to view and manipulate log data. Therefore, protecting audit tools is necessary to prevent unauthorized operation on audit information.
@@ -1109,7 +1109,7 @@ Audit tools include, but are not limited to, vendor-provided and open source aud
 Operating systems providing tools to interface with audit information will leverage user permissions and roles identifying the user accessing the tools and the corresponding rights the user has in order to make access decisions regarding the modification of audit tools.
 
 Audit tools include, but are not limited to, vendor-provided and open source audit tools needed to successfully view and manipulate audit information system activity and records. Audit tools include custom queries and report generators.
-|
+|'''Rework.''' This should be reworked into a general requirement about the TSF protecting itself.
 |-
 | ''The operating system must protect audit tools from unauthorized deletion.''
 <br/>Protecting audit information also includes identifying and protecting the tools used to view and manipulate log data. Therefore, protecting audit tools is necessary to prevent unauthorized operation on audit information.
@@ -1117,13 +1117,13 @@ Audit tools include, but are not limited to, vendor-provided and open source aud
 Operating systems providing tools to interface with audit information will leverage user permissions and roles identifying the user accessing the tools and the corresponding rights the user has in order to make access decisions regarding the deletion of audit tools.
 
 Audit tools include, but are not limited to, vendor-provided and open source audit tools needed to successfully view and manipulate audit information system activity and records. Audit tools include custom queries and report generators.
-|
+|'''Rework.''' This should be reworked into a general requirement about the TSF protecting itself.
 |-
 | ''The operating system must notify designated personnel if baseline configurations are changed in an unauthorized manner.''
 <br/>Unauthorized changes to the baseline configuration could make the system vulnerable to various attacks or allow unauthorized access to the operating system. Changes to operating system configurations can have unintended side effects, some of which may be relevant to security.
 
 Detecting such changes and providing an automated response can help avoid unintended, negative consequences that could ultimately affect the security state of the operating system. The operating system's IMO/ISSO and SAs must be notified via email and/or monitoring system trap when there is an unauthorized modification of a configuration item.
-|
+|'''Retire.''' Vague. How does this translate into security functionality or security configuration requirements?
 |-
 | ''The operating system must prohibit user installation of system software without explicit privileged status.''
 <br/>Allowing regular users to install software, without explicit privileges, creates the risk that untested or potentially malicious software will be installed on the system. Explicit privileges (escalated or administrative privileges) provide the regular user with explicit capabilities and control that exceeds the rights of a regular user.
@@ -1131,7 +1131,7 @@ Detecting such changes and providing an automated response can help avoid uninte
 Operating system functionality will vary, and while users are not permitted to install unapproved software, there may be instances where the organization allows the user to install approved software packages, such as from an approved software repository.
 
 The operating system or software configuration management utility must enforce control of software installation by users based upon what types of software installations are permitted (e.g., updates and security patches to existing software) and what types of installations are prohibited (e.g., software whose pedigree with regard to being potentially malicious is unknown or suspect) by the organization.
-|
+|'''Rework.''' This should be reworked into a general requirement about the TSF protecting itself.  Randomly choosing parts of the TOE that need to be protected just generates a larger document.
 |-
 | ''The operating system must limit privileges to change software resident within software libraries.''
 <br/> If the operating system were to allow any user to make changes to software libraries, then those changes might be implemented without undergoing the appropriate testing and approvals that are part of a robust change management process.
