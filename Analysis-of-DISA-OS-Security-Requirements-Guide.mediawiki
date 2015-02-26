@@ -765,7 +765,7 @@ This is not applicable if DNSSEC is not implemented on the local network.
 |-
 | ''The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.''
 <br/>Use of weak or untested encryption algorithms undermines the purposes of utilizing encryption to protect data. The operating system must implement cryptographic modules adhering to the higher standards approved by the federal government since this provides assurance they have been tested and validated.
-|
+|'''Retire.''' We are not the NSA crypto police.
 |-
 | ''The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.''
 <br/>Unapproved mechanisms that are used for authentication to the cryptographic module are not verified and therefore cannot be relied upon to provide confidentiality or integrity, and DoD data may be compromised.
@@ -833,7 +833,7 @@ Audit reduction is a process that manipulates collected audit information and or
 <br/>Without providing this capability, an account may be created without a password. Non-repudiation cannot be guaranteed once an account is created if a user is not forced to change the temporary password upon initial logon.
 
 Temporary passwords are typically used to allow access when new accounts are created or passwords are changed. It is common practice for administrators to create temporary passwords for user accounts which allow the users to log on, yet force them to change the password once they have successfully authenticated.
-|
+|'''Migrate.''' This only makes sense for a directory server.
 |-
 | ''The operating system must be configured such that emergency administrator accounts are never automatically removed or disabled.''
 <br/>Emergency administrator accounts are privileged accounts which are established in response to crisis situations where the need for rapid account activation is required. Therefore, emergency account activation may bypass normal account authorization processes. If these accounts are automatically disabled, system maintenance during emergencies may not be possible, thus adversely affecting system availability. 
@@ -841,7 +841,7 @@ Temporary passwords are typically used to allow access when new accounts are cre
 Emergency administrator accounts are different from infrequently used accounts (i.e., local logon accounts used by system administrators when network or normal logon/access is not available). Infrequently used accounts also remain available and are not subject to automatic termination dates. However, an emergency administrator account is normally a different account which is created for use by vendors or system maintainers.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access mechanisms that meet or exceed access control policy requirements.
-|
+|'''Migrate.''' This only makes sense for a directory server.
 |-
 | ''The operating system must authenticate all endpoint devices before establishing a local, remote, and/or network connection using bidirectional authentication that is cryptographically based.''
 <br/>Without authenticating devices, unidentified or unknown devices may be introduced, thereby facilitating malicious activity. Bidirectional authentication provides stronger safeguards to validate the identity of other devices for connections that are of greater risk.
@@ -851,7 +851,7 @@ Bidirectional authentication solutions include, but are not limited to, IEEE 802
 A local connection is any connection with a device communicating without the use of a network. A network connection is any connection with a device that communicates through a network (e.g., local area network, wide area network, or the Internet). A remote connection is any connection with a device communicating through an external network (e.g., the Internet).
 
 Because of the challenges of applying this requirement on a large scale, organizations are encouraged to only apply this requirement to those limited number (and type) of devices that truly need to support this capability.
-|
+|'''Rework.''' This will be captured as a trusted channel requirement, e.g. FTP_ITC.
 |-
 | ''The operating system must authenticate peripherals before establishing a connection.''
 <br/>Without authenticating devices, unidentified or unknown devices may be introduced, thereby facilitating malicious activity.
