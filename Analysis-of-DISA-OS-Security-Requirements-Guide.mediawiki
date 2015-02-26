@@ -16,7 +16,7 @@ Account management functions include: assigning group or role membership; identi
 |-
 | ''The operating system must enable an application firewall, if available.''
 <br/>Firewalls protect computers from network attacks by blocking or limiting access to open network ports. Application firewalls limit which applications are allowed to communicate over the network.
-| '''Retain.''' Include in DoD Annex as a DoD-required setting, corresponding to FMT_SMF requirement in PP.
+| '''Rework.''' Include in DoD Annex as a DoD-required setting, corresponding to selection-based FMT_SMF requirement in PP.
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
 <br/>If temporary user accounts remain active when no longer needed or for an excessive period, these accounts may be used to gain unauthorized access. To mitigate this risk, automated termination of all temporary accounts must be set upon account creation.
@@ -324,7 +324,7 @@ When availability is an overriding concern, other approved actions in response t
 Segregation of logging data to multiple disparate computer systems is counterproductive and makes log analysis and log event alarming difficult to implement and manage, particularly when the system has multiple logging components writing to different locations or systems.
 
 To support the centralized capability, the operating system must be able to provide the information in a format that can be extracted and used, allowing the application performing the centralization of the log records to meet this requirement.
-| '''Retire.''' This is a demonstration of the very profound misunderstanding of 800-53 upon which all SRGs are based.
+| '''Retire.''' This demonstrates the very profound misunderstanding of 800-53 upon which all SRGs are based.  The information system in this case (and indeed, generally) is not a computer, but an entire network of interconnected systems.
 |-
 | ''The operating system must provide the capability to filter audit records for events of interest based upon all audit fields within audit records.''
 <br/>The ability to specify the event criteria that are of interest provides the individuals reviewing the logs with the ability to quickly isolate and identify these events without having to review entries that are of little or no consequence to the investigation. Without this capability, forensic investigations are impeded.
@@ -332,13 +332,13 @@ To support the centralized capability, the operating system must be able to prov
 Events of interest can be identified by the content of specific audit record fields, including, for example, identities of individuals, event types, event locations, event times, event dates, system resources involved, IP addresses involved, or information objects accessed. Organizations may define audit event criteria to any degree of granularity required, for example, locations selectable by general networking location (e.g., by network or subnetwork) or selectable by specific information system component.
 
 This requires operating systems to provide the capability to customize audit record reports based on all available criteria.
-|
+| '''Retire.''' This is a requirement for a log server.  It is also not something we need to express, since any log server could be reasonably expected to do.
 |-
 | ''The operating system must use internal system clocks to generate time stamps for audit records.''
 <br/>Without an internal clock used as the reference for the time stored on each event to provide a trusted common reference for the time, forensic analysis would be impeded. Determining the correct time a particular event occurred on a system is critical when conducting forensic analysis and investigating system events.
 
 If the internal clock is not used, the system may not be able to provide time stamps for log messages. Additionally, externally generated time stamps may not be accurate.
-|
+|'''Retire.''' Where else would it get time time from?
 |-
 | ''The operating system must protect audit information from unauthorized read access.''
 <br/>Unauthorized disclosure of audit records can reveal system and configuration data to attackers, thus compromising its confidentiality.
@@ -352,7 +352,7 @@ Audit information includes all information (e.g., audit records, audit settings,
 To ensure the veracity of audit information, the operating system must protect audit information from unauthorized modification.
 
 Audit information includes all information (e.g., audit records, audit settings, audit reports) needed to successfully audit information system activity.
-|
+| '''Rework.''' This will be captured in a general requirement about protecting TSF and sensitive data.
 |-
 | ''The operating system must protect audit information from unauthorized deletion.''
 <br/>If audit information were to become compromised, then forensic analysis and discovery of the true source of potentially malicious system activity is impossible to achieve.
@@ -360,7 +360,7 @@ Audit information includes all information (e.g., audit records, audit settings,
 To ensure the veracity of audit information, the operating system must protect audit information from unauthorized deletion. This requirement can be achieved through multiple methods, which will depend upon system architecture and design.
 
 Audit information includes all information (e.g., audit records, audit settings, audit reports) needed to successfully audit information system activity.
-|
+| '''Rework.''' This will be captured in a general requirement about protecting TSF and sensitive data.
 |-
 | ''The operating system must provide audit record generation capability for DoD-defined auditable events for all operating system components.''
 <br/>Without the capability to generate audit records, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
@@ -378,11 +378,11 @@ DoD has defined the list of events for which the operating system will provide a
 3) All account creations, modifications, disabling, and terminations; and 
 
 4) All kernel module load, unload, and restart actions.
-|
+| '''Retain.''' This is redundant to other requirements in this SRG, which will also be expressed in FAU_GEN.
 |-
 | ''The operating system must allow only the ISSM (or individuals or roles appointed by the ISSM) to select which auditable events are to be audited.''
 <br/>Without the capability to restrict which roles and individuals can select which events are audited, unauthorized personnel may be able to prevent the auditing of critical events. Misconfigured audits may degrade the system's performance by overwhelming the audit log. Misconfigured audits may also make it more difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
-|
+| '''Rework.''' This will be captured in a general requirement about protecting TSF and sensitive data.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful attempts to access privileges occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
@@ -418,25 +418,25 @@ Both the holders of a digital certificate and the issuing authority must protect
 <br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
 
 Password complexity is one factor of several that determines how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
-|
+| '''Migrate.''' This is an appropriate requirement for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
 <br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
 
 Password complexity is one factor of several that determines how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
-|
+| '''Migrate.''' This is an appropriate requirement for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
 <br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
 
 Password complexity is one factor of several that determines how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
-|
+| '''Migrate.''' This is an appropriate requirement for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must require the change of at least eight of the total number of characters when passwords are changed.''
 <br/> If the operating system allows the user to consecutively reuse extensive portions of passwords, this increases the chances of password compromise by increasing the window of opportunity for attempts at guessing and brute-force attacks.
 
 The number of changed characters refers to the number of changes required with respect to the total number of positions in the current password. In other words, characters may be the same within the two passwords; however, the positions of the like characters must be different.
-|
+| '''Migrate.''' This is an appropriate requirement for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must store only encrypted representations of passwords.''
 <br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
@@ -448,7 +448,7 @@ The number of changed characters refers to the number of changes required with r
 |-
 | ''Operating systems must enforce 24 hours/1 day as the minimum password lifetime.''
 <br/>Enforcing a minimum password lifetime helps to prevent repeated password changes to defeat the password reuse or history enforcement requirement. If users are allowed to immediately and continually change their password, then the password could be repeatedly changed in a short period of time to defeat the organization's policy regarding password reuse.
-|'''Retire.''' Is this a real problem, or just more password fetishism?
+|'''Retire.''' Is this a real problem, or just more password fetishism?  In any case, it's only appropriate for a directory server.
 |-
 | ''Operating systems must enforce a 60-day maximum password lifetime restriction.''
 <br/>Any password, no matter how complex, can eventually be cracked. Therefore, passwords need to be changed periodically. If the operating system does not limit the lifetime of passwords and force users to change their passwords, there is the risk that the operating system passwords could be compromised.
@@ -468,7 +468,7 @@ Audit records can be generated from various components within the information sy
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-|
+| '''Retire.''' What does this mean?
 |-
 | ''The operating system must shut down the information system, restart the information system, and/or notify the system administrator when anomalies in the operation of any security functions are discovered.''
 <br/>If anomalies are not acted upon, security functions may fail to secure the system. 
@@ -478,7 +478,7 @@ Security function is defined as the hardware, software, and/or firmware of the i
 Notifications provided by information systems include messages to local computer consoles, and/or hardware indications, such as lights.
 
 This capability must take into account operational requirements for availability for selecting an appropriate response. The organization may choose to shut down or restart the information system upon security function anomaly detection.
-|
+|'''Retire.''' No idea what this would actually mean.
 |-
 | ''The operating system must perform verification of the correct operation of security functions: upon system start-up and/or restart; upon command by a user with privileged access; and/or every 30 days.''
 <br/>Without verification of the security functions, security functions may not operate correctly and the failure may go unnoticed. Security function is defined as the hardware, software, and/or firmware of the information system responsible for enforcing the system security policy and supporting the isolation of code and data on which the protection is based. Security functionality includes, but is not limited to, establishing system accounts, configuring access authorizations (i.e., permissions, privileges), setting events to be audited, and setting intrusion detection parameters.
@@ -486,23 +486,23 @@ This capability must take into account operational requirements for availability
 Notifications provided by information systems include, for example, electronic alerts to system administrators, messages to local computer consoles, and/or hardware indications, such as lights.
 
 This requirement applies to operating systems performing security function verification/testing and/or systems and environments that require this functionality.
-|
+| '''Rework.''' This will be expressed as a secure boot requirement, which verifies critical security functionality at boot time.
 |-
 | ''The operating system must verify correct operation of all security functions.''
 <br/>Without verification of the security functions, security functions may not operate correctly and the failure may go unnoticed. Security function is defined as the hardware, software, and/or firmware of the information system responsible for enforcing the system security policy and supporting the isolation of code and data on which the protection is based. Security functionality includes, but is not limited to, establishing system accounts, configuring access authorizations (i.e., permissions, privileges), setting events to be audited, and setting intrusion detection parameters.
 
 This requirement applies to operating systems performing security function verification/testing and/or systems and environments that require this functionality.
-|
+|'''Retire.''' More vague, meaningless drivel.
 |-
 | ''The operating system must remove all software components after updated versions have been installed.''
 <br/>Previous versions of software components that are not removed from the information system after updates have been installed may be exploited by adversaries. Some information technology products may remove older versions of software automatically from the information system.
-|
+|'''Rework.''' This will be captured in the trusted update requirement, as part of software packaging for update.
 |-
 | ''The operating system must implement address space layout randomization to protect its memory from unauthorized code execution.''
 <br/>Some adversaries launch attacks with the intent of executing code in non-executable regions of memory or in memory locations that are prohibited. Security safeguards employed to protect memory include, for example, data execution prevention and address space layout randomization. Data execution prevention safeguards can either be hardware-enforced or software-enforced with hardware providing the greater strength of mechanism.
 
 Examples of attacks are buffer overflow attacks.
-| '''Retain.''' We are all over this.
+| '''Retain.''' We are all over this.  
 |-
 | ''The operating system must implement non-executable data to protect its memory from unauthorized code execution.''
 <br/>Some adversaries launch attacks with the intent of executing code in non-executable regions of memory or in memory locations that are prohibited. Security safeguards employed to protect memory include, for example, data execution prevention and address space layout randomization. Data execution prevention safeguards can either be hardware-enforced or software-enforced with hardware providing the greater strength of mechanism.
@@ -514,7 +514,7 @@ Examples of attacks are buffer overflow attacks.
 <br/>A common vulnerability of operating system is unpredictable behavior when invalid inputs are received. This requirement guards against adverse or unintended system behavior caused by invalid inputs, where information system responses to the invalid input may be disruptive or cause the system to fail into an unsafe state.
 
 The behavior will be derived from the organizational and system requirements and includes, but is not limited to, notification of the appropriate personnel, creating an audit record, and rejecting invalid input.
-|'''Retire.''' This is vague.
+|'''Retire.''' Vague/meaningless.
 |-
 | ''The operating system must maintain the confidentiality and integrity of information during reception.''
 <br/>Information can be either unintentionally or maliciously disclosed or modified during reception, including, for example, during aggregation, at protocol transformation points, and during packing/unpacking. These unauthorized disclosures or modifications compromise the confidentiality or integrity of the information.
@@ -645,7 +645,7 @@ A non-privileged account is any information system account with authorizations o
 Network access is any access to an application by a user (or process acting on behalf of a user) where said access is obtained through a network connection.
 
 The DoD CAC with DoD-approved PKI is an example of multifactor authentication.
-|
+|'''Retain.''' This is likely to be an optional or objective requirement which DoD may wish to state is mandatory.
 |-
 | ''The operating system must use multifactor authentication for local access to privileged accounts.''
 <br/>To assure accountability and prevent unauthenticated access, privileged users must utilize multifactor authentication to prevent potential misuse and compromise of the system.
@@ -662,7 +662,7 @@ A privileged account is defined as an operating system account with authorizatio
 Local access is defined as access to an organizational information system by a user (or process acting on behalf of a user) communicating through a direct connection without the use of a network.
 
 The DoD CAC with DoD-approved PKI is an example of multifactor authentication.
-|
+|'''Retain.''' This is likely to be an optional or objective requirement which DoD may wish to state is mandatory.
 |-
 | ''The operating system must use multifactor authentication for local access to non-privileged accounts.''
 <br/>To assure accountability, prevent unauthenticated access, and prevent misuse of the system, non-privileged users must utilize multifactor authentication for local access.
@@ -679,7 +679,7 @@ A non-privileged account is defined as an operating system account with authoriz
 Local access is defined as access to an organizational information system by a user (or process acting on behalf of a user) communicating through a direct connection without the use of a network.
 
 The DoD CAC with DoD-approved PKI is an example of multifactor authentication.
-|
+|'''Why are we stating this as 3 separate requirements?'''  Are the contractors paid by the requirement?
 |-
 | ''The operating system must require individuals to be authenticated with an individual authenticator prior to using a group authenticator.''
 <br/>To assure individual accountability and prevent unauthorized access, organizational users must be individually identified and authenticated.
@@ -701,7 +701,7 @@ An authentication process resists replay attacks if it is impractical to achieve
 A privileged account is any information system account with authorizations of a privileged user.
 
 Techniques used to address this include protocols using nonces (e.g., numbers generated for a specific one-time use) or challenges (e.g., TLS, WS_Security). Additional techniques include time-synchronous or challenge-response one-time authenticators.
-|
+|'''Retire.''' Vague.
 |-
 | ''The operating system must implement replay-resistant authentication mechanisms for network access to non-privileged accounts.''
 <br/>A replay attack may enable an unauthorized user to gain access to the operating system. Authentication sessions between the authenticator and the operating system validating the user credentials must not be vulnerable to a replay attack.
@@ -711,19 +711,19 @@ An authentication process resists replay attacks if it is impractical to achieve
 A non-privileged account is any operating system account with authorizations of a non-privileged user.
 
 Techniques used to address this include protocols using nonces (e.g., numbers generated for a specific one-time use) or challenges (e.g., TLS, WS_Security). Additional techniques include time-synchronous or challenge-response one-time authenticators.
-|
+|'''Retire.''' Vague.
 |-
 | ''The operating system must uniquely identify peripherals before establishing a connection.''
 <br/>Without identifying devices, unidentified or unknown devices may be introduced, thereby facilitating malicious activity.
 
 Peripherals include, but are not limited to, such devices as flash drives, external storage, and printers.
-|
+|'''Retain.''' This is interesting.
 |-
 | ''The operating system must disable account identifiers (individuals, groups, roles, and devices) after 35 days of inactivity.''
 <br/>Inactive identifiers pose a risk to systems and applications because attackers may exploit an inactive identifier and potentially obtain undetected access to the system. Owners of inactive accounts will not notice if unauthorized access to their user account has been obtained.
 
 Operating systems need to track periods of inactivity and disable application identifiers after 35 days of inactivity.
-|
+|'''Migrate.''' This is appropriate for a directory server, which manages multiple accounts.
 |-
 | ''The operating system must only allow the use of DoD PKI-established certificate authorities for verification of the establishment of protected sessions.''
 <br/>Untrusted Certificate Authorities (CA) can issue certificates, but they may be issued by organizations or individuals that seek to compromise DoD systems or by organizations with insufficient security controls. If the CA used for verifying the certificate is not a DoD-approved CA, trust of this CA has not been established.
@@ -773,7 +773,7 @@ This is not applicable if DNSSEC is not implemented on the local network.
 Operating systems utilizing encryption are required to use FIPS-compliant mechanisms for authenticating to cryptographic modules. 
 
 FIPS 140-2 is the current standard for validating that mechanisms used to access cryptographic modules utilize authentication that meets DoD requirements. This allows for Security Levels 1, 2, 3, or 4 for use on a general purpose computing system.
-|
+|'''Retire.''' We are not the FIPS police.
 |-
 | ''The operating system must verify remote disconnection at the termination of nonlocal maintenance and diagnostic sessions, when used for nonlocal maintenance sessions.''
 <br/>If the remote connection is not closed and verified as closed, the session may remain open and be exploited by an attacker; this is referred to as a zombie session. Remote connections must be disconnected and verified as disconnected when nonlocal maintenance sessions have been terminated and are no longer available for use.
@@ -787,7 +787,7 @@ Nonlocal maintenance and diagnostic activities are those activities conducted by
 This requirement applies to hardware/software diagnostic test equipment or tools. This requirement does not cover hardware/software components that may support information system maintenance, yet are a part of the system (e.g., the software implementing "ping," "ls," "ipconfig," or the hardware and software implementing the monitoring port of an Ethernet switch).
 
 The operating system can meet this requirement through leveraging a cryptographic module.
-|
+|'''Rework.''' There will be a requirement for establishing a trusted channel for all management activities.
 |-
 | ''The operating system must uniquely identify and must authenticate non-organizational users (or processes acting on behalf of non-organizational users).''
 <br/>Lack of authentication and identification enables non-organizational users to gain access to the application or possibly other information systems and provides an opportunity for intruders to compromise resources within the application or information system.
@@ -795,7 +795,7 @@ The operating system can meet this requirement through leveraging a cryptographi
 Non-organizational users include all information system users other than organizational users, which include organizational employees or individuals the organization deems to have equivalent status of an employee (e.g., contractors and guest researchers).
 
 Non-organizational users shall be uniquely identified and authenticated for all accesses other than those accesses explicitly identified and documented by the organization when related to the use of anonymous access.
-|
+|'''Retire.''' Every OS does this.  Why are we stating this?
 |-
 | ''The operating system must implement cryptographic mechanisms to protect the integrity of nonlocal maintenance and diagnostic communications, when used for nonlocal maintenance sessions.''
 <br/>Privileged access contains control and configuration information and is particularly sensitive, so additional protections are necessary. This is maintained by using cryptographic mechanisms, such as a hash function or digital signature, to protect integrity. 
@@ -1049,19 +1049,19 @@ By using this IS (which includes any device attached to this IS), you consent to
 Use the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:
 
 "I've read & consent to terms in IS user agreem't."
-|
+|'''Rework.''' This is reasonable to include in the DoD Annex.
 |-
 | ''The operating system must audit all account modifications.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply modify an existing account. Auditing of account modification is one method for mitigating this risk.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+| '''Retain.''' This is a reasonable expectation for an audit rule.
 |-
 | ''The operating system must audit all account disabling actions.''
 <br/>When operating system accounts are disabled, user accessibility is affected. Accounts are utilized for identifying individual users or for identifying the operating system processes themselves. In order to detect and respond to events affecting user accessibility and system processing, operating systems must audit account disabling actions and, as required, notify the appropriate individuals so they can investigate the event. Such a capability greatly reduces the risk that operating system accessibility will be negatively affected for extended periods of time and provides logging that can be used for forensic purposes.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+|'''What is this mess?'''
 |-
 | ''The operating system must audit all account removal actions.''
 <br/>When operating system accounts are removed, user accessibility is affected. Accounts are utilized for identifying individual users or for identifying the operating system processes themselves. In order to detect and respond to events affecting user accessibility and system processing, operating systems must audit account removal actions and, as required, notify the appropriate individuals so they can investigate the event. Such a capability greatly reduces the risk that operating system accessibility will be negatively affected for extended periods of time and provides logging that can be used for forensic purposes.
@@ -1075,7 +1075,7 @@ To address access requirements, many operating systems can be integrated with en
 Remote access (e.g., RDP) is access to DoD nonpublic information systems by an authorized user (or an information system) communicating through an external, non-organization-controlled network. Remote access methods include, for example, dial-up, broadband, and wireless.
 
 Cryptographic mechanisms used for protecting the integrity of information include, for example, signed hash functions using asymmetric cryptography enabling distribution of the public key to verify the hash information while maintaining the confidentiality of the secret key used to generate the hash.
-|
+| '''Yes, cryptography good.''' But we need to say something meaningful.
 |-
 | ''The operating system must initiate session audits at system start-up.''
 <br/>If auditing is enabled late in the start-up process, the actions of some start-up processes may not be audited. Some audit systems also maintain state information only available if auditing is enabled before a given process is created.
@@ -1089,7 +1089,7 @@ When dealing with access restrictions pertaining to change control, it should be
 Accordingly, only qualified and authorized individuals should be allowed to obtain access to operating system components for the purposes of initiating changes, including upgrades and modifications.
 
 Logical access restrictions include, for example, controls that restrict access to workflow automation, media libraries, abstract layers (e.g., changes implemented into third-party interfaces rather than directly into information systems), and change windows (e.g., changes occur only during specified times, making unauthorized changes easy to discover).
-|
+|'''Retire.''' Vague/meaningless.
 |-
 | ''The operating system must produce audit records containing information to establish the identity of any individual or process associated with the event.''
 <br/>Without information that establishes the identity of the subjects (i.e., users or processes acting on behalf of users) associated with the events, security personnel cannot determine responsibility for the potentially harmful event.
