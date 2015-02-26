@@ -1399,7 +1399,7 @@ The report generation capability must support after-the-fact investigations of s
 Audit reduction is a process that manipulates collected audit information and organizes such information in a summary format that is more meaningful to analysts. Time ordering refers to the chronological organization of records based on time stamps. The degree of time stamp precision can affect this.
 
 This requirement is specific to operating systems providing audit reduction capabilities. The audit reduction capability can be met either natively or through the use of third-party tools.
-| '''Retire.''' Duh?  Is this a real problem?  This would only be an issue for the log aggregator anyway, not the OS platform.
+| '''Retire.''' This is not a real problem.  This would only be an issue for the log aggregator anyway, not the OS platform.
 |-
 | ''The operating system must not alter original content or time ordering of audit records when it provides a report generation capability.''
 <br/>If the report generation capability alters the content or time ordering of audit records, the integrity of the audit records is compromised, and the records are no longer usable for forensic analysis.
@@ -1407,7 +1407,7 @@ This requirement is specific to operating systems providing audit reduction capa
 Time ordering refers to the chronological organization of records based on time stamps. The degree of time stamp precision can affect this.
 
 This requirement is specific to operating systems providing report generation capabilities. The report generation capability can be met either natively or through the use of third-party tools.
-|'''Retire.''' Duh?  Is this a real problem?  This would only be an issue for the log aggregator anyway, not the OS platform.
+|'''Retire.''' This is not a real problem.  This would only be an issue for the log aggregator anyway, not the OS platform.
 |-
 | ''The operating system must, for networked systems, compare internal information system clocks at least every 24 hours with a server which is synchronized to one of the redundant United States Naval Observatory (USNO) time servers, or a time server designated for the appropriate DoD network (NIPRNet/SIPRNet), and/or the Global Positioning System (GPS).''
 <br/>Inaccurate time stamps make it more difficult to correlate events and can lead to an inaccurate analysis. Determining the correct time a particular event occurred on a system is critical when conducting forensic analysis and investigating system events. Sources outside the configured acceptable allowance (drift) may be inaccurate.
