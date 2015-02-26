@@ -1205,7 +1205,7 @@ To address access requirements, many operating systems can be integrated with en
 Synchronizing internal information system clocks provides uniformity of time stamps for information systems with multiple system clocks and systems connected over a network. Organizations should consider setting time periods for different types of systems (e.g., financial, legal, or mission-critical systems).
 
 Organizations should also consider endpoints that may not have regular access to the authoritative time server (e.g., mobile, teleworking, and tactical endpoints). This requirement is related to the comparison done every 24 hours in SRG-OS-000355 because a comparison must be done in order to determine the time difference.
-|
+|'''Retire.''' Not a real problem.  The only real action here is to point to a time server, which is already covered by FMT_SMF.
 |-
 | ''The operating system must use cryptographic mechanisms to protect the integrity of audit tools.''
 <br/>Protecting the integrity of the tools used for auditing purposes is a critical step toward ensuring the integrity of audit information. Audit information includes all information (e.g., audit records, audit settings, and audit reports) needed to successfully audit information system activity.
@@ -1215,7 +1215,7 @@ Audit tools include, but are not limited to, vendor-provided and open source aud
 It is not uncommon for attackers to replace the audit tools or inject code into the existing tools with the purpose of providing the capability to hide or erase system activity from the audit logs.
 
 To address this risk, audit tools must be cryptographically signed in order to provide the capability to identify when the audit tools have been modified, manipulated, or replaced. An example is a checksum hash of the file or files.
-|
+|'''Retire.''' Vague and incorrect with regard to malware behavior.
 |-
 | ''The operating system must automatically terminate a user session after inactivity time-outs have expired or at shutdown.''
 <br/>Automatic session termination addresses the termination of user-initiated logical sessions in contrast to the termination of network connections that are associated with communications sessions (i.e., network disconnect). A logical session (for local, network, and remote access) is initiated whenever a user (or process acting on behalf of a user) accesses an organizational information system. Such user sessions can be terminated (and thus terminate user access) without terminating network sessions.
