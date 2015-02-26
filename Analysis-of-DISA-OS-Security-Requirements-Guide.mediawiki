@@ -857,7 +857,7 @@ Because of the challenges of applying this requirement on a large scale, organiz
 <br/>Without authenticating devices, unidentified or unknown devices may be introduced, thereby facilitating malicious activity.
 
 Peripherals include, but are not limited to, such devices as flash drives, external storage, and printers.
-|
+| '''Retire.''' When has a USB device ever been "authenticated"?
 |-
 | ''The operating system must employ strong authenticators in the establishment of nonlocal maintenance and diagnostic sessions.''
 <br/>If maintenance tools are used by unauthorized personnel, they may accidentally or intentionally damage or compromise the system. The act of managing systems and applications includes the ability to access sensitive application information, such as system configuration details, diagnostic information, user information, and potentially sensitive application data.
@@ -865,19 +865,19 @@ Peripherals include, but are not limited to, such devices as flash drives, exter
 Some maintenance and test tools are either standalone devices with their own operating systems or are applications bundled with an operating system.
 
 Nonlocal maintenance and diagnostic activities are those activities conducted by individuals communicating through a network, either an external network (e.g., the Internet) or an internal network. Local maintenance and diagnostic activities are those activities carried out by individuals physically present at the information system or information system component and not communicating across a network connection. Typically, strong authentication requires authenticators that are resistant to replay attacks and employ multifactor authentication. Strong authenticators include, for example, PKI where certificates are stored on a token protected by a password, passphrase, or biometric.
-|
+|'''Retire.''' This is too vague to be testable.
 |-
 | ''The operating system must electronically verify Personal Identity Verification (PIV) credentials.''
 <br/>The use of PIV credentials facilitates standardization and reduces the risk of unauthorized access.
 
 DoD has mandated the use of the CAC to support identity management and personal authentication for systems covered under Homeland Security Presidential Directive (HSPD) 12, as well as making the CAC a primary component of layered protection for national security systems.
-|
+|'''Rework.''' Support for PIV authentication is already planned.
 |-
 | ''The operating system must accept Personal Identity Verification (PIV) credentials.''
 <br/>The use of PIV credentials facilitates standardization and reduces the risk of unauthorized access.
 
 DoD has mandated the use of the CAC to support identity management and personal authentication for systems covered under Homeland Security Presidential Directive (HSPD) 12, as well as making the CAC a primary component of layered protection for national security systems.
-|
+|'''Rework.''' Support for PIV authentication is already planned.
 |-
 | ''The operating system must implement multifactor authentication for remote access to privileged accounts in such a way that one of the factors is provided by a device separate from the system gaining access.''
 <br/>Using an authentication device, such as a CAC or token that is separate from the information system, ensures that even if the information system is compromised, that compromise will not affect credentials stored on the authentication device.
@@ -891,19 +891,19 @@ Remote access is access to DoD nonpublic information systems by an authorized us
 This requirement only applies to components where this is specific to the function of the device or has the concept of an organizational user (e.g., VPN, proxy capability). This does not apply to authentication for the purpose of configuring the device itself (management).
 
 Requires further clarification from NIST.
-|
+|'''Rework.''' Support for PIV authentication is already planned.
 |-
 | ''The operating system must require devices to re-authenticate when changing authenticators.''
 <br/>Without re-authentication, devices may access resources or perform tasks for which they do not have authorization. 
 
 When operating systems provide the capability to change device authenticators, it is critical the device re-authenticate.
-|
+| '''Retire.''' Not a real problem.
 |-
 | ''The operating system must require users to re-authenticate when changing authenticators.''
 <br/>Without re-authentication, users may access resources or perform tasks for which they do not have authorization. 
 
 When operating systems provide the capability to change user authenticators, it is critical the user re-authenticate.
-|
+|'''Retire.''' Not a real problem.
 |-
 | ''The operating system must terminate all sessions and network connections related to nonlocal maintenance when nonlocal maintenance is completed.''
 <br/> If a maintenance session or connection remains open after maintenance is completed, it may be hijacked by an attacker and used to compromise or damage the system.
