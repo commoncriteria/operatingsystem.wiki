@@ -691,7 +691,7 @@ For example, the UNIX and Windows operating systems offer a 'switch user' capabi
 Users (and any processes acting on behalf of users) need to be uniquely identified and authenticated for all accesses other than those accesses explicitly identified and documented by the organization, which outlines specific user actions that can be performed on the operating system without identification or authentication.
 
 Requiring individuals to be authenticated with an individual authenticator prior to using a group authenticator allows for traceability of actions, as well as adding an additional level of protection of the actions that can be taken with group account knowledge.
-|
+|'''Retire.''' There is nothing actionable here, and no evidence of a problem that needs to be addressed.  Only vague design and configuration guidance.
 |-
 | ''The operating system must implement replay-resistant authentication mechanisms for network access to privileged accounts.''
 <br/>A replay attack may enable an unauthorized user to gain access to the operating system. Authentication sessions between the authenticator and the operating system validating the user credentials must not be vulnerable to a replay attack.
@@ -803,7 +803,7 @@ Non-organizational users shall be uniquely identified and authenticated for all 
 Nonlocal maintenance and diagnostic activities are those activities conducted by individuals communicating through a network, either an external network (e.g., the Internet) or an internal network. Local maintenance and diagnostic activities are those activities carried out by individuals physically present at the information system or information system component and not communicating across a network connection. 
 
 The operating system can meet this requirement through leveraging a cryptographic module. This requirement does not cover hardware/software components that may support information system maintenance, yet are a part of the system (e.g., the software implementing "ping," "ls," "ipconfig," or the hardware and software implementing the monitoring port of an Ethernet switch).
-|
+| '''Rework.''' The PP will have a requirement for a trusted channel to protect remote access and management sessions.
 |-
 | ''The operating system must audit all activities performed during nonlocal maintenance and diagnostic sessions.''
 <br/>If events associated with nonlocal administrative access or diagnostic sessions are not logged, a major tool for assessing and investigating attacks would not be available.
@@ -813,21 +813,21 @@ This requirement addresses auditing-related issues associated with maintenance t
 Nonlocal maintenance and diagnostic activities are those activities conducted by individuals communicating through a network, either an external network (e.g., the Internet) or an internal network. Local maintenance and diagnostic activities are those activities carried out by individuals physically present at the information system or information system component and not communicating across a network connection.
 
 This requirement applies to hardware/software diagnostic test equipment or tools. This requirement does not cover hardware/software components that may support information system maintenance, yet are a part of the system, for example, the software implementing "ping," "ls," "ipconfig," or the hardware and software implementing the monitoring port of an Ethernet switch.
-|
+|'''Rework.''' This is likely already covered by FAU_GEN.  "Nonlocal" does not appear to be an important distinction.
 |-
 | ''The operating system, for PKI-based authentication, must implement a local cache of revocation data to support path discovery and validation in case of the inability to access revocation information via the network.''
 <br/>Without configuring a local cache of revocation data, there is the potential to allow access to users who are no longer authorized (users with revoked certificates).
-|
+| '''Rework.''' Support for CRLs and OCSP will be included in the PP for certification path validation.
 |-
 | ''The operating system must provide an audit reduction capability that supports on-demand reporting requirements.''
 <br/>The ability to generate on-demand reports, including after the audit data has been subjected to audit reduction, greatly facilitates the organization's ability to generate incident reports as needed to better handle larger-scale or more complex security incidents.
 
 Audit reduction is a process that manipulates collected audit information and organizes such information in a summary format that is more meaningful to analysts. The report generation capability provided by the application must support on-demand (i.e., customizable, ad hoc, and as-needed) reports.
-|
+| '''Retire.''' This is a requirement for a log server.
 |-
 | ''The operating system must prohibit the use of cached authenticators after one day.''
 <br/>If cached authentication information is out-of-date, the validity of the authentication information may be questionable.
-|
+|'''Retire.''' No clear evaluation activity can be created.
 |-
 | ''The operating system must allow the use of a temporary password for system logons with an immediate change to a permanent password.''
 <br/>Without providing this capability, an account may be created without a password. Non-repudiation cannot be guaranteed once an account is created if a user is not forced to change the temporary password upon initial logon.
