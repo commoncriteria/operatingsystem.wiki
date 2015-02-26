@@ -628,7 +628,7 @@ A privileged account is defined as an information system account with authorizat
 Network access is defined as access to an information system by a user (or a process acting on behalf of a user) communicating through a network (e.g., local area network, wide area network, or the Internet).
 
 The DoD CAC with DoD-approved PKI is an example of multifactor authentication.
-|
+| '''Retain.''' This is likely to be an optional or objective requirement which DoD may wish to state is mandatory.
 |-
 | ''The operating system must use multifactor authentication for network access to non-privileged accounts.''
 <br/>To assure accountability and prevent unauthenticated access, non-privileged users must utilize multifactor authentication to prevent potential misuse and compromise of the system.
@@ -1327,7 +1327,7 @@ Some programs and processes are required to operate at a higher privilege level 
 <br/>If authorized individuals do not have the ability to modify auditing parameters in response to a changing threat environment, the organization may not be able to effectively respond, and important forensic information may be lost.
 
 This requirement enables organizations to extend or limit auditing as necessary to meet organizational requirements. Auditing that is limited to conserve information system resources may be extended to address certain threat situations. In addition, auditing may be limited to a specific set of events to facilitate audit reduction, analysis, and reporting.
-|
+|'''Rework.''' The OS responsibilities will be covered by FAU_GEN.  The "real-time" management portion is dependent on other system components. 
 |-
 | ''The operating system must provide the capability for authorized users to select a user session to capture/record or view/hear.''
 <br/>Without the capability to select a user session to capture/record or view/hear, investigations into suspicious or harmful events would be hampered by the volume of information captured. The volume of information captured may also adversely impact the operation of the network.
@@ -1379,7 +1379,7 @@ This requirement is specific to operating systems with audit reduction capabilit
 <br/>The report generation capability must support on-demand review and analysis in order to facilitate the organization's ability to generate incident reports, as needed, to better handle larger-scale or more complex security incidents.
 
 Report generation must be capable of generating on-demand (i.e., customizable, ad hoc, and as-needed) reports. On-demand reporting allows personnel to report issues more rapidly to more effectively meet reporting requirements. Collecting log data and aggregating it to present the data in a single, consolidated report achieves this objective.
-|
+|'''Migrate.''' This is a requirement for a log aggregator.
 |-
 | ''The operating system must provide a report generation capability that supports on-demand reporting requirements.''
 <br/>The report generation capability must support on-demand reporting in order to facilitate the organization's ability to generate incident reports, as needed, to better handle larger-scale or more complex security incidents.
