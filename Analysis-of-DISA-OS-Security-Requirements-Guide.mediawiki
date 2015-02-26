@@ -1189,7 +1189,7 @@ To address access requirements, many operating systems can be integrated with en
 In order to detect and respond to events that affect user accessibility and system processing, operating systems must audit account disabling actions and, as required, notify System Administrators and Information System Security Officers (ISSO) so they can investigate the event. Such a capability greatly reduces the risk that operating system accessibility will be negatively affected for extended periods of time and also provides logging that can be used for forensic purposes.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+| '''Retire.''' How exactly would it do this?  Would it go for a walk?  This is about composing a larger system, not about requirements for an operating system.
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are removed.''
 <br/>When operating system accounts are removed, user accessibility is affected. Accounts are utilized for identifying individual operating system users or for identifying the operating system processes themselves.
@@ -1197,7 +1197,7 @@ To address access requirements, many operating systems can be integrated with en
 In order to detect and respond to events that affect user accessibility and system processing, operating systems must audit account removal actions and, as required, notify System Administrators and Information System Security Officers (ISSO) so they can investigate the event. Such a capability greatly reduces the risk that operating system accessibility will be negatively affected for extended periods of time and also provides logging that can be used for forensic purposes.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+| '''Retire.''' How exactly would it do this?  Would it go for a walk?  This is about composing a larger system, not about requirements for an operating system.
 |-
 | ''The operating system must synchronize internal information system clocks to the authoritative time source when the time difference is greater than one second.''
 <br/>Inaccurate time stamps make it more difficult to correlate events and can lead to an inaccurate analysis. Determining the correct time a particular event occurred on a system is critical when conducting forensic analysis and investigating system events.
@@ -1225,13 +1225,13 @@ Session termination terminates all processes associated with a user's logical se
 Conditions or trigger events requiring automatic session termination can include, for example, organization-defined periods of user inactivity, targeted responses to certain types of incidents, and time-of-day restrictions on information system use.
 
 This capability is typically reserved for specific operating system functionality where the system owner, data owner, or organization requires additional assurance.
-|
+|'''Rework.'''  This will be included with FMT_SMF requirement for session lockout.
 |-
 | ''The operating system must provide a logoff capability for user-initiated communications sessions when requiring user access authentication.''
 <br/>If a user cannot explicitly end an operating system session, the session may remain open and be exploited by an attacker; this is referred to as a zombie session.
 
 Information resources to which users gain access via authentication include, for example, local workstations and remote services. For some types of interactive sessions, including, for example, remote logon, information systems typically send logoff messages as final messages prior to terminating sessions.
-|
+|'''Retire.'''  If a user can log on, they can log off.  Why is this stated?
 |-
 | ''The operating system must display an explicit logoff message to users indicating the reliable termination of authenticated communications sessions.''
 <br/>If a user cannot explicitly end an operating system session, the session may remain open and be exploited by an attacker; this is referred to as a zombie session. Users need to be aware of whether or not the session has been terminated.
@@ -1261,7 +1261,7 @@ The remote access functionality (e.g., RDP) may implement features such as autom
 Wireless technologies include, for example, microwave, packet radio (UHF/VHF), 802.11x, and Bluetooth. Wireless networks use authentication protocols (e.g., EAP/TLS, PEAP), which provide credential protection and mutual authentication.
 
 This requirement applies to those operating systems that control wireless devices.
-|
+|'''Rework.''' We believe a WLAN Client EP for OS and MDF makes sense.
 |-
 | ''The operating system must protect wireless access to the system using authentication of users and/or devices.''
 <br/>Allowing devices and users to connect to the system without first authenticating them allows untrusted access and can lead to a compromise or attack.
@@ -1269,13 +1269,13 @@ This requirement applies to those operating systems that control wireless device
 Wireless technologies include, for example, microwave, packet radio (UHF/VHF), 802.11x, and Bluetooth. Wireless networks use authentication protocols (e.g., EAP/TLS, PEAP), which provide credential protection and mutual authentication.
 
 This requirement applies to those operating systems that control wireless devices.
-|
+|'''Rework.''' We believe a WLAN Client EP for OS and MDF makes sense.
 |-
 | ''The operating system must audit all account enabling actions.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply enable a new or disabled account. Notification of account enabling is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+|'''Migrate.''' This seems appropriate for a directory server.
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are created, or enabled when previously disabled.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply enable a new or disabled account. Notification of account enabling is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously enabled and provides logging that can be used for forensic purposes. 
@@ -1283,7 +1283,7 @@ To address access requirements, many operating systems can be integrated with en
 In order to detect and respond to events that affect user accessibility and application processing, operating systems must audit account enabling actions and, as required, notify the appropriate individuals so they can investigate the event. 
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+|'''Retire.''' How would it happen?  Would the OS go for a walk?  This seems like a policy requirement.
 |-
 | ''The operating system must allow operating system admins to pass information to any other operating system admin or user.''
 <br/>Discretionary Access Control (DAC) is based on the notion that individual users are "owners" of objects and therefore have discretion over who should be authorized to access the object and in which mode (e.g., read or write). Ownership is usually acquired as a consequence of creating the object or via specified ownership assignment. DAC allows the owner to determine who will have access to objects they control. An example of DAC includes user-controlled file permissions.
@@ -1333,33 +1333,33 @@ This requirement enables organizations to extend or limit auditing as necessary 
 <br/>Without the capability to select a user session to capture/record or view/hear, investigations into suspicious or harmful events would be hampered by the volume of information captured. The volume of information captured may also adversely impact the operation of the network.
 
 Session audits may include monitoring keystrokes, screen monitoring software, remote desktop recording, screen mirroring, and recording information and/or file transfers.
-|
+|Let's run this through the NIAP TC and gauge industry reaction.
 |-
 | ''The operating system must provide the capability for authorized users to remotely view/hear, in real time, all content related to an established user session from a component separate from the operating system being monitored.''
 <br/>Without the capability to remotely view/hear all content related to a user session, investigations into suspicious user activity would be hampered. Real-time monitoring allows authorized personnel to take action before additional damage is done. The ability to observe user sessions as they are happening allows for interceding in ongoing events that after-the-fact review of captured content would not allow.
-|
+|Let's run this through the NIAP TC and gauge industry reaction.
 |-
 | ''The operating system must allocate audit record storage capacity to store at least one weeks worth of audit records, when audit records are not immediately sent to a central audit record storage facility.''
 <br/>In order to ensure operating systems have a sufficient storage capacity in which to write the audit logs, operating systems need to be able to allocate audit record storage capacity.
 
 The task of allocating audit record storage capacity is usually performed during initial installation of the operating system.
-|
+|'''Rework.''' Audit storage is measured in size, not time.
 |-
 | ''The operating system must off-load audit records onto a different system or media from the system being audited.''
 <br/>Information stored in one location is vulnerable to accidental or incidental deletion or alteration.
 
 Off-loading is a common process in information systems with limited audit storage capacity.
-|
+|'''Retain.''' This is a reasonable configuration requirement.
 |-
 | ''The operating system must immediately notify the SA and ISSO (at a minimum) when allocated audit record storage volume reaches 75% of the repository maximum audit record storage capacity.''
 <br/>If security personnel are not notified immediately when storage volume reaches 75% utilization, they are unable to plan for audit record storage capacity expansion.
-|
+| '''Retire.''' Log rotation takes care of this.
 |-
 | ''The operating system must provide an immediate real-time alert to the SA and ISSO, at a minimum, of all audit failure events requiring real-time alerts.''
 <br/>It is critical for the appropriate personnel to be aware if a system is at risk of failing to process audit logs as required. Without a real-time alert, security personnel may be unaware of an impending failure of the audit capability and system operation may be adversely affected.
 
 Alerts provide organizations with urgent messages. Real-time alerts provide these messages immediately (i.e., the time from event detection to alert occurs in seconds or less).
-|
+|'''Retire.'''  Unclear.
 |-
 | ''The operating system must provide an audit reduction capability that supports on-demand audit review and analysis.''
 <br/>The ability to perform on-demand audit review and analysis, including after the audit data has been subjected to audit reduction, greatly facilitates the organization's ability to generate incident reports, as needed, to better handle larger-scale or more complex security incidents.
