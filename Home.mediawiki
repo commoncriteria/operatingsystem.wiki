@@ -9,6 +9,10 @@ Previous documents are major inputs to this effort, and their content will be ha
 
 The intent of this PP effort is to succeed these documents.
 
+The applicability of policy documents is also considered:
+* [[Applicability of NIST Special Publication 800-53]]
+* [[Applicability of CNSS Instruction 1253]]
+
 ==Care-abouts==
 Security functionality that actually has an impact on a system's resistance to attack, or resistance to malware persistence after an attack: 
 * Anti-exploitation features
