@@ -993,37 +993,37 @@ Managing excess capacity ensures that sufficient capacity is available to counte
 <br/>Terminating an idle session within a short time period reduces the window of opportunity for unauthorized personnel to take control of a management session enabled on the console or console port that has been left unattended. In addition, quickly terminating an idle session will also free up resources committed by the managed network element. 
 
 Terminating network connections associated with communications sessions includes, for example, de-allocating associated TCP/IP address/port pairs at the operating system level, and de-allocating networking assignments at the application level if multiple application sessions are using a single operating system-level network connection. This does not mean that the operating system terminates all sessions or network access; it only ends the inactive session and releases the resources associated with that session.
-|
+| '''Rework.''' This is reasonable for configuration in the DoD Annex, and for selection-based expression in FMT_SMF.
 |-
 | ''The operating system must fail to a secure state if system initialization fails, shutdown fails, or aborts fail.''
 <br/>Failure to a known safe state helps prevent systems from failing to a state that may cause loss of data or unauthorized access to system resources. Operating systems that fail suddenly and with no incorporated failure state planning may leave the system available but with a reduced security protection capability. Preserving operating system state information also facilitates system restart and return to the operational mode of the organization with less disruption to mission-essential processes. 
 
 Abort refers to stopping a program or function before it has finished naturally. The term abort refers to both requested and unexpected terminations.
-|
+| '''Rework.''' This will be captured in a trusted boot requirement.
 |-
 | ''The operating system must protect the confidentiality and integrity of all information at rest.''
 <br/>Information at rest refers to the state of information when it is located on a secondary storage device (e.g., disk drive and tape drive, when used for backups) within an operating system.
 
 This requirement addresses protection of user-generated data, as well as operating system-specific configuration data. Organizations may choose to employ different mechanisms to achieve confidentiality and integrity protections, as appropriate, in accordance with the security category and/or classification of the information.
-|
+| '''Retire.''' This is only appropriate for mobile devices.  Indeed CNSSI 1253 assumes physical protection.
 |-
 | ''The operating system must employ automated mechanisms to determine the state of system components with regard to flaw remediation using the following frequency: continuously, where HBSS is used; 30 days, for any additional internal network scans not covered by HBSS; and annually, for external scans by Computer Network Defense Service Provider (CNDSP).''
 <br/>Without the use of automated mechanisms to scan for security flaws on a continuous and/or periodic basis, the operating system or other system components may remain vulnerable to the exploits presented by undetected software flaws.
 
 To support this requirement, the operating system may have an integrated solution incorporating continuous scanning using HBSS and periodic scanning using other tools, as specified in the requirement.
-|
+|'''Rework.''' Is this about patching?  Or just installing HBSS?
 |-
 | ''The operating system must generate error messages that provide information necessary for corrective actions without revealing information that could be exploited by adversaries.''
 <br/> Any operating system providing too much information in error messages risks compromising the data and security of the structure, and content of error messages needs to be carefully considered by the organization.
 
 Organizations carefully consider the structure/content of error messages. The extent to which information systems are able to identify and handle error conditions is guided by organizational policy and operational requirements. Information that could be exploited by adversaries includes, for example, erroneous logon attempts with passwords entered by mistake as the username, mission/business information that can be derived from (if not stated explicitly by) information recorded, and personal information, such as account numbers, social security numbers, and credit card numbers.
-|
+|'''Retire.''' Any real problem would be flagged by the real-world security community.
 |-
 | ''The operating system must reveal error messages only to authorized users.''
 <br/>Only authorized personnel should be aware of errors and the details of the errors. Error messages are an indicator of an organization's operational state or can identify the operating system or platform. Additionally, Personally Identifiable Information (PII) and operational information must not be revealed through error messages to unauthorized personnel or their designated representatives.
 
 The structure and content of error messages must be carefully considered by the organization and development team. The extent to which the information system is able to identify and handle error conditions is guided by organizational policy and operational requirements.
-|
+| '''Rework.''' This will be handled by a requirement about protecting all TSF and sensitive data.
 |-
 | ''Any publically accessible connection to the operating system must display the Standard Mandatory DoD Notice and Consent Banner before granting access to the system.''
 <br/>Display of a standardized and approved use notification before granting access to the publicly accessible operating system ensures privacy and security notification verbiage used is consistent with applicable federal laws, Executive Orders, directives, policies, regulations, standards, and guidance.
@@ -1049,7 +1049,7 @@ By using this IS (which includes any device attached to this IS), you consent to
 Use the following verbiage for operating systems that have severe limitations on the number of characters that can be displayed in the banner:
 
 "I've read & consent to terms in IS user agreem't."
-|'''Rework.''' This is reasonable to include in the DoD Annex.
+|'''Rework.''' This is reasonable to include in the DoD Annex.  
 |-
 | ''The operating system must audit all account modifications.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply modify an existing account. Auditing of account modification is one method for mitigating this risk.
