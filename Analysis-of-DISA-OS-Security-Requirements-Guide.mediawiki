@@ -911,13 +911,13 @@ When operating systems provide the capability to change user authenticators, it 
 Some maintenance and test tools are either standalone devices with their own operating systems or are applications bundled with an operating system.
 
 Nonlocal maintenance and diagnostic activities are those activities conducted by individuals communicating through a network, either an external network (e.g., the Internet) or an internal network. Local maintenance and diagnostic activities are those activities carried out by individuals physically present at the information system or information system component and not communicating across a network connection.
-|
+| '''Retire.''' Unclear as to what would be evaluated.
 |-
 | ''The operating system must require users to re-authenticate when changing roles.''
 <br/>Without re-authentication, users may access resources or perform tasks for which they do not have authorization. 
 
 When operating systems provide the capability to change security roles, it is critical the user re-authenticate.
-|
+| '''Retire.''' Not a problem.
 |-
 | ''The operating system must separate user functionality (including user interface services) from operating system management functionality.''
 <br/>Operating system management functionality includes functions necessary for administration and requires privileged user access. Allowing non-privileged users to access operating system management functionality capabilities increases the risk that non-privileged users may obtain elevated privileges.
@@ -927,13 +927,13 @@ Operating system management functionality includes functions necessary to admini
 The separation of user functionality from information system management functionality is either physical or logical and is accomplished by using different computers, different central processing units, different instances of the operating system, different network addresses, different TCP/UDP ports, virtualization techniques, combinations of these methods, or other methods, as appropriate.
 
 An example of this type of separation is observed in web administrative interfaces that use separate authentication methods for users of any other information system resources. This may include isolating the administrative interface on a different security domain and with additional access controls.
-|
+| '''Retire.''' All OSes provide separate user roles. There is no value in us stating this. 
 |-
 | ''The operating system must require users to re-authenticate for privilege escalation.''
 <br/>Without re-authentication, users may access resources or perform tasks for which they do not have authorization. 
 
 When operating systems provide the capability to escalate a functional capability, it is critical the user re-authenticate.
-|
+|'''Retire.''' What is the threat here?
 |-
 | ''The operating system must employ a deny-all, permit-by-exception policy to allow the execution of authorized software programs.''
 <br/>Utilizing a whitelist provides a configuration management method for allowing the execution of only authorized software. Using only authorized software decreases risk by limiting the number of potential vulnerabilities.
@@ -943,7 +943,7 @@ The organization must identify authorized software programs and permit execution
 Verification of white-listed software occurs prior to execution or at system startup.
 
 This requirement applies to operating system programs, functions, and services designed to manage system processes and configurations (e.g., group policies).
-|
+|'''Rework.''' We are huge fans of software whitelisting, and will want to express something along these lines.
 |-
 | ''The operating system must isolate security functions from nonsecurity functions.''
 <br/>An isolation boundary provides access control and protects the integrity of the hardware, software, and firmware that perform security functions.
@@ -951,7 +951,7 @@ This requirement applies to operating system programs, functions, and services d
 Security functions are the hardware, software, and/or firmware of the information system responsible for enforcing the system security policy and supporting the isolation of code and data on which the protection is based. Operating systems implement code separation (i.e., separation of security functions from nonsecurity functions) in a number of ways, including through the provision of security kernels via processor rings or processor modes. For non-kernel code, security function isolation is often achieved through file system protections that serve to protect the code on disk and address space protections that protect executing code.
 
 Developers and implementers can increase the assurance in security functions by employing well-defined security policy models; structured, disciplined, and rigorous hardware and software development techniques; and sound system/security engineering principles. Implementation may include isolation of memory space and libraries. Operating systems restrict access to security functions through the use of access control mechanisms and by implementing least privilege capabilities.
-|
+|'''Retire.''' Vague design guidance that industry does not need to hear.
 |-
 | ''The operating system must prevent program execution in accordance with local policies regarding software program usage and restrictions and/or rules authorizing the terms and conditions of software program usage.''
 <br/>Control of program execution is a mechanism used to prevent execution of unauthorized programs. Some operating systems may provide a capability that runs counter to the mission or provides users with functionality that exceeds mission requirements. This includes functions and services installed at the operating system-level.
@@ -959,7 +959,7 @@ Developers and implementers can increase the assurance in security functions by 
 Some of the programs, installed by default, may be harmful or may not be necessary to support essential organizational operations (e.g., key missions, functions). Removal of executable programs is not always possible; therefore, establishing a method of preventing program execution is critical to maintaining a secure system baseline.
 
 Methods for complying with this requirement include restricting execution of programs in certain environments, while preventing execution in other environments; or limiting execution of certain program functionality based on organization-defined criteria (e.g., privileges, subnets, sandboxed environments, or roles).
-|
+|'''Rework.''' We are huge fans of software whitelisting, and will want to express something along these lines.
 |-
 | ''The operating system must prevent the installation of patches, service packs, device drivers, or operating system components without verification they have been digitally signed using a certificate that is recognized and approved by the organization.''
 <br/>Changes to any software components can have significant effects on the overall security of the operating system. This requirement ensures the software has not been tampered with and that it has been provided by a trusted vendor.
@@ -967,13 +967,13 @@ Methods for complying with this requirement include restricting execution of pro
 Accordingly, patches, service packs, device drivers, or operating system components must be signed with a certificate recognized and approved by the organization.
 
 Verifying the authenticity of the software prior to installation validates the integrity of the patch or upgrade received from a vendor. This ensures the software has not been tampered with and that it has been provided by a trusted vendor. Self-signed certificates are disallowed by this requirement. The operating system should not have to verify the software again. This requirement does not mandate DoD certificates for this purpose; however, the certificate used to verify the software must be from an approved CA.
-|
+|'''Retain.''' Trusted update is a major care-about for us.
 |-
 | ''The operating system must audit the enforcement actions used to restrict access associated with changes to the system.''
 <br/>Without auditing the enforcement of access restrictions against changes to the application configuration, it will be difficult to identify attempted attacks and an audit trail will not be available for forensic investigation for after-the-fact actions.
 
 Enforcement actions are the methods or mechanisms used to prevent unauthorized changes to configuration settings. Enforcement action methods may be as simple as denying access to a file based on the application of file permissions (access restriction). Audit items may consist of lists of actions blocked by access restrictions or changes identified after the fact.
-|
+|'''Rework.''' Whatever this actually means, it can be included in FAU_GEN.
 |-
 | ''Operating systems must prevent unauthorized and unintended information transfer via shared system resources.''
 <br/>Preventing unauthorized information transfers mitigates the risk of information, including encrypted representations of information, produced by the actions of prior users/roles (or the actions of processes acting on behalf of prior users/roles) from being available to any current users/roles (or current processes) that obtain access to shared system resources (e.g., registers, main memory, hard disks) after those resources have been released back to information systems. The control of information in shared resources is also commonly referred to as object reuse and residual information protection.
@@ -981,13 +981,13 @@ Enforcement actions are the methods or mechanisms used to prevent unauthorized c
 This requirement generally applies to the design of an information technology product, but it can also apply to the configuration of particular information system components that are, or use, such products. This can be verified by acceptance/validation processes in DoD or other government agencies.
 
 There may be shared resources with configurable protections (e.g., files in storage) that may be assessed on specific information system components.
-|
+|'''Retire.''' Vague.
 |-
 | ''The operating system must manage excess capacity, bandwidth, or other redundancy to limit the effects of information flooding types of Denial of Service (DoS) attacks.''
 <br/>DoS is a condition when a resource is not available for legitimate users. When this occurs, the organization either cannot accomplish its mission or must operate at degraded capacity. 
 
 Managing excess capacity ensures that sufficient capacity is available to counter flooding attacks. Employing increased capacity and service redundancy may reduce the susceptibility to some DoS attacks. Managing excess capacity may include, for example, establishing selected usage priorities, quotas, or partitioning.
-|
+|'''Retire.''' Vague.
 |-
 | ''The operating system must terminate all network connections associated with a communications session at the end of the session, or as follows: for in-band management sessions (privileged sessions), the session must be terminated after 10 minutes of inactivity; and for user sessions (non-privileged session), the session must be terminated after 15 minutes of inactivity, except to fulfill documented and validated mission requirements.''
 <br/>Terminating an idle session within a short time period reduces the window of opportunity for unauthorized personnel to take control of a management session enabled on the console or console port that has been left unattended. In addition, quickly terminating an idle session will also free up resources committed by the managed network element. 
