@@ -136,6 +136,7 @@ defined in FDP_IFF.1.3 define that the network data is discarded the network dat
 b) if the set of rules defined in accordance with the security attributes defined in FDP_IFF.1.3 define that the network data is to be delivered unaltered the network data shall be delivered unaltered by the TOE to the intended recipient;
 c) if the set of rules defined in accordance with the security attributes defined in FDP_IFF.1.3 define another action to be taken than discarding the network data or delivering the data unaltered to the intended recipient, the TOE shall perform this action.
 | '''Retire.'''
+Requiring that another requirement be enforced is superfluous.
 |-
 |FDP_IFF.1.3 <nowiki>
 The TSF shall enforce the following rules consisting of an identification when the rule fires and an action to be taken when the rule fires: Identification of network data using one or more of the following concepts: a)
@@ -162,8 +163,7 @@ Blacklisting is not an effective security mechanism.
 |-
 |FDP_RIP.2.1 <nowiki>The TSF shall ensure that any previous information content of a resource is made unavailable upon the [selection: allocation of the resource to, de-allocation of the resource from] all objects, subjects or subject/object related TSF data before the resource is assigned or made available to another subject or user.
 </nowiki>
-|'''Retire.'''
-There is no implementation ambiguity concerning deletions.
+|'''Rework.'''
 |-
 |FIA_AFL.1.1 <nowiki>The TSF shall detect when an administrator-configurable positive integer within a range of acceptable values of unsuccessful authentication attempts for the authentication method password based authentication [assignment: other authentication method or none] occur related to [assignment: list of authentication events].</nowiki>
 |'''Retain.'''
@@ -186,9 +186,11 @@ Control Policy (for remote IT entities);
 b) [assignment: list of TSF other mediated actions]
 on behalf of the remote IT entity to be performed before the remote IT entity is authenticated.
 |'''Retire.'''
+This requirement invites assignments that are too broad to be useful.
 |-
 |FIA_UAU.1.1 The TSF shall allow [assignment: list of TSF mediated actions] on behalf of the user to be performed before the user is authenticated.
 |'''Retire.'''
+This requirement invites assignments that are too broad to be useful.
 |-
 |FIA_UAU.1.2 The TSF shall require each user to be successfully authenticated before allowing any other TSF-mediated actions on behalf of that user.
 |'''Rework.'''
@@ -255,10 +257,12 @@ d) reject passwords used by the same user before up to a history of at least 6 p
 | FMT_MSA.1.1 <nowiki>The TSF shall enforce the [assignment: access control SFP] to restrict the ability to modify and [selection: change_default, query, delete, [assignment:
 other operations]] the security attributes of the objects covered by the SFP to the owner of the object and [assignment: rules that need to be satisfied for other users to perform the operations].</nowiki>
 |'''Retire.'''
+
 |-
 |FMT_MSA.3.1(DAC) <nowiki>The TSF shall enforce the [assignment: access control SFP] to provide restrictive default values for security attributes that are used to enforce the
 SFP.</nowiki>
 |'''Retire.'''
+This is not an implementation concern.
 |-
 |FMT_MSA.3.2(DAC) <nowiki>The TSF shall allow the [assignment: the authorised identified roles, or
 users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]] to specify alternative initial values to override the default values when an object or information is created.</nowiki>
@@ -266,6 +270,7 @@ users that satisfy the following rules: [assignment: rules that define when a us
 |-
 |FMT_MSA.3.1(NI) The TSF shall enforce the Network Information Flow Control Policy to provide [selection, choose one of: restrictive, permissive, [assignment: other property]] default values for security attributes that are used to enforce the SFP.
 |'''Retire.'''
+Listing default values for security attributes is of questionable value.
 |-
 |FMT_MSA.4.1 <nowiki>The TSF shall use the following rules to set the value of security attributes for objects covered by an access control policy: [assignment: rules for setting the values of security attributes].</nowiki>
 |'''Retire.'''
@@ -294,11 +299,13 @@ a) identification and matching of network data;
 b) actions performed on the identified network data
 to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 |'''Retire.'''
+This should be superseded by a more general requirement about the restriction of management functions. 
 |-
 |FMT_MTD.1.1(IAT) <nowiki>The TSF shall restrict the ability to modify the threshold for unsuccessful authentication attempts to [assignment: the authorised identified roles, or
 users that satisfy the following rules: [assignment: rules that define when a
 user is allowed to perform the activity]].</nowiki>
-|'''Retire.''' This is should be covered by a more general requirement, that only authorised users perform management functions.
+|'''Retire.'''
+This should be superseded by a more general requirement about the restriction of management functions. 
 |-
 |FMT_MTD.1.1(IAF) <nowiki>The TSF shall restrict the ability to re-enable the authentication to the account subject to authentication failure to [assignment: the authorised
 identified roles, or users that satisfy the following rules: [assignment: rules
@@ -312,9 +319,11 @@ allowed to perform the activity]].</nowiki>
 |-
 |FMT_MTD.1.1(OBJ) <nowiki>The TSF shall restrict the ability to revoke object security attributes defined by SFPs associated with the corresponding object under the control of the TSF to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 | '''Retire.'''
+This is should be covered by a more general requirement that only authorised users perform management functions.
 |-
 |FMT_REV.1.1(USR) <nowiki>The TSF shall restrict the ability to revoke user security attributes defined by the SFP associated with the corresponding user under the control of the TSF to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 |'''Retire.'''
+This is should be covered by a more general requirement that only authorised users perform management functions.
 |-
 |FMT_REV.1.2(USR) <nowiki>The TSF shall enforce the following rules:
 a) The enforcement of the revocation of security-relevant authorizations with the next user-subject binding process during the next authentication of the user;
