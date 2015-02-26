@@ -294,7 +294,7 @@ to [assignment: the authorised identified roles, or users that satisfy the follo
 |FMT_MTD.1.1(IAT) <nowiki>The TSF shall restrict the ability to modify the threshold for unsuccessful authentication attempts to [assignment: the authorised identified roles, or
 users that satisfy the following rules: [assignment: rules that define when a
 user is allowed to perform the activity]].</nowiki>
-|'''Retire.'''
+|'''Retire.''' This is should be covered by a more general requirement, that only authorised users perform management functions.
 |-
 |FMT_MTD.1.1(IAF) <nowiki>The TSF shall restrict the ability to re-enable the authentication to the account subject to authentication failure to [assignment: the authorised
 identified roles, or users that satisfy the following rules: [assignment: rules
