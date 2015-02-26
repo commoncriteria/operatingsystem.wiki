@@ -163,6 +163,7 @@ Blacklisting is not an effective security mechanism.
 |FDP_RIP.2.1 <nowiki>The TSF shall ensure that any previous information content of a resource is made unavailable upon the [selection: allocation of the resource to, de-allocation of the resource from] all objects, subjects or subject/object related TSF data before the resource is assigned or made available to another subject or user.
 </nowiki>
 |'''Retire.'''
+There is no implementation ambiguity concerning deletions.
 |-
 |FIA_AFL.1.1 <nowiki>The TSF shall detect when an administrator-configurable positive integer within a range of acceptable values of unsuccessful authentication attempts for the authentication method password based authentication [assignment: other authentication method or none] occur related to [assignment: list of authentication events].</nowiki>
 |'''Retain.'''
