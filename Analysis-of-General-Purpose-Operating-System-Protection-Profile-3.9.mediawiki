@@ -154,9 +154,11 @@ This requirement is of questionable value and possibly restricts important secur
 |-
 |FDP_IFF.1.4 <nowiki>The TSF shall explicitly authorise an information flow based on the following rules: [assignment: rules, based on security attributes, that explicitly authorise information flows].</nowiki>
 | '''Retire.'''
+Forcing all information flow types to be categorized is too abstract to be useful. This should be superceded by a more general requirement about protection of all TSF data or sensitive data.
 |-
 |FDP_IFF.1.5 <nowiki>The TSF shall explicitly deny an information flow based on the following rules: [assignment: rules, based on security attributes, that explicitly deny information flows].</nowiki>
 | '''Retire.'''
+Blacklisting is not an effective security mechanism.
 |-
 |FDP_RIP.2.1 <nowiki>The TSF shall ensure that any previous information content of a resource is made unavailable upon the [selection: allocation of the resource to, de-allocation of the resource from] all objects, subjects or subject/object related TSF data before the resource is assigned or made available to another subject or user.
 </nowiki>
