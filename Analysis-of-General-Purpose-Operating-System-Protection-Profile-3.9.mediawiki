@@ -150,6 +150,7 @@ c) [selection: and perform no other action, [assignment: other actions
 that are performed when the rule fires]].
 </nowiki>
 | '''Retire.'''
+This requirement is of questionable value and possibly restricts important security mechanisms.
 |-
 |FDP_IFF.1.4 <nowiki>The TSF shall explicitly authorise an information flow based on the following rules: [assignment: rules, based on security attributes, that explicitly authorise information flows].</nowiki>
 | '''Retire.'''
