@@ -286,19 +286,19 @@ In order to compile an accurate risk assessment and provide forensic analysis, i
 <br/>Without information about the outcome of events, security personnel cannot make an accurate assessment as to whether an attack was successful or if changes were made to the security state of the system.
 
 Event outcomes can include indicators of event success or failure and event-specific results (e.g., the security state of the information system after the event occurred). As such, they also provide a means to measure the impact of an event and help authorized personnel to determine the appropriate response.
-|
+| '''Retire.''' Vague.
 |-
 | ''The operating system must generate audit records containing the full-text recording of privileged commands.''
 <br/>Reconstruction of harmful events or forensic analysis is not possible if audit records do not contain enough information.
 
 At a minimum, the organization must audit the full-text recording of privileged commands. The organization must maintain audit trails in sufficient detail to reconstruct events to determine the cause and impact of compromise.
-|
+| '''This is very interesting, and very messy, but could be great for an objective requirement.  If we can specify it in a precise manner.'''
 |-
 | ''The operating system must produce audit records containing the individual identities of group account users.''
 <br/>Reconstruction of harmful events or forensic analysis is not possible if audit records do not contain enough information.
 
 At a minimum, the organization must audit the individual identities of group users. The organization must maintain audit trails in sufficient detail to reconstruct events to determine the actual account involved in the activity.
-|
+| '''Retain.''' This should be included in FAU_GEN.1.2.
 |-
 | ''The operating system must alert the ISSO and SA (at a minimum) in the event of an audit processing failure.''
 <br/>It is critical for the appropriate personnel to be aware if a system is at risk of failing to process audit logs as required. Without this notification, the security personnel may be unaware of an impending failure of the audit capability, and system operation may be adversely affected.
@@ -306,7 +306,7 @@ At a minimum, the organization must audit the individual identities of group use
 Audit processing failures include software/hardware errors, failures in the audit capturing mechanisms, and audit storage capacity being reached or exceeded.
 
 This requirement applies to each audit data storage repository (i.e., distinct information system component where audit records are stored), the centralized audit storage capacity of organizations (i.e., all audit data storage repositories combined), or both.
-| '''Retain.''' Action in case of audit failure is captured in FAU_GEN.
+| '''Retain.''' Action in case of audit failure, generally, is captured in FAU_GEN. The language will of course get re-worked.
 |-
 | ''The operating system must shut down by default upon audit failure (unless availability is an overriding concern).''
 <br/>It is critical that when the operating system is at risk of failing to process audit logs as required, it takes action to mitigate the failure. Audit processing failures include: software/hardware errors; failures in the audit capturing mechanisms; and audit storage capacity being reached or exceeded. Responses to audit failure depend upon the nature of the failure mode.
@@ -316,7 +316,7 @@ When availability is an overriding concern, other approved actions in response t
 1) If the failure was caused by the lack of audit record storage capacity, the operating system must continue generating audit records if possible (automatically restarting the audit service if necessary), overwriting the oldest audit records in a first-in-first-out manner.
 
 2) If audit records are sent to a centralized collection server and communication with this server is lost or the server fails, the operating system must queue audit records locally until communication is restored or until the audit records are retrieved manually. Upon restoration of the connection to the centralized collection server, action should be taken to synchronize the local audit data with the collection server.
-| '''Retain.  And rework.''' Action in case of audit failure is captured in FAU_GEN.
+| '''Rework.''' Action in case of audit failure is captured in FAU_GEN.
 |-
 | ''The operating system must provide the capability to centrally review and analyze audit records from multiple components within the system.''
 <br/>Successful incident response and auditing relies on timely, accurate system information and analysis in order to allow the organization to identify and respond to potential incidents in a proficient manner. If the operating system does not provide the ability to centrally review the operating system logs, forensic analysis is negatively impacted.
@@ -1137,13 +1137,13 @@ The operating system or software configuration management utility must enforce c
 <br/> If the operating system were to allow any user to make changes to software libraries, then those changes might be implemented without undergoing the appropriate testing and approvals that are part of a robust change management process.
 
 This requirement applies to operating systems with software libraries that are accessible and configurable, as in the case of interpreted languages. Software libraries also include privileged programs which execute with escalated privileges. Only qualified and authorized individuals shall be allowed to obtain access to information system components for purposes of initiating changes, including upgrades and modifications.
-|
+| '''Rework.''' This will be captured as a general requirement about protecting the TSF using access controls.
 |-
 | ''The operating system must enforce dual authorization for movement and/or deletion of all audit information, when such movement or deletion is not part of an authorized automatic process.''
 <br/>An authorized user may intentionally or accidentally move or delete audit records without those specific actions being authorized.
 
 All bulk manipulation of audit information must be authorized via automatic processes. Any manual manipulation of audit information must require dual authorization. Dual authorization mechanisms require the approval of two authorized individuals to execute.
-|
+|'''Migrate.''' This is a reasonable requirement for a log server.
 |-
 | ''The operating system must enforce password complexity by requiring that at least one special character be used.''
 <br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity or strength is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
@@ -1151,37 +1151,37 @@ All bulk manipulation of audit information must be authorized via automatic proc
 Password complexity is one factor in determining how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
 
 Special characters are those characters that are not alphanumeric. Examples include: ~ ! @ # $ % ^ *.
-|
+|'''Migrate.''' This is appropriate for a directory server.
 |-
 | ''The operating system must record time stamps for audit records that can be mapped to Coordinated Universal Time (UTC) or Greenwich Mean Time (GMT).''
 <br/>If time stamps are not consistently applied and there is no common time reference, it is difficult to perform forensic analysis.
 
 Time stamps generated by the operating system include date and time. Time is commonly expressed in Coordinated Universal Time (UTC), a modern continuation of Greenwich Mean Time (GMT), or local time with an offset from UTC.
-|
+| '''Retain.''' This will be captured in FAU_GEN.
 |-
 | ''In the event of a system failure, the operating system must preserve any information necessary to determine cause of failure and any information necessary to return to operations with least disruption to mission processes.''
 <br/>Failure to a known state can address safety or security in accordance with the mission/business needs of the organization. Failure to a known secure state helps prevent a loss of confidentiality, integrity, or availability in the event of a failure of the information system or a component of the system. 
 
 Preserving operating system state information helps to facilitate operating system restart and return to the operational mode of the organization with least disruption to mission/business processes.
-|
+| '''Retire.''' Vague.
 |-
 | ''The operating system must record time stamps for audit records that meet a minimum granularity of one second for a minimum degree of precision.''
 <br/>Without sufficient granularity of time stamps, it is not possible to adequately determine the chronological order of records.
 
 Time stamps generated by the operating system include date and time. Granularity of time measurements refers to the degree of synchronization between information system clocks and reference clocks.
-|
+|'''Retire.''' Has any audit system ever done less?
 |-
 | ''The operating system must notify System Administrators and Information Systems Security Officer when accounts are created.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply create a new account. Notification of account creation is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+| '''Retire.''' How exactly would it do this?  Would it go for a walk?  This is about composing a larger system, not about requirements for an operating system.
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are modified.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply modify an existing account. Notification of account modification is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|
+| '''Retire.''' How exactly would it do this?  Would it go for a walk?  This is about composing a larger system, not about requirements for an operating system.
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are disabled.''
 <br/>When operating system accounts are disabled, user accessibility is affected. Accounts are utilized for identifying individual operating system users or for identifying the operating system processes themselves.
