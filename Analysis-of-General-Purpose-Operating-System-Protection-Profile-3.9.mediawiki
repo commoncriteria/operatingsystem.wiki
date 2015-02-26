@@ -277,7 +277,7 @@ a) threshold of the audit trail when an action is performed;
 b) action when the threshold is reached
 to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].
 </nowiki>
-|'''Retire.'''
+|'''Retire.''' This should be superseded by a more general requirement about the restriction of management functions. 
 |-
 |FMT_MTD.1.1(AF) <nowiki>The TSF shall restrict the ability to modify, [selection: add, delete] the actions to be taken in case of audit storage failure to [assignment: the authorised identified roles, or users that satisfy the following rules: [assignment: rules that define when a user is allowed to perform the activity]].</nowiki>
 |'''Rework.''' This can be expressed as a management function. 
