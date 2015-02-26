@@ -12,7 +12,7 @@ A comprehensive account management process that includes automation helps to ens
 The automated mechanisms may reside within the operating system itself or may be offered by other infrastructure providing automated account management capabilities. Automated mechanisms may be composed of differing technologies that, when placed together, contain an overall automated mechanism supporting an organization's automated account management requirements.
 
 Account management functions include: assigning group or role membership; identifying account type; specifying user access authorizations (i.e., privileges); account removal, update, or termination; and administrative alerts. The use of automated mechanisms can include, for example: using email or text messaging to automatically notify account managers when users are terminated or transferred; using the information system to monitor account usage; and using automated telephonic notification to report atypical system account usage.
-| '''Retire.''' This is too imprecise to lead to a clear pass/fail evaluation activity.
+| '''Retire.''' This is too vague to lead to a clear pass/fail evaluation activity.
 |-
 | ''The operating system must enable an application firewall, if available.''
 <br/>Firewalls protect computers from network attacks by blocking or limiting access to open network ports. Application firewalls limit which applications are allowed to communicate over the network.
@@ -220,7 +220,7 @@ The session lock is implemented at the point where session activity can be deter
 The session lock is implemented at the point where session activity can be determined. The operating system session lock event must include an obfuscation of the display screen so as to prevent other users from reading what was previously displayed.
 
 Publicly viewable images can include static or dynamic images, for example, patterns used with screen savers, photographic images, solid colors, a clock, a battery life indicator, or a blank screen, with the additional caveat that none of the images convey sensitive information.
-| '''Retire.''' This is not a concern.
+| '''Retire.''' All platforms do this.
 |-
 | ''The operating system must monitor remote access methods.''
 <br/>Remote access services, such as those providing remote access to network devices and information systems, which lack automated monitoring capabilities, increase risk and make remote user access management difficult at best.
@@ -228,7 +228,7 @@ Publicly viewable images can include static or dynamic images, for example, patt
 Remote access is access to DoD nonpublic information systems by an authorized user (or an information system) communicating through an external, non-organization-controlled network. Remote access methods include, for example, dial-up, broadband, and wireless.
 
 Automated monitoring of remote access sessions allows organizations to detect cyber attacks and also ensure ongoing compliance with remote access policies by auditing connection activities of remote access capabilities, such as Remote Desktop Protocol (RDP), on a variety of information system components (e.g., servers, workstations, notebook computers, smartphones, and tablets).
-|
+|'''Retire.''' Vague.
 |-
 | ''The operating system must implement DoD-approved encryption to protect the confidentiality of remote access sessions.''
 <br/>Without confidentiality protection mechanisms, unauthorized individuals may gain access to sensitive information via a remote access session.
@@ -344,7 +344,7 @@ If the internal clock is not used, the system may not be able to provide time st
 <br/>Unauthorized disclosure of audit records can reveal system and configuration data to attackers, thus compromising its confidentiality.
 
 Audit information includes all information (e.g., audit records, audit settings, audit reports) needed to successfully audit operating system activity.
-|
+| '''Rework.''' This will be captured in a general requirement about protecting TSF and sensitive data.
 |-
 | ''The operating system must protect audit information from unauthorized modification.''
 <br/>If audit information were to become compromised, then forensic analysis and discovery of the true source of potentially malicious system activity is impossible to achieve.
@@ -585,7 +585,7 @@ For example, displaying asterisks when a user types in a password is an example 
 <br/>To mitigate the risk of unauthorized access to sensitive information by entities that have been issued certificates by DoD-approved PKIs, all DoD systems (e.g., web servers and web portals) must be properly configured to incorporate access control methods that do not rely solely on the possession of a certificate for access. Successful authentication must not automatically give an entity access to an asset or security boundary. Authorization procedures and controls must be implemented to ensure each authenticated entity also has a validated and current authorization. Authorization is the process of determining whether an entity, once authenticated, is permitted to access a specific asset. Information systems use access control policies and enforcement mechanisms to implement this requirement.
 
 Access control policies include: identity-based policies, role-based policies, and attribute-based policies. Access enforcement mechanisms include: access control lists, access control matrices, and cryptography. These policies and mechanisms must be employed by the application to control access between users (or processes acting on behalf of users) and objects (e.g., devices, files, records, processes, programs, and domains) in the information system.
-|
+|'''Retire.''' Vague/meaningless.
 |-
 | ''The operating system must be configured to disable non-essential capabilities.''
 <br/>It is detrimental for operating systems to provide, or install by default, functionality exceeding requirements or mission objectives. These unnecessary capabilities or services are often overlooked and therefore may remain unsecured. They increase the risk to the platform by providing additional attack vectors.
@@ -601,7 +601,7 @@ Examples of non-essential capabilities include, but are not limited to, games, s
 Operating systems are capable of providing a wide variety of functions and services. Some of the functions and services provided by default may not be necessary to support essential organizational operations. Additionally, it is sometimes convenient to provide multiple services from a single component (e.g., VPN and IPS); however, doing so increases risk over limiting the services provided by any one component.
 
 To support the requirements and principles of least functionality, the operating system must support the organizational requirements, providing only essential capabilities and limiting the use of ports, protocols, and/or services to only those required, authorized, and approved to conduct official business or to address authorized quality of life issues.
-|
+|'''Rework.''' Excellent material for a DoD Annex, which will specify configuration parameters.
 |-
 | ''The operating system must uniquely identify and must authenticate organizational users (or processes acting on behalf of organizational users).''
 <br/>To assure accountability and prevent unauthenticated access, organizational users must be identified and authenticated to prevent potential misuse and compromise of the system.
@@ -611,7 +611,7 @@ Organizational users include organizational employees or individuals the organiz
 1) Accesses explicitly identified and documented by the organization. Organizations document specific user actions that can be performed on the information system without identification or authentication; and
 
 2) Accesses that occur through authorized use of group authenticators without individual authentication. Organizations may require unique identification of individuals in group accounts (e.g., shared privilege accounts) or for detailed accountability of individual activity.
-|
+|'''Retire.''' All OSes do this.  Much of this requirement seems to be policy anyway.
 |-
 | ''The operating system must use multifactor authentication for network access to privileged accounts.''
 <br/>Without the use of multifactor authentication, the ease of access to privileged functions is greatly increased.
