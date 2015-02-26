@@ -270,7 +270,7 @@ users that satisfy the following rules: [assignment: rules that define when a us
 |-
 |FMT_MSA.3.1(NI) The TSF shall enforce the Network Information Flow Control Policy to provide [selection, choose one of: restrictive, permissive, [assignment: other property]] default values for security attributes that are used to enforce the SFP.
 |'''Retire.'''
-Listing default values for security attributes is of questionable value.
+Listing default values for security attributes when there is no standard is of questionable value.
 |-
 |FMT_MSA.4.1 <nowiki>The TSF shall use the following rules to set the value of security attributes for objects covered by an access control policy: [assignment: rules for setting the values of security attributes].</nowiki>
 |'''Retire.'''
