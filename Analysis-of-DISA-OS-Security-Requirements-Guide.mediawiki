@@ -1245,7 +1245,7 @@ Information resources to which users gain access via authentication include, for
 Remote access is access to DoD nonpublic information systems by an authorized user (or an information system) communicating through an external, non-organization-controlled network. Remote access methods include, for example, dial-up, broadband, and wireless.
 
 Operating system functionality (e.g., RDP) must be capable of taking enforcement action if the audit reveals unauthorized activity. Automated control of remote access sessions allows organizations to ensure ongoing compliance with remote access policies by enforcing connection rules of remote access applications on a variety of information system components (e.g., servers, workstations, notebook computers, smartphones, and tablets).
-|
+| '''Rework.''' Whatever this actually means could be included in FMT_SMF.
 |-
 | ''The operating system must provide the capability to immediately disconnect or disable remote access to the operating system.''
 <br/>Without the ability to immediately disconnect or disable remote access, an attack or other compromise taking place would not be immediately stopped.
@@ -1253,7 +1253,7 @@ Operating system functionality (e.g., RDP) must be capable of taking enforcement
 Operating system remote access functionality must have the capability to immediately disconnect current users remotely accessing the information system and/or disable further remote access. The speed of disconnect or disablement varies based on the criticality of missions functions and the need to eliminate immediate or future remote access to organizational information systems.
 
 The remote access functionality (e.g., RDP) may implement features such as automatic disconnect (or user-initiated disconnect) in case of adverse information based on an indicator of compromise or attack.
-|
+|'''Retire.''' How would this 'not' be met?
 |-
 | ''The operating system must protect wireless access to and from the system using encryption.''
 <br/>Allowing devices and users to connect to or from the system without first authenticating them allows untrusted access and can lead to a compromise or attack. Since wireless communications can be intercepted, it is necessary to use encryption to protect the confidentiality of information in transit.
