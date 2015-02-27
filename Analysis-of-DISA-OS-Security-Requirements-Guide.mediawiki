@@ -1385,13 +1385,13 @@ Report generation must be capable of generating on-demand (i.e., customizable, a
 <br/>The report generation capability must support on-demand reporting in order to facilitate the organization's ability to generate incident reports, as needed, to better handle larger-scale or more complex security incidents.
 
 Report generation must be capable of generating on-demand (i.e., customizable, ad hoc, and as-needed) reports. On-demand reporting allows personnel to report issues more rapidly to more effectively meet reporting requirements. Collecting log data and aggregating it to present the data in a single, consolidated report achieves this objective.
-| '''???.'''
+| '''Migrate.''' This is a requirement for a log aggregator.  Doesn't the description state that, too?
 |-
 | ''The operating system must provide a report generation capability that supports after-the-fact investigations of security incidents.''
 <br/>If the report generation capability does not support after-the-fact investigations, it is difficult to establish, correlate, and investigate the events leading up to an outage or attack or identify those responses for one. This capability is also required to comply with applicable Federal laws and DoD policies.
 
 The report generation capability must support after-the-fact investigations of security incidents either natively or through the use of third-party tools.
-| '''Retire.''' This is meaninglessly imprecise.
+| '''Retire.''' Isn't the point of all logging systems to support "after the fact" investigations?
 |-
 | ''The operating system must not alter original content or time ordering of audit records when it provides an audit reduction capability.''
 <br/>If the audit reduction capability alters the content or time ordering of audit records, the integrity of the audit records is compromised, and the records are no longer usable for forensic analysis.
