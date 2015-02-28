@@ -13,7 +13,7 @@ From page 32, _Applying Scoping Considerations_:
 >CONTROL ALLOCATION AND PLACEMENT CONSIDERATIONS—
 >The term information system can refer to systems at multiple levels of abstraction ranging from system-of-systems to individual single-user systems. The growing complexity of many information systems requires careful analysis in the allocation/placement of security controls within the three tiers in the risk management hierarchy (organization level, mission/business process level, and information system level) without imposing any specific architectural views or solutions. Security controls in the initial baselines represent an information system-wide set of controls that may not be applicable to every component in the system.
 
-This is particularly important, as it indicates that many controls may frequently not be applicable to individual commercial components.
+This is particularly important, as it indicates that many controls are simply not applicable to individual commercial components.
 
 For operating systems, which may be managed by a directory server or management server, or may not -- and be used as standalone systems, the following text is relevant:
 > OPERATIONAL/ENVIRONMENTAL-RELATED CONSIDERATIONS—
