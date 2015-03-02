@@ -126,13 +126,13 @@ Audit records can be generated from various components within the information sy
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-| '''Retire.''' This is meaninglessly imprecise.
+| '''Retire.''' This is too vague to lead to a clear pass/fail evaluation activity.
 |-
 | ''The operating system must generate audit records when successful/unsuccessful accesses to objects occur.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
 
 Audit records can be generated from various components within the information system (e.g., module or policy filter).
-| '''Retire.''' This is meaninglessly imprecise.
+| '''Retire.''' This is too vague to lead to a clear pass/fail evaluation activity.
 |-
 | ''The operating system must generate audit records when concurrent logons to the same account occur from different sources.''
 <br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
@@ -492,7 +492,7 @@ This requirement applies to operating systems performing security function verif
 <br/>Without verification of the security functions, security functions may not operate correctly and the failure may go unnoticed. Security function is defined as the hardware, software, and/or firmware of the information system responsible for enforcing the system security policy and supporting the isolation of code and data on which the protection is based. Security functionality includes, but is not limited to, establishing system accounts, configuring access authorizations (i.e., permissions, privileges), setting events to be audited, and setting intrusion detection parameters.
 
 This requirement applies to operating systems performing security function verification/testing and/or systems and environments that require this functionality.
-|'''Retire.''' More vague, meaningless drivel.
+|'''Retire.''' This is too vague to lead to a clear pass/fail evaluation activity.
 |-
 | ''The operating system must remove all software components after updated versions have been installed.''
 <br/>Previous versions of software components that are not removed from the information system after updates have been installed may be exploited by adversaries. Some information technology products may remove older versions of software automatically from the information system.
@@ -514,7 +514,7 @@ Examples of attacks are buffer overflow attacks.
 <br/>A common vulnerability of operating system is unpredictable behavior when invalid inputs are received. This requirement guards against adverse or unintended system behavior caused by invalid inputs, where information system responses to the invalid input may be disruptive or cause the system to fail into an unsafe state.
 
 The behavior will be derived from the organizational and system requirements and includes, but is not limited to, notification of the appropriate personnel, creating an audit record, and rejecting invalid input.
-|'''Retire.''' Vague/meaningless.
+|'''Retire.''' This is too vague to lead to a clear pass/fail evaluation activity.
 |-
 | ''The operating system must maintain the confidentiality and integrity of information during reception.''
 <br/>Information can be either unintentionally or maliciously disclosed or modified during reception, including, for example, during aggregation, at protocol transformation points, and during packing/unpacking. These unauthorized disclosures or modifications compromise the confidentiality or integrity of the information.
@@ -585,7 +585,7 @@ For example, displaying asterisks when a user types in a password is an example 
 <br/>To mitigate the risk of unauthorized access to sensitive information by entities that have been issued certificates by DoD-approved PKIs, all DoD systems (e.g., web servers and web portals) must be properly configured to incorporate access control methods that do not rely solely on the possession of a certificate for access. Successful authentication must not automatically give an entity access to an asset or security boundary. Authorization procedures and controls must be implemented to ensure each authenticated entity also has a validated and current authorization. Authorization is the process of determining whether an entity, once authenticated, is permitted to access a specific asset. Information systems use access control policies and enforcement mechanisms to implement this requirement.
 
 Access control policies include: identity-based policies, role-based policies, and attribute-based policies. Access enforcement mechanisms include: access control lists, access control matrices, and cryptography. These policies and mechanisms must be employed by the application to control access between users (or processes acting on behalf of users) and objects (e.g., devices, files, records, processes, programs, and domains) in the information system.
-|'''Retire.''' Vague/meaningless.
+|'''Retire.''' This is too vague to lead to a clear pass/fail evaluation activity.
 |-
 | ''The operating system must be configured to disable non-essential capabilities.''
 <br/>It is detrimental for operating systems to provide, or install by default, functionality exceeding requirements or mission objectives. These unnecessary capabilities or services are often overlooked and therefore may remain unsecured. They increase the risk to the platform by providing additional attack vectors.
