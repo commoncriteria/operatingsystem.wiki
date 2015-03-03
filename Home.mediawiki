@@ -20,6 +20,20 @@ Security functionality that actually has an impact on a system's resistance to a
 ** ASLR
 ** DEP (''objective: enforced W^X'')
 * Cryptographic services to applications
+** Crypto - must meet PRIME interim , and should meat PRIME end state profiles?
+
+*** End State :: 
+*** Encryption AES-128 in GCM-128 (and optionally CBC*)
+*** Pseudo-random function HMAC-SHA256-128
+*** Diffie-Hellman group 256bit random ECP (RFC5903), Group 19
+*** Authentication ECDSA-256 with SHA256 on P-256 curve
+
+*** Interim State :: 
+*** Encryption AES128_ CBC
+*** SHA-1
+*** Diffie-Hellman group Group 5 (1536 bits)
+
+
 ** credential storage
 *** this relates to ''FIA_PK_EXT.1 Public key based authentication'' in GP OS 3.9
 ** TLS client services
