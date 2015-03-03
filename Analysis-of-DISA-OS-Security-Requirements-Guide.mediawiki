@@ -272,7 +272,7 @@ Associating event types with detected events in the operating system audit logs 
 In order to compile an accurate risk assessment and provide forensic analysis, it is essential for security personnel to know where events occurred, such as operating system components, modules, device identifiers, node names, file names, and functionality.
 
 Associating information about where the event occurred within the operating system provides a means of investigating an attack; recognizing resource utilization or capacity thresholds; or identifying an improperly configured operating system.
-| '''Retain.''' This is exactly what FAU_GEN.1.2 is for.  Of course, the expression here is laughably vague.
+| '''Retain.''' This is exactly what FAU_GEN.1.2 is for.  
 |-
 | ''The operating system must produce audit records containing information to establish the source of the events.''
 <br/>Without establishing the source of the event, it is impossible to establish, correlate, and investigate the events leading up to an outage or attack.
