@@ -19,6 +19,8 @@ Security functionality that actually has an impact on a system's resistance to a
 * Anti-exploitation features
 ** ASLR
 ** DEP (''objective: enforced W^X'')
+** SEHOP etc?
+
 * Cryptographic services to applications
 ** Crypto - must meet PRIME interim , and should meat PRIME end state profiles?
 
@@ -34,16 +36,46 @@ Security functionality that actually has an impact on a system's resistance to a
 *** Diffie-Hellman group Group 5 (1536 bits)
 
 
-** credential storage
+** credential storage - hardware backed (TPM1.2/2, TrustZone, Smart Cards?)
 *** this relates to ''FIA_PK_EXT.1 Public key based authentication'' in GP OS 3.9
 ** TLS client services
 *** certificate path validation
+
 * Trusted software update
 ** for the OS itself
 ** for applications (whose update is managed by the OS, which importantly enables software inventory)
-* Trusted/Secure Boot
+** Updates should be configurable to be non user controllable so they're force installed.
+
+* Trusted/Secure Boot (What about Measured Boot?)
+** Should also warn the user if Secure Boot has not been enabled
+
 * Trusted/Secure Load or Run (''objective'')
 ** Verification of code in kernel modules, userspace before load/execution
+** Built in Anti-Malware checks?
+** PatchGuard like checks on files on disk?
+** Application Sandboxing to restrict application capability
+
+* Data at rest - Data protection for when the device is powered down or hybernated
+** DAR could be extended to cover devices powered on but at the lock screen?
+
+* Authentication - Mention something about access should only be granted if a valid access token is provided (This needs to cover access to device, access to services on that device, and device access to network)
+
+* Application White listing 
+** Ability for an administrator to specify allow (white) or block (black) lists for executable code on the device. Should cover path rules, hash rules, and signature rules to allow fine grain control of what can // cannot run.
+** Should be configurable per device or per user
+** Should also cover word writable locations in ostensibly non user controlled areas such as some paths in %windir% on Microsoft platforms
+
+* Security policy enforcement
+** Security policies pushed from an Enterprise should be securely applied and not removable by the end user
+** Local firewall rules may be required to enforce specific behaviors (such as managed tunnels)
+
+* External interfaces
+** Ability to disable / enable interfaces that the Enterprise does not require
+** Fine grain control shouldn't be mandatory - "on/off" should be good enough for most enterprises
+
+* Event collection / Auditing
+** The OS should generate logging events for critical security incidents. These logs must be able to be sent to a central logging system - local logs aren't that helpful.
+
 ==Sort of care-abouts==
 Security functionality that might sometimes have a security impact, but doesn't address the most serious threats.  Common Criteria evaluation of these features might provide some value, and it's worth discussing whether it's worth codifying.
 * Auditing
