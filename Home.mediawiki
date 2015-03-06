@@ -68,6 +68,7 @@ Security functionality that actually has an impact on a system's resistance to a
 * Security policy enforcement
 ** Security policies pushed from an Enterprise should be securely applied and not removable by the end user
 ** Local firewall rules may be required to enforce specific behaviors (such as managed tunnels)
+** VPN should not be disableable by the user
 ** Accounts should run at a low privileged level to ensure that policy can not be tampered with 
 
 * External interfaces
