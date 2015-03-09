@@ -22,8 +22,7 @@ Security functionality that actually has an impact on a system's resistance to a
 ** SEHOP etc?
 
 * Cryptographic services to applications
-** Crypto - must meet PRIME interim , and should meat PRIME end state profiles?
-
+** Crypto (investigate requirements of CESG PRIME, relationship to standards)
 *** End State :: 
 *** Encryption AES-128 in GCM-128 (and optionally CBC*)
 *** Pseudo-random function HMAC-SHA256-128
