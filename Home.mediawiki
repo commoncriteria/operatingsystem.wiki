@@ -1,5 +1,5 @@
 __NOTOC__
-===Welcome to a Brainstorming Area for the ''Protection Profile for Operating System Fundamentals''===
+===Welcome to Development Area for the ''Protection Profile for Operating System Fundamentals''===
 
 This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems, which are captured in the ESR here:
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-esr.html Essential Security Requirements document]
