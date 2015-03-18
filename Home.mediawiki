@@ -15,7 +15,7 @@ The applicability of policy documents is also considered:
 * [[Applicability of NIST Special Publication 800-53]]
 * [[Applicability of CNSS Instruction 1253]]
 
-==Care-abouts==
+==High-priority==
 Security functionality that actually has an impact on a system's resistance to attack, or resistance to malware persistence after an attack: 
 * Anti-exploitation features
 ** ASLR
@@ -78,7 +78,7 @@ Security functionality that actually has an impact on a system's resistance to a
 * Event collection / Auditing
 ** The OS should generate logging events for critical security incidents. These logs must be able to be sent to a central logging system - local logs aren't that helpful.
 
-==Sort of care-abouts==
+==Medium Priority==
 Security functionality that might sometimes have a security impact, but doesn't address the most serious threats.  Common Criteria evaluation of these features might provide some value, and it's worth discussing whether it's worth codifying.
 * Auditing
 ** ''FAU_GEN.1, FAU_GEN.2, FAU_SAR.1, FAU_SAR.2, FAU_STG.1, FAU_STG.3, FAU_STG.4'' will need to be rewritten in a far more compact form
@@ -93,7 +93,7 @@ Security functionality that might sometimes have a security impact, but doesn't 
 ** endless and awkward discussion of subjects/objects and access control policies provides little value
 
 
-==Don't care==
+==Low Priority==
 Security functionality that has a negligible security impact:
 * Host-based firewall functionality
 ** see ''FDP_IFC.1 Subset information flow control'' and ''FDP_IFF.1 Simple security attributes''
