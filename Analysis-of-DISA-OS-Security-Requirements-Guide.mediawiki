@@ -324,7 +324,7 @@ When availability is an overriding concern, other approved actions in response t
 Segregation of logging data to multiple disparate computer systems is counterproductive and makes log analysis and log event alarming difficult to implement and manage, particularly when the system has multiple logging components writing to different locations or systems.
 
 To support the centralized capability, the operating system must be able to provide the information in a format that can be extracted and used, allowing the application performing the centralization of the log records to meet this requirement.
-| '''Retire.''' This demonstrates the very profound misunderstanding of 800-53 upon which all SRGs are based.  The information system in this case (and indeed, generally) is not a computer, but an entire network of interconnected systems.
+| '''Retire.''' This seems like confusion about the 800-53 control.  The information system in this case (and indeed, generally) is not a computer, but an entire network of interconnected systems.
 |-
 | ''The operating system must provide the capability to filter audit records for events of interest based upon all audit fields within audit records.''
 <br/>The ability to specify the event criteria that are of interest provides the individuals reviewing the logs with the ability to quickly isolate and identify these events without having to review entries that are of little or no consequence to the investigation. Without this capability, forensic investigations are impeded.
