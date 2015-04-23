@@ -4,6 +4,14 @@ __NOTOC__
 This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems, which are captured in the ESR here:
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-esr.html Essential Security Requirements document]
 
+A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
+* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html Traditional Form] 
+* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html?expand=on Traditional Form w/ Assurance Activities Expanded]
+* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-table.html Tabular Form]  
+* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
+
+It is updated every minute based on the most recent push to GitHub.
+
 Previous documents are major inputs to this effort, and their content will be handled as outlined in the NIAP '''Way Ahead Statement on General-Purpose Operating Systems'':
 * [[Analysis of General Purpose Operating System Protection Profile 3.9]]  
 * [[Analysis of DISA OS Security Requirements Guide]]
@@ -108,12 +116,3 @@ Security functionality that has a negligible security impact:
 ** This is not worth expressing, since every vendor does it.
 Common Criteria evaluation of these features would provide little value.  
 
-
-==Where's the Current Document?==
-A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
-* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html Traditional Form] 
-* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html?expand=on Traditional Form w/ Assurance Activities Expanded]
-* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-table.html Tabular Form]  
-* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
-
-It is updated every minute based on the most recent push to GitHub.
