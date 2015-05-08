@@ -2,9 +2,11 @@ This page distinguishes between account management settings that are appropriate
 
 The basis for distinction is whether the management setting addresses the threat of hash harvesting.  This threat exists for accounts which are managed by a directory server, but does not exist on standalone systems. 
 
+The following requirements for configuration can be captured in a DoD Annex for Operating Systems, in a section which identifies them as configuration requirements for any directory server to which an operating system would be joined.
+== Requirements that are Appropriate for Directory Servers ==
 {| 
 ! style="text-align:left;"| Requirement
-!Recommendation and Rationale
+!Rationale
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
 <br/>If temporary user accounts remain active when no longer needed or for an excessive period, these accounts may be used to gain unauthorized access. To mitigate this risk, automated termination of all temporary accounts must be set upon account creation.
