@@ -56,11 +56,7 @@ The number of changed characters refers to the number of changes required with r
 |-
 | ''The operating system must store only encrypted representations of passwords.''
 <br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
-| '''Migrate.''' This is appropriate for a directory server.  It is not appropriate for a client system whose compromise automatically implies the loss of all local account information and credentials.
-|-
-| ''The operating system must transmit only encrypted representations of passwords.''
-<br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
-| '''Retire.''' This is good general guidance, but doesn't say anything precise/actionable.
+| '''Migrate.''' This is appropriate for a directory server.  It is not appropriate for a client system whose compromise automatically implies the loss of all local account information and credentials.  Something should also  be said about the strength and type of cryptography involved.
 |-
 | ''Operating systems must enforce 24 hours/1 day as the minimum password lifetime.''
 <br/>Enforcing a minimum password lifetime helps to prevent repeated password changes to defeat the password reuse or history enforcement requirement. If users are allowed to immediately and continually change their password, then the password could be repeatedly changed in a short period of time to defeat the organization's policy regarding password reuse.
@@ -135,34 +131,6 @@ In order to detect and respond to events that affect user accessibility and syst
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
 | '''Rework.''' This is a systems integration task, not purely a requirement for an OS product.  The expectation for the OS product (and also a directory server) is to log/audit new account creation, and perhaps to be configurable to take certain actions upon certain log events. 
-|-
-| ''The operating system must synchronize internal information system clocks to the authoritative time source when the time difference is greater than one second.''
-<br/>Inaccurate time stamps make it more difficult to correlate events and can lead to an inaccurate analysis. Determining the correct time a particular event occurred on a system is critical when conducting forensic analysis and investigating system events.
-
-Synchronizing internal information system clocks provides uniformity of time stamps for information systems with multiple system clocks and systems connected over a network. Organizations should consider setting time periods for different types of systems (e.g., financial, legal, or mission-critical systems).
-
-Organizations should also consider endpoints that may not have regular access to the authoritative time server (e.g., mobile, teleworking, and tactical endpoints). This requirement is related to the comparison done every 24 hours in SRG-OS-000355 because a comparison must be done in order to determine the time difference.
-|'''Retire.''' Not a real problem.  The only real action here is to point to a time server, which is already covered by FMT_SMF.
-|-
-| ''The operating system must use cryptographic mechanisms to protect the integrity of audit tools.''
-<br/>Protecting the integrity of the tools used for auditing purposes is a critical step toward ensuring the integrity of audit information. Audit information includes all information (e.g., audit records, audit settings, and audit reports) needed to successfully audit information system activity.
-
-Audit tools include, but are not limited to, vendor-provided and open source audit tools needed to successfully view and manipulate audit information system activity and records. Audit tools include custom queries and report generators.
-
-It is not uncommon for attackers to replace the audit tools or inject code into the existing tools with the purpose of providing the capability to hide or erase system activity from the audit logs.
-
-To address this risk, audit tools must be cryptographically signed in order to provide the capability to identify when the audit tools have been modified, manipulated, or replaced. An example is a checksum hash of the file or files.
-|'''Retire.''' Vague and incorrect with regard to malware behavior.
-|-
-| ''The operating system must automatically terminate a user session after inactivity time-outs have expired or at shutdown.''
-<br/>Automatic session termination addresses the termination of user-initiated logical sessions in contrast to the termination of network connections that are associated with communications sessions (i.e., network disconnect). A logical session (for local, network, and remote access) is initiated whenever a user (or process acting on behalf of a user) accesses an organizational information system. Such user sessions can be terminated (and thus terminate user access) without terminating network sessions.
-
-Session termination terminates all processes associated with a user's logical session except those processes that are specifically created by the user (i.e., session owner) to continue after the session is terminated.
-
-Conditions or trigger events requiring automatic session termination can include, for example, organization-defined periods of user inactivity, targeted responses to certain types of incidents, and time-of-day restrictions on information system use.
-
-This capability is typically reserved for specific operating system functionality where the system owner, data owner, or organization requires additional assurance.
-|'''Rework.'''  This will be included with FMT_SMF requirement for session lockout.
 |-
 | ''The operating system must audit all account enabling actions.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply enable a new or disabled account. Notification of account enabling is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
