@@ -4,7 +4,7 @@ The primary basis for distinction is whether the management setting addresses th
 
 The following requirements for configuration can be captured in a DoD Annex for Operating Systems.  , in a section which identifies them as configuration requirements for directory-bound operating systems, as well as for the directory server to which such an operating system could be joined.
 
-== Configuration Requirements for Operating Systems ==
+== Configuration Requirements for Standalone Operating Systems ==
 {|! style="text-align:left;"| Requirement 
 |- 
 |''The operating system must enforce a minimum 15-character password length.''
@@ -23,7 +23,7 @@ The following requirements for configuration can be captured in a DoD Annex for 
 <br/>'''configure minimum number of lowercase characters in password - 1'''
 |}
 
-== Configuration Requirements for Directory Servers ==
+== Configuration Requirements for Policies from a Directory Server ==
 {| 
 ! style="text-align:left;"| Requirement
 !Rationale
