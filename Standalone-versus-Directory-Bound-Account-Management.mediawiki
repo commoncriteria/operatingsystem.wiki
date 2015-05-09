@@ -9,138 +9,94 @@ The following requirements for configuration can be captured in a DoD Annex for 
 !Rationale
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
-<br/>If temporary user accounts remain active when no longer needed or for an excessive period, these accounts may be used to gain unauthorized access. To mitigate this risk, automated termination of all temporary accounts must be set upon account creation.
-
-Temporary accounts are established as part of normal account activation procedures when there is a need for short-term accounts without the demand for immediacy in account activation.
-
-If temporary accounts are used, the operating system must be configured to automatically terminate these types of accounts after a DoD-defined time period of 72 hours.
-
-To address access requirements, many operating systems may be integrated with enterprise-level authentication/access mechanisms that meet or exceed access control policy requirements.
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  It could be expected to identify accounts as temporary.
 |-
 | ''The operating system must enforce a delay of at least 4 seconds between logon prompts following a failed logon attempt.''
-<br/>Limiting the number of logon attempts over a certain time interval reduces the chances that an unauthorized user may gain access to an account.
+<br/>
 | '''Rework.''' Some kind of guessing limit should be implemented, but the overall mechanism (or mechanisms) needs to be run through the TC.
 |-
 | ''The operating system must prevent the use of dictionary words for passwords.''
-<br/>If the operating system allows the user to select passwords based on dictionary words, then this increases the chances of password compromise by increasing the opportunity for successful guesses and brute-force attacks.
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  Password-guessing is only a relevant threat against hashes stored on directory servers.
 |-
 | ''The operating system must generate audit records when concurrent logons to the same account occur from different sources.''
-<br/>Without generating audit records that are specific to the security and mission needs of the organization, it would be difficult to establish, correlate, and investigate the events relating to an incident or identify those responsible for one.
-
-Audit records can be generated from various components within the information system (e.g., module or policy filter).
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  It is the only system capable of making such a determination.  
 |-
 | ''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
-<br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
-
-Password complexity is one factor of several that determines how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
-<br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
-
-Password complexity is one factor of several that determines how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
-<br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
-
-Password complexity is one factor of several that determines how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must require the change of at least eight of the total number of characters when passwords are changed.''
-<br/> If the operating system allows the user to consecutively reuse extensive portions of passwords, this increases the chances of password compromise by increasing the window of opportunity for attempts at guessing and brute-force attacks.
-
-The number of changed characters refers to the number of changes required with respect to the total number of positions in the current password. In other words, characters may be the same within the two passwords; however, the positions of the like characters must be different.
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
 |-
 | ''The operating system must store only encrypted representations of passwords.''
-<br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
+<br/>
 | '''Migrate.''' This is appropriate for a directory server.  It is not appropriate for a client system whose compromise automatically implies the loss of all local account information and credentials.  Something should also  be said about the strength and type of cryptography involved.
 |-
 | ''Operating systems must enforce 24 hours/1 day as the minimum password lifetime.''
-<br/>Enforcing a minimum password lifetime helps to prevent repeated password changes to defeat the password reuse or history enforcement requirement. If users are allowed to immediately and continually change their password, then the password could be repeatedly changed in a short period of time to defeat the organization's policy regarding password reuse.
+<br/>
 |'''Retire or Migrate.''' This is appropriate for a directory server.  At the same time, is this necessary? 
 |-
 | ''Operating systems must enforce a 60-day maximum password lifetime restriction.''
-<br/>Any password, no matter how complex, can eventually be cracked. Therefore, passwords need to be changed periodically. If the operating system does not limit the lifetime of passwords and force users to change their passwords, there is the risk that the operating system passwords could be compromised.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server.  That is where the threat of password hash harvesting exists.
 |-
 | ''The operating system must prohibit password reuse for a minimum of five generations.''
-<br/>Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks. If the information system or application allows the user to consecutively reuse their password when that password has exceeded its defined lifetime, the end result is a password that is not changed as per policy requirements.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server.  That is where the threat of password hash harvesting exists.
 |-
 | ''The operating system must enforce a minimum 15-character password length.''
-<br/>The shorter the password, the lower the number of possible combinations that need to be tested before the password is compromised.
-
-Password complexity, or strength, is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks. Password length is one factor of several that helps to determine strength and how long it takes to crack a password. Use of more characters in a password helps to exponentially increase the time and/or resources required to compromise the password.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server.  
 |-
 | ''The operating system must disable account identifiers (individuals, groups, roles, and devices) after 35 days of inactivity.''
-<br/>Inactive identifiers pose a risk to systems and applications because attackers may exploit an inactive identifier and potentially obtain undetected access to the system. Owners of inactive accounts will not notice if unauthorized access to their user account has been obtained.
-
-Operating systems need to track periods of inactivity and disable application identifiers after 35 days of inactivity.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server, which manages multiple accounts.
 |-
 | ''The operating system must allow the use of a temporary password for system logons with an immediate change to a permanent password.''
-<br/>Without providing this capability, an account may be created without a password. Non-repudiation cannot be guaranteed once an account is created if a user is not forced to change the temporary password upon initial logon.
-
-Temporary passwords are typically used to allow access when new accounts are created or passwords are changed. It is common practice for administrators to create temporary passwords for user accounts which allow the users to log on, yet force them to change the password once they have successfully authenticated.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server.
 |-
 | ''The operating system must be configured such that emergency administrator accounts are never automatically removed or disabled.''
-<br/>Emergency administrator accounts are privileged accounts which are established in response to crisis situations where the need for rapid account activation is required. Therefore, emergency account activation may bypass normal account authorization processes. If these accounts are automatically disabled, system maintenance during emergencies may not be possible, thus adversely affecting system availability. 
-
-Emergency administrator accounts are different from infrequently used accounts (i.e., local logon accounts used by system administrators when network or normal logon/access is not available). Infrequently used accounts also remain available and are not subject to automatic termination dates. However, an emergency administrator account is normally a different account which is created for use by vendors or system maintainers.
-
-To address access requirements, many operating systems can be integrated with enterprise-level authentication/access mechanisms that meet or exceed access control policy requirements.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server.
 |-
 | ''The operating system must enforce password complexity by requiring that at least one special character be used.''
-<br/>Use of a complex password helps to increase the time and resources required to compromise the password. Password complexity or strength is a measure of the effectiveness of a password in resisting attempts at guessing and brute-force attacks.
-
-Password complexity is one factor in determining how long it takes to crack a password. The more complex the password, the greater the number of possible combinations that need to be tested before the password is compromised.
-
-Special characters are those characters that are not alphanumeric. Examples include: ~ ! @ # $ % ^ *.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server.
 |-
 | ''The operating system must notify System Administrators and Information Systems Security Officer when accounts are created.''
-<br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply create a new account. Notification of account creation is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
-
-To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
+<br/>
 | '''Rework.''' This is a systems integration task, not purely a requirement for an OS product.  The expectation for the OS product (and also a directory server) is to log/audit new account creation, and perhaps to be configurable to take certain actions upon certain log events. 
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are modified.''
-<br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply modify an existing account. Notification of account modification is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
-
-To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
+<br/
 | '''Rework.''' This is a systems integration task, not purely a requirement for an OS product.  The expectation for the OS product (and also a directory server) is to log/audit new account creation, and perhaps to be configurable to take certain actions upon certain log events. 
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are disabled.''
-<br/>When operating system accounts are disabled, user accessibility is affected. Accounts are utilized for identifying individual operating system users or for identifying the operating system processes themselves.
-
-In order to detect and respond to events that affect user accessibility and system processing, operating systems must audit account disabling actions and, as required, notify System Administrators and Information System Security Officers (ISSO) so they can investigate the event. Such a capability greatly reduces the risk that operating system accessibility will be negatively affected for extended periods of time and also provides logging that can be used for forensic purposes.
-
-To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
+<br/>
 | '''Rework.''' This is appropriate for a directory server.  This is also a systems integration task, not purely a requirement for an OS product.  The generic expectation for the OS product (and also a directory server) is to be able to take certain actions upon certain log events. 
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are removed.''
-<br/>When operating system accounts are removed, user accessibility is affected. Accounts are utilized for identifying individual operating system users or for identifying the operating system processes themselves.
-
-In order to detect and respond to events that affect user accessibility and system processing, operating systems must audit account removal actions and, as required, notify System Administrators and Information System Security Officers (ISSO) so they can investigate the event. Such a capability greatly reduces the risk that operating system accessibility will be negatively affected for extended periods of time and also provides logging that can be used for forensic purposes.
-
-To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
+<br/>
 | '''Rework.''' This is a systems integration task, not purely a requirement for an OS product.  The expectation for the OS product (and also a directory server) is to log/audit new account creation, and perhaps to be configurable to take certain actions upon certain log events. 
 |-
 | ''The operating system must audit all account enabling actions.''
-<br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply enable a new or disabled account. Notification of account enabling is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
-
-To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
+<br/>
 |'''Migrate.''' This is appropriate for a directory server.
 |-
 | ''The operating system must automatically lock an account until the locked account is released by an administrator when three unsuccessful logon attempts in 15 minutes occur.''
-<br/>By limiting the number of failed logon attempts, the risk of unauthorized system access via user password guessing, otherwise known as brute-forcing, is reduced. Limits are imposed by locking the account.
+<br/>
 | '''Migrate and rework.''' This is appropriate for a directory server.  A standalone system could take a variety of approaches.
 |}
