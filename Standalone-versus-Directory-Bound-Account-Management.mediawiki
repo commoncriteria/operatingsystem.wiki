@@ -2,15 +2,29 @@ This page distinguishes between account management settings that are appropriate
 
 The basis for distinction is whether the management setting addresses the threat of hash harvesting.  This threat exists for accounts which are managed by a directory server, but does not exist on standalone systems. 
 
-The following requirements for configuration can be captured in a DoD Annex for Operating Systems, in a section which identifies them as configuration requirements for any directory server to which an operating system would be joined.
-== Requirements that are Appropriate for Directory Servers ==
+The following requirements for configuration can be captured in a DoD Annex for Operating Systems, in a section which identifies them as configuration requirements for directory-bound operating systems, as well as for the directory server to which such an operating system could be joined.
+
+== Configuration Requirements for Operating Systems ==
+{| 
+! style="text-align:left;"| Requirement
+!Rationale
+|-
+| ''The operating system must enforce a minimum 15-character password length.''
+<br/>
+configure minimum password length [DoD value: 15]
+|-
+|Configure password complexity through [selection: minimum number of uppercase characters, minimum number of lowercase characters, minimum number of special characters] 
+|
+|}
+
+== Configuration Requirements for Directory Servers ==
 {| 
 ! style="text-align:left;"| Requirement
 !Rationale
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
 <br/>
-| '''Migrate.''' This is appropriate for a directory server.  It could be expected to identify accounts as temporary.
+| disable temporary accounts after a time period [DoD value: after 72 hours]
 |-
 | ''The operating system must enforce a delay of at least 4 seconds between logon prompts following a failed logon attempt.''
 <br/>
@@ -18,11 +32,7 @@ The following requirements for configuration can be captured in a DoD Annex for 
 |-
 | ''The operating system must prevent the use of dictionary words for passwords.''
 <br/>
-| '''Migrate.''' This is appropriate for a directory server.  Password-guessing is only a relevant threat against hashes stored on directory servers.
-|-
-| ''The operating system must generate audit records when concurrent logons to the same account occur from different sources.''
-<br/>
-| '''Migrate.''' This is appropriate for a directory server.  It is the only system capable of making such a determination.  
+| enable rejection of passwords based on dictionary words
 |-
 | ''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
 <br/>
