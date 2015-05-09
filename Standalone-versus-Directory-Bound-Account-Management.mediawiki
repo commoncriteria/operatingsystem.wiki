@@ -25,8 +25,7 @@ The following requirements for configuration can be captured in a DoD Annex for 
 !Rationale
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
-<br/>
-| disable temporary accounts after a time period [DoD value: after 72 hours]
+<br/>disable temporary accounts after a time period - 72 hours
 |-
 | ''The operating system must enforce a delay of at least 4 seconds between logon prompts following a failed logon attempt.''
 <br/>
