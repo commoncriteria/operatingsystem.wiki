@@ -29,23 +29,16 @@ The following requirements for configuration can be captured in a DoD Annex for 
 !Rationale
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
-<br/>disable temporary accounts after a time period - 72 hours
-|-
-| ''The operating system must enforce a delay of at least 4 seconds between logon prompts following a failed logon attempt.''
-<br/>
-| '''Rework.''' Some kind of guessing limit should be implemented, but the overall mechanism (or mechanisms) needs to be run through the TC.
+<br/>'''disable temporary accounts after a time period - 72 hours'''
 |-
 | ''The operating system must prevent the use of dictionary words for passwords.''
-<br/>
-| enable rejection of passwords based on dictionary words
+<br/>'''enable the rejection of passwords based on dictionary words'''
 |-
 | ''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
-<br/>
-| '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
+<br/>'''configure minimum number of uppercase characters in password - 1'''
 |-
 | ''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
-<br/>
-| '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
+<br/>'''configure minimum number of lowercase characters in password - 1'''
 |-
 | ''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
 <br/>
