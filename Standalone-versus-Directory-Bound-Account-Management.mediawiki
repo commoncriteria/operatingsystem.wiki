@@ -7,22 +7,15 @@ The following requirements for configuration can be captured in a DoD Annex for 
 == Configuration Requirements for Operating Systems ==
 {| 
 ! style="text-align:left;"| Requirement
-!Rationale
-|-
-''The operating system must enforce a minimum 15-character password length.''
-<br/>
-configure minimum password length - 15
-|-
-''The operating system must enforce password complexity by requiring that at least one special character be used.''
+|- ''The operating system must enforce a minimum 15-character password length.''
+<br/>configure minimum password length - 15
+|- ''The operating system must enforce password complexity by requiring that at least one special character be used.''
 <br/>configure minimum number of special characters in password - 1
-|-
-''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
+|- ''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
 <br/>configure minimum number of numeric characters in password - 1
-|-
-''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
+|- ''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
 <br/>configure minimum number of uppercase characters in password - 1
-|-
- ''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
+|- ''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
 <br/>configure minimum number of lowercase characters in password - 1
 |}
 
