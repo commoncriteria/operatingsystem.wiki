@@ -5,16 +5,21 @@ The basis for distinction is whether the management setting addresses the threat
 The following requirements for configuration can be captured in a DoD Annex for Operating Systems, in a section which identifies them as configuration requirements for directory-bound operating systems, as well as for the directory server to which such an operating system could be joined.
 
 == Configuration Requirements for Operating Systems ==
-{| 
-|- ''The operating system must enforce a minimum 15-character password length.''
+{|! style="text-align:left;"| Requirement 
+|- 
+|''The operating system must enforce a minimum 15-character password length.''
 <br/>configure minimum password length - 15
-|- ''The operating system must enforce password complexity by requiring that at least one special character be used.''
+|- 
+|''The operating system must enforce password complexity by requiring that at least one special character be used.''
 <br/>configure minimum number of special characters in password - 1
-|- ''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
+|- 
+|''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
 <br/>configure minimum number of numeric characters in password - 1
-|- ''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
+|- 
+|''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
 <br/>configure minimum number of uppercase characters in password - 1
-|- ''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
+|- 
+|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
 <br/>configure minimum number of lowercase characters in password - 1
 |}
 
