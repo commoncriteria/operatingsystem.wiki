@@ -1,8 +1,8 @@
-This page distinguishes between account management settings that are appropriate for a directory server, and those that are appropriate for a standalone system.
+This page distinguishes between configuration settings that are appropriate for deployment from directory or management servers, and those that are expected of a standalone system.
 
-The basis for distinction is whether the management setting addresses the threat of hash harvesting.  This threat exists for accounts which are managed by a directory server, but does not exist on standalone systems. 
+The primary basis for distinction is whether the management setting addresses the threat of hash harvesting and subsequent password cracking.  This threat exists for accounts which are managed by a directory server, but does not exist on standalone systems. 
 
-The following requirements for configuration can be captured in a DoD Annex for Operating Systems, in a section which identifies them as configuration requirements for directory-bound operating systems, as well as for the directory server to which such an operating system could be joined.
+The following requirements for configuration can be captured in a DoD Annex for Operating Systems.  , in a section which identifies them as configuration requirements for directory-bound operating systems, as well as for the directory server to which such an operating system could be joined.
 
 == Configuration Requirements for Operating Systems ==
 {|! style="text-align:left;"| Requirement 
@@ -57,16 +57,14 @@ The following requirements for configuration can be captured in a DoD Annex for 
 |'''Retire or Migrate.''' This is appropriate for a directory server.  At the same time, is this necessary? 
 |-
 | ''Operating systems must enforce a 60-day maximum password lifetime restriction.''
-<br/>
-|'''Migrate.''' This is appropriate for a directory server.  That is where the threat of password hash harvesting exists.
+<br/>'''configure maximum password lifetime - 60 days'''
 |-
 | ''The operating system must prohibit password reuse for a minimum of five generations.''
 <br/>
-|'''Migrate.''' This is appropriate for a directory server.  That is where the threat of password hash harvesting exists.
+| prohibit password reuse to a minimum number of generations - 5
 |-
 | ''The operating system must enforce a minimum 15-character password length.''
-<br/>
-|'''Migrate.''' This is appropriate for a directory server.  
+<br/>'''configure minimum password length - 15'''
 |-
 | ''The operating system must disable account identifiers (individuals, groups, roles, and devices) after 35 days of inactivity.''
 <br/>
