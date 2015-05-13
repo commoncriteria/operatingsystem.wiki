@@ -94,7 +94,7 @@ To establish acceptance of the application usage policy, a click-through banner 
 |-
 | ''The operating system must enforce a delay of at least 4 seconds between logon prompts following a failed logon attempt.''
 <br/>Limiting the number of logon attempts over a certain time interval reduces the chances that an unauthorized user may gain access to an account.
-| '''Rework.''' Some kind of guessing limit should be implemented, but the overall mechanism (or mechanisms) needs to be run through the TC.
+| '''Unresolved.''' Some kind of guessing limit should be implemented, but the overall mechanism (or mechanisms) needs to be run through the TC.
 |-
 | ''The operating system must prevent the use of dictionary words for passwords.''
 <br/>If the operating system allows the user to select passwords based on dictionary words, then this increases the chances of password compromise by increasing the opportunity for successful guesses and brute-force attacks.
@@ -1415,5 +1415,5 @@ This requirement is specific to operating systems providing report generation ca
 Synchronizing internal information system clocks provides uniformity of time stamps for information systems with multiple system clocks and systems connected over a network.
 
 Organizations should consider endpoints that may not have regular access to the authoritative time server (e.g., mobile, teleworking, and tactical endpoints).
-| '''Rework.''' This is not a concern, but we could express DoD-required configuration in FMT_SMF.
+| '''Rework.''' DoD-required configuration (to DoD time servers) is available for evaluation in FMT_MOF.
 |}
