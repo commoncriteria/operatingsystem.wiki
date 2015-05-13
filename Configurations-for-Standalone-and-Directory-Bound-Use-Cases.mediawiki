@@ -66,10 +66,6 @@ These settings can be captured in a '''DoD Annex''' to the Protection Profile fo
 |-
 | ''The operating system must be configured such that emergency administrator accounts are never automatically removed or disabled.''
 <br/>'''configure emergency accounts to not be automatically removed''' 
-
-|-
-| ''The operating system must audit all account enabling actions.''
-<br/>'''configure audit rule - account enabling actions''' 
 |-
 | ''The operating system must automatically lock an account until the locked account is released by an administrator when three unsuccessful logon attempts in 15 minutes occur.''
 <br/>'''configure account lockout after unsuccessful logon attempts - 3 attempts in 15 minutes''' 
