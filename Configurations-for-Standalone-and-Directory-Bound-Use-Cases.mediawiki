@@ -57,8 +57,7 @@ These settings can be captured in a '''DoD Annex''' to the Protection Profile fo
 <br/>'''configure maximum password lifetime - 60 days'''
 |-
 | ''The operating system must prohibit password reuse for a minimum of five generations.''
-<br/>
-| prohibit password reuse for a minimum number of generations - 5
+<br/>'''prevent password reuse for a minimum number of generations - 5'''
 |-
 | ''The operating system must enforce a minimum 15-character password length.''
 <br/>'''configure minimum password length - 15'''
