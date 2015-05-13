@@ -32,7 +32,7 @@ These settings can be captured in a '''DoD Annex''' to the Protection Profile fo
 <br/>'''disable temporary accounts after a time period - 72 hours'''
 |-
 | ''The operating system must prevent the use of dictionary words for passwords.''
-<br/>'''reject passwords based on dictionary words'''
+<br/>'''configure to reject passwords based on dictionary words'''
 |-
 | ''The operating system must enforce password complexity by requiring that at least one upper-case character be used.''
 <br/>'''configure minimum number of uppercase characters in password - 1'''
