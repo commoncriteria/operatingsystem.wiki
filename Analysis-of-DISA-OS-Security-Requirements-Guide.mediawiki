@@ -1,5 +1,4 @@
 The following table is designed to facilitate migration of requirements from the DISA OS SRG to a Protection Profile for Operating Systems, and a DoD Annex which specifies configuration requirements.
-
 {| 
 ! style="text-align:left;"| Requirement
 !Recommendation and Rationale
@@ -559,7 +558,7 @@ This requirement addresses the configuration of the operating system to mitigate
 <br/>Operating systems handling data requiring "data at rest" protections must employ cryptographic mechanisms to prevent unauthorized disclosure and modification of the information at rest.
 
 Selection of a cryptographic mechanism is based on the need to protect the integrity of organizational information. The strength of the mechanism is commensurate with the security category and/or classification of the information. Organizations have the flexibility to either encrypt all information on storage devices (i.e., full disk encryption) or encrypt specific data structures (e.g., files, records, or fields).
-|'''Retire.''' This is out of scope. Physical protection is assumed.
+|'''Rework.''' This is largely out of scope, as physical protection is assumed.  However there is a management selection in FMT_MOF to specify the need to enable DAR protection for systems where that assumption may not hold.
 |-
 | ''The operating system must implement cryptographic mechanisms to prevent unauthorized modification of all information at rest on all operating system components.''
 <br/>Operating systems handling data requiring "data at rest" protections must employ cryptographic mechanisms to prevent unauthorized disclosure and modification of the information at rest.
