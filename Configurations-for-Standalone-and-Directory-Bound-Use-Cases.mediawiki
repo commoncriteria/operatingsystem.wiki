@@ -22,6 +22,8 @@ These settings can be captured in a '''DoD Annex to the Protection Profile for G
 <br/>'''configure minimum number of lowercase characters in password - 1'''
 |}
 
+These account settings should be combined with any other settings in FMT_MOF_EXT.1, and their DoD-specified values for configuration.
+
 == Configuration Requirements for a Directory Server ==
 {| 
 ! style="text-align:left;"| Requirement
