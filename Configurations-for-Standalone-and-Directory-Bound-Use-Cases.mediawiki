@@ -2,7 +2,9 @@ This page lists account configuration settings for operating systems when they a
 
 These settings can be captured in a '''DoD Annex to the Protection Profile for General-Purpose Operating Systems''', with different sections for each usage scenario.
 
-
+These settings are for US DoD systems.  See the following for [[CESG]]'s recommendations for systems in the UK:
+* [https://www.gov.uk/government/publications/end-user-devices-security-guidance-windows-81/end-user-devices-security-guidance-windows-81#computer-configuration CESG Windows 8.1 Guidance - Computer Configuration]
+* [https://www.gov.uk/government/publications/end-user-devices-security-guidance-windows-81/end-user-devices-security-guidance-windows-81#user-configuration CESG Windows 8.1 Guidance - User Configuration]
 == Configuration Requirements for Standalone Operating Systems ==
 {|! style="text-align:left;"| Requirement 
 |- 
@@ -22,7 +24,6 @@ These settings can be captured in a '''DoD Annex to the Protection Profile for G
 <br/>'''configure minimum number of lowercase characters in password - 1'''
 |}
 
-These account settings should be combined with any other settings in FMT_MOF_EXT.1, and their DoD-specified values for configuration.
 
 == Configuration Requirements for a Directory Server ==
 ===Account management settings===
