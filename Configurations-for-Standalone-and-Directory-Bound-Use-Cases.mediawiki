@@ -1,8 +1,6 @@
 This page lists account configuration settings for operating systems when they are standalone, and  those that they would receive when they are bound to a directory or management server.  These usage scenarios face different risks.  Accounts from a directory server must be managed in a way that addresses the threat of hash harvesting and subsequent password cracking.  This risk does not substantially exist on standalone systems, which have one or few accounts. 
 
-These settings can be captured in a '''DoD Annex to the Protection Profile for General-Purpose Operating Systems''', with different sections for each usage scenario.
-
-These settings are for US DoD systems.  See the following for [[CESG]]'s recommendations for systems in the UK:
+These settings can be captured in a '''DoD Annex to the Protection Profile for General-Purpose Operating Systems''', with different sections for each usage scenario.  The following provides [https://www.cesg.gov.uk CESG]'s recommendations for systems in the UK:
 * [https://www.gov.uk/government/publications/end-user-devices-security-guidance-windows-81/end-user-devices-security-guidance-windows-81#computer-configuration CESG Windows 8.1 Guidance - Computer Configuration]
 * [https://www.gov.uk/government/publications/end-user-devices-security-guidance-windows-81/end-user-devices-security-guidance-windows-81#user-configuration CESG Windows 8.1 Guidance - User Configuration]
 == Configuration Requirements for Standalone Operating Systems ==
