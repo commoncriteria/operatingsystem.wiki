@@ -440,7 +440,7 @@ The number of changed characters refers to the number of changes required with r
 |-
 | ''The operating system must store only encrypted representations of passwords.''
 <br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
-| '''Migrate.''' This is appropriate for a directory server.  It is not appropriate for a client system whose compromise automatically implies the loss of all local account information and credentials.
+| '''Migrate.''' This is appropriate for a directory server -- but it is a functionality requirement, not a configuration requirement.  It is appropriate for inclusion into an ESR for directory servers.  It is not appropriate for a client system whose compromise automatically implies the loss of all local account information and credentials.
 |-
 | ''The operating system must transmit only encrypted representations of passwords.''
 <br/>Passwords need to be protected at all times, and encryption is the standard method for protecting passwords. If passwords are not encrypted, they can be plainly read (i.e., clear text) and easily compromised.
@@ -833,7 +833,7 @@ Audit reduction is a process that manipulates collected audit information and or
 <br/>Without providing this capability, an account may be created without a password. Non-repudiation cannot be guaranteed once an account is created if a user is not forced to change the temporary password upon initial logon.
 
 Temporary passwords are typically used to allow access when new accounts are created or passwords are changed. It is common practice for administrators to create temporary passwords for user accounts which allow the users to log on, yet force them to change the password once they have successfully authenticated.
-|'''Migrate.''' This is appropriate for a directory server.
+|'''Migrate.''' This is appropriate for a directory server -- but it is a functionality requirement, not a configuration requirement.
 |-
 | ''The operating system must be configured such that emergency administrator accounts are never automatically removed or disabled.''
 <br/>Emergency administrator accounts are privileged accounts which are established in response to crisis situations where the need for rapid account activation is required. Therefore, emergency account activation may bypass normal account authorization processes. If these accounts are automatically disabled, system maintenance during emergencies may not be possible, thus adversely affecting system availability. 
@@ -1275,7 +1275,7 @@ This requirement applies to those operating systems that control wireless device
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply enable a new or disabled account. Notification of account enabling is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously created and provides logging that can be used for forensic purposes.
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|'''Migrate.''' This is appropriate for a directory server.
+|'''Rework.''' This is an auditing capability.
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are created, or enabled when previously disabled.''
 <br/>Once an attacker establishes initial access to a system, the attacker often attempts to create a persistent method of reestablishing access. One way to accomplish this is for the attacker to simply enable a new or disabled account. Notification of account enabling is one method for mitigating this risk. A comprehensive account management process will ensure an audit trail, which documents the creation of operating system user accounts and notifies System Administrators and Information System Security Officers (ISSO) that it exists. Such a process greatly reduces the risk that accounts will be surreptitiously enabled and provides logging that can be used for forensic purposes. 
@@ -1283,7 +1283,7 @@ To address access requirements, many operating systems can be integrated with en
 In order to detect and respond to events that affect user accessibility and application processing, operating systems must audit account enabling actions and, as required, notify the appropriate individuals so they can investigate the event. 
 
 To address access requirements, many operating systems can be integrated with enterprise-level authentication/access/auditing mechanisms that meet or exceed access control policy requirements.
-|'''Retire.''' How would it happen?  Would the OS go for a walk?  This seems like a policy requirement.
+|'''Retire.''' It is unclear how this would happen.  This may be a requirement specifically for an audit server / audit collector.
 |-
 | ''The operating system must allow operating system admins to pass information to any other operating system admin or user.''
 <br/>Discretionary Access Control (DAC) is based on the notion that individual users are "owners" of objects and therefore have discretion over who should be authorized to access the object and in which mode (e.g., read or write). Ownership is usually acquired as a consequence of creating the object or via specified ownership assignment. DAC allows the owner to determine who will have access to objects they control. An example of DAC includes user-controlled file permissions.
