@@ -42,68 +42,42 @@ These settings can be captured in a '''DoD Annex''' to the Protection Profile fo
 <br/>'''configure minimum number of lowercase characters in password - 1'''
 |-
 | ''The operating system must enforce password complexity by requiring that at least one numeric character be used.''
-<br/>
-| '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
+<br/>'''configure minimum number of numeric characters in password - 1'''
+|-
+| ''The operating system must enforce password complexity by requiring that at least one special character be used.''
+<br/>'''configure minimum number of special characters in password - 1'''
 |-
 | ''The operating system must require the change of at least eight of the total number of characters when passwords are changed.''
-<br/>
-| '''Migrate.''' This is appropriate for a directory server.  The requirement for the OS is that it be able to bind to such a server.
-|-
-| ''The operating system must store only encrypted representations of passwords.''
-<br/>
-| '''Migrate.''' This is appropriate for a directory server.  It is not appropriate for a client system whose compromise automatically implies the loss of all local account information and credentials.  Something should also  be said about the strength and type of cryptography involved.
+<br/>'''configure minimum number of characters that must change when password is changed - 8'''
 |-
 | ''Operating systems must enforce 24 hours/1 day as the minimum password lifetime.''
-<br/>
-|'''Retire or Migrate.''' This is appropriate for a directory server.  At the same time, is this necessary? 
+<br/>'''configure minimum password lifetime - 24 hours'''
 |-
 | ''Operating systems must enforce a 60-day maximum password lifetime restriction.''
 <br/>'''configure maximum password lifetime - 60 days'''
 |-
 | ''The operating system must prohibit password reuse for a minimum of five generations.''
 <br/>
-| prohibit password reuse to a minimum number of generations - 5
+| prohibit password reuse for a minimum number of generations - 5
 |-
 | ''The operating system must enforce a minimum 15-character password length.''
 <br/>'''configure minimum password length - 15'''
 |-
 | ''The operating system must disable account identifiers (individuals, groups, roles, and devices) after 35 days of inactivity.''
-<br/>
-|'''Migrate.''' This is appropriate for a directory server, which manages multiple accounts.
-|-
-| ''The operating system must allow the use of a temporary password for system logons with an immediate change to a permanent password.''
-<br/>
-|'''Migrate.''' This is appropriate for a directory server.
+<br/>'''disable accounts after period of inactivity - 35 days'''
 |-
 | ''The operating system must be configured such that emergency administrator accounts are never automatically removed or disabled.''
-<br/>
-|'''Migrate.''' This is appropriate for a directory server.
-|-
-| ''The operating system must enforce password complexity by requiring that at least one special character be used.''
-<br/>
-|'''Migrate.''' This is appropriate for a directory server.
-|-
-| ''The operating system must notify System Administrators and Information Systems Security Officer when accounts are created.''
-<br/>
-| '''Rework.''' This is a systems integration task, not purely a requirement for an OS product.  The expectation for the OS product (and also a directory server) is to log/audit new account creation, and perhaps to be configurable to take certain actions upon certain log events. 
-|-
-| ''The operating system must notify System Administrators and Information System Security Officers when accounts are modified.''
-<br/
-| '''Rework.''' This is a systems integration task, not purely a requirement for an OS product.  The expectation for the OS product (and also a directory server) is to log/audit new account creation, and perhaps to be configurable to take certain actions upon certain log events. 
+<br/>'''configure emergency accounts to not be automatically removed''' 
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are disabled.''
-<br/>
-| '''Rework.''' This is appropriate for a directory server.  This is also a systems integration task, not purely a requirement for an OS product.  The generic expectation for the OS product (and also a directory server) is to be able to take certain actions upon certain log events. 
+<br/>'''configure audit action upon disabling account - notify administrators and information system security officers''' 
 |-
 | ''The operating system must notify System Administrators and Information System Security Officers when accounts are removed.''
-<br/>
-| '''Rework.''' This is a systems integration task, not purely a requirement for an OS product.  The expectation for the OS product (and also a directory server) is to log/audit new account creation, and perhaps to be configurable to take certain actions upon certain log events. 
+<br/>'''configure audit action upon removal of account - notify administrators and information system security officers''' 
 |-
 | ''The operating system must audit all account enabling actions.''
-<br/>
-|'''Migrate.''' This is appropriate for a directory server.
+<br/>'''configure audit rule - account enabling actions''' 
 |-
 | ''The operating system must automatically lock an account until the locked account is released by an administrator when three unsuccessful logon attempts in 15 minutes occur.''
-<br/>
-| '''Migrate and rework.''' This is appropriate for a directory server.  A standalone system could take a variety of approaches.
+<br/>'''configure account lockout after unsuccessful logon attempts - 3 attempts in 15 minutes''' 
 |}
