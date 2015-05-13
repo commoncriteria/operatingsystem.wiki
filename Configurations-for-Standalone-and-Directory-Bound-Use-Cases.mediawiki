@@ -1,8 +1,9 @@
-This page distinguishes between configuration settings that are appropriate for deployment from directory or management servers, and those that are expected of a standalone system.
+This page distinguishes between configuration settings for operating systems when they are standalone, and when they are bound to a directory or management server.  These usage scenarios face different risks.  Systems which are bound to a directory server must be configured to address the threat of hash harvesting and subsequent password cracking.  This risk does not substantially exist on standalone systems, which have one or few accounts. 
 
-The primary basis for distinction is whether the management setting addresses the threat of hash harvesting and subsequent password cracking.  This threat exists for accounts which are managed by a directory server, but does not exist on standalone systems. 
+These settings can be captured in a '''DoD Annex''' to the Protection Profile for General-Purpose Operating Systems, with different sections for each usage scenario.  
 
-The following requirements for configuration can be captured in a DoD Annex for Operating Systems.  , in a section which identifies them as configuration requirements for directory-bound operating systems, as well as for the directory server to which such an operating system could be joined.
+
+
 
 == Configuration Requirements for Standalone Operating Systems ==
 {|! style="text-align:left;"| Requirement 
