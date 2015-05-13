@@ -25,6 +25,7 @@ These settings can be captured in a '''DoD Annex to the Protection Profile for G
 These account settings should be combined with any other settings in FMT_MOF_EXT.1, and their DoD-specified values for configuration.
 
 == Configuration Requirements for a Directory Server ==
+===Account management settings===
 {| 
 ! style="text-align:left;"| Requirement
 |-
@@ -70,3 +71,12 @@ These account settings should be combined with any other settings in FMT_MOF_EXT
 | ''The operating system must automatically lock an account until the locked account is released by an administrator when three unsuccessful logon attempts in 15 minutes occur.''
 <br/>'''configure account lockout after unsuccessful logon attempts - 3 attempts in 15 minutes''' 
 |}
+
+===Audit settings===
+{| 
+! style="text-align:left;"| Requirement
+|-
+| ''Blah blah blah.''
+<br/>'''do a thing - 72 hours'''
+|}
+
