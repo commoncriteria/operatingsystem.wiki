@@ -27,7 +27,6 @@ These settings can be captured in a '''DoD Annex''' to the Protection Profile fo
 == Configuration Requirements for Policies from a Directory Server ==
 {| 
 ! style="text-align:left;"| Requirement
-!Rationale
 |-
 | ''The operating system must automatically remove or disable temporary user accounts after 72 hours.''
 <br/>'''disable temporary accounts after a time period - 72 hours'''
