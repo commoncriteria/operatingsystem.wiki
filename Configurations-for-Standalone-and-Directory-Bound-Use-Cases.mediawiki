@@ -1,6 +1,6 @@
 This page lists account configuration settings for operating systems when they are standalone, and  those that they would receive when they are bound to a directory or management server.  These usage scenarios face different risks.  Accounts from a directory server must be managed in a way that addresses the threat of hash harvesting and subsequent password cracking.  This risk does not substantially exist on standalone systems, which have one or few accounts. 
 
-These settings can be captured in a '''DoD Annex''' to the ''Protection Profile for General-Purpose Operating Systems'', with different sections for each usage scenario.  
+These settings can be captured in a '''DoD Annex to the Protection Profile for General-Purpose Operating Systems''', with different sections for each usage scenario.  
 
 
 == Configuration Requirements for Standalone Operating Systems ==
