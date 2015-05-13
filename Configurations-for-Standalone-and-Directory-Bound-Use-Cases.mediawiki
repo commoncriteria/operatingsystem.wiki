@@ -66,12 +66,7 @@ These settings can be captured in a '''DoD Annex''' to the Protection Profile fo
 |-
 | ''The operating system must be configured such that emergency administrator accounts are never automatically removed or disabled.''
 <br/>'''configure emergency accounts to not be automatically removed''' 
-|-
-| ''The operating system must notify System Administrators and Information System Security Officers when accounts are disabled.''
-<br/>'''configure audit action upon disabling account - notify administrators and information system security officers''' 
-|-
-| ''The operating system must notify System Administrators and Information System Security Officers when accounts are removed.''
-<br/>'''configure audit action upon removal of account - notify administrators and information system security officers''' 
+
 |-
 | ''The operating system must audit all account enabling actions.''
 <br/>'''configure audit rule - account enabling actions''' 
