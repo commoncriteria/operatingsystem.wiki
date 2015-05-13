@@ -24,7 +24,7 @@ These settings can be captured in a '''DoD Annex''' to the Protection Profile fo
 <br/>'''configure minimum number of lowercase characters in password - 1'''
 |}
 
-== Configuration Requirements for Policies from a Directory Server ==
+== Configuration Requirements for a Directory Server ==
 {| 
 ! style="text-align:left;"| Requirement
 |-
