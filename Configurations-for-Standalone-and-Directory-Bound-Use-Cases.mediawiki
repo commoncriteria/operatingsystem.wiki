@@ -33,22 +33,21 @@ These settings can be captured in a '''DoD Annex to the Protection Profile for G
 |''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
 <br/>'''enable/disable unauthenticated logon - disable'''
 |- 
-|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
+|''The operating system must terminate all network connections associated with a communications session at the end of the session, or as follows: for in-band management sessions (privileged sessions), the session must be terminated after 10 minutes of inactivity; and for user sessions (non-privileged session), the session must be terminated after 15 minutes of inactivity, except to fulfill documented and validated mission requirements.''
 <br/>'''configure lockout policy for unsuccessful authentication attempts - 3 in 15 minutes'''
 |- 
-|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
+|''The operating system must enable an application firewall, if available.''
+<br/>and<br/>
+''The operating system must employ a deny-all, allow-by-exception firewall policy for allowing connections to other systems.'' 
 <br/>'''configure software firewall - deny-by-default policy for incoming connections'''
 |- 
-|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
-<br/>'''enable/disable transmission of error reporting information - no value specified'''
-|- 
-|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
+|''The operating system must implement cryptographic mechanisms to prevent unauthorized disclosure of all information at rest on all operating system components.''
 <br/>'''enable/disable DAR protection - enable, if system is not physically protected'''
 |- 
-|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
+|''The operating system must provide automated mechanisms for supporting account management functions.''
 <br/>'''configure name/address of directory server to bind with - no value specified, site specific'''
 |- 
-|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
+|''The operating system must provide automated mechanisms for supporting account management functions.''
 <br/>'''configure name/address of remote management server from which to receive management settings - site-specific value'''
 |- 
 |''The operating system must off-load audit records onto a different system or media from the system being audited.''
