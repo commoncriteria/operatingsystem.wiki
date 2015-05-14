@@ -21,8 +21,8 @@ These settings can be captured in a '''DoD Annex to the Protection Profile for G
 |''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
 <br/>'''configure minimum number of lowercase characters in password - 1'''
 |- 
-|''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
-<br/>'''enable/disable screen lock - disable'''
+|''The operating system must provide the capability for users to directly initiate a session lock for all connection types.''
+<br/>'''enable/disable screen lock - enable'''
 |- 
 |''The operating system must enforce password complexity by requiring that at least one lower-case character be used.''
 <br/>'''configure screen lock inactivity timeout - 15 minutes'''
