@@ -5,8 +5,9 @@ This wiki exists to facilitate discussion of technical care-abouts for a Protect
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-esr.html Essential Security Requirements document]
 
 A live rendering of the Protection Profile, hosted on OpenShift, is available in several forms:
-* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html Traditional Form] 
-* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html?expand=on Traditional Form w/ Assurance Activities Expanded]
+* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-release.html Traditional Form] 
+* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-release.html?expand=on Traditional Form w/ Assurance Activities Expanded]
+* [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem.html Inline Objective and Optional Requirements Form] 
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-table.html Tabular Form]  
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-table-reqs.html Simplified, Requirements-only Form] (easiest for quick scoping) 
 
