@@ -1,5 +1,5 @@
 __NOTOC__
-===Welcome to Development Area for the ''Protection Profile for General-Purpose Operating Systems 4.0)''===
+===Welcome to Development Area for the ''Protection Profile for General-Purpose Operating Systems 4.0''===
 
 This wiki exists to facilitate discussion of technical care-abouts for a Protection Profile about operating systems, which are captured in the ESR here:
 * [http://common-criteria.rhcloud.com/operatingsystem/output/operatingsystem-esr.html Essential Security Requirements document]
